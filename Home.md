@@ -26,7 +26,7 @@ LibraryReconoSer.init(this, getApplicationContext(), "Identificador único de co
 
 ## **Instalación** ##
 
-[Guia Instalación](https://bitbucket.org/reconoser_id/sdk_android/wiki/Instalacion)
+[Guia Instalación](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Instalacion)
 
 ## **Metodos** ##
 * [Servicios](https://bitbucket.org/reconoser_id/sdk_android/wiki/Servicios)
