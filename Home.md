@@ -1,7 +1,7 @@
 # **ReconoSerSdk** #
 
-ReconoSerSdk es una libreria de Olimpia desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verficar OTP y otros que se explicaran mas adelante.
-Se ha desarrolado una app desde puedes ver el funcionamiento de estos servicios.
+Es una librería de ReconoSERID desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verificar OTP y otros que se explicaran mas adelante.
+Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios.
 
 ## **Requerimientos** ##
 
