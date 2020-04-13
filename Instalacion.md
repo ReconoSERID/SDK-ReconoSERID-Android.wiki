@@ -1,0 +1,55 @@
+# **ReconoSerSdk** #
+
+
+## **Instalación** ##
+
+En gradle.properties debes agregar
+
+![token.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/1466467624-token.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586806663&Signature=E4W%2FuhNr7R7E2YlgoPR9%2FreQu9Q%3D)
+
+En build.gradle Project debes agregar 
+
+![gradle1.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/1259652769-gradle1.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586806663&Signature=kgqyWbbu90tjXNc%2FH6CPIC%2BnAW4%3D)
+
+
+```
+#!java
+
+jcenter()
+        maven {
+            url 'https://jitpack.io'
+            credentials { username authToken }
+        }
+```
+
+
+y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
+
+![gradle2.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/3455856124-gradle2.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586806663&Signature=vagn1e6Hy3QcmRb7FmleulGAB4k%3D)
+
+```
+#!java
+
+implementation 'org.bitbucket.reconoser_id:sdk_android:1.4.4'
+```
+
+
+Versión actual 1.4.4
+versión anterior 1.4.3
+
+Adicional en el build.gradle Module agrega dentro de android:
+
+![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586806663&Signature=7ud0NJZVyYx0LAD6suXa9VBIcnc%3D)
+
+
+```
+#!java
+
+ compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+```
+
+
+[volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
