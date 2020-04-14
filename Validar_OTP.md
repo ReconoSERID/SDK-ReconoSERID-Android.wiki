@@ -21,7 +21,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 Recibe ValidarOTP
 
-## Parámetros ValidarOTP##
+## Parámetros ValidarOTP ##
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
