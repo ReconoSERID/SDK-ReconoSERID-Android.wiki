@@ -24,10 +24,11 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- guiCiudadano       | String        | SI            | Es el identificador único del ciudadano
- idServicio         | int           | SI            | Identificador del servicio para la biometría requerida
- biometria          | String        | SI            | Es la biometría en base_64 
- formato            | String        | SI            | Es el formato en el cual está la biometría 
+ guidCiudadano | String        | SI            | Identificador único del ciudadano
+ idServicio    | Integer       | SI            | Id asociado al tipo de biometria a validar
+ subTipo       | String        | SI            | Subtipo asociado al tipo de biometria a validar
+ biometria     | String        | SI            | String en BASE64 que contiene la imagen a enviar
+ formato       | String        | SI            | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
 
 ```
 #!java
@@ -46,6 +47,7 @@ Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
  esValido           | boolean       | Es la aceptación o no de la validación
  score              | String        | Es el puntaje máximo según la validación
+ intentos      | Integer       | Cantidad de intentos realizados por el usuario
  RespuestaTransaccion| Object       | 
 
 ```
