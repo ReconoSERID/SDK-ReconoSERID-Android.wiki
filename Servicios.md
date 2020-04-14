@@ -55,24 +55,24 @@ Todo Objeto ``RespuestaTransaccion "EsExitosa" : true`` se devolvera en onSucces
 
 ## **Servicios** ##
 
-* [**Consultar Convenio**](https://bitbucket.org/reconoser_id/sdk_android/wiki/ConsultarConvenio)
+* [**Consultar Convenio**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ConsultarConvenio)
 
-* [**Enviar OTP**](https://bitbucket.org/reconoser_id/sdk_android/wiki/EnviarOtp) 
+* [**Enviar OTP**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/EnviarOtp) 
 
-* [**Validar OTP** ](https://bitbucket.org/reconoser_id/sdk_android/wiki/Validar_OTP)
+* [**Validar OTP** ](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Validar_OTP)
 
-* [**Guardar Ciudadano**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Guardar_Ciudadano)
+* [**Guardar Ciudadano**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Guardar_Ciudadano)
 
-* [**Consultar Ciudadano**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Consultar_Ciudadno)
+* [**Consultar Ciudadano**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Consultar_Ciudadno)
 
-* [**Guardar Biometría**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Guardar_Biometria)
+* [**Guardar Biometría**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Guardar_Biometria)
 
-* [**Solicitar Preguntas Demograficas**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Solicitar_Preguntas)
+* [**Solicitar Preguntas Demograficas**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Solicitar_Preguntas)
 
-* [**Validar Preguntas Demograficas**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Validar_Respuestas)
+* [**Validar Preguntas Demograficas**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Validar_Respuestas)
 
-* [**Validar Biometría**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Validar_Biometria)
+* [**Validar Biometría**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Validar_Biometria)
 
-* [**Guardar Error Log**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Guardar_Error_log)
+* [**Guardar Error Log**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Guardar_Error_log)
 
-* [**Guardar Documento**](https://bitbucket.org/reconoser_id/sdk_android/wiki/Guardar_Documento)
+* [**Guardar Documento**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Guardar_Documento)
