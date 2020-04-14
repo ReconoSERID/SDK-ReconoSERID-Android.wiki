@@ -22,14 +22,16 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- guidCiu            | String        | SI            | Identificador del ciudadano
- guidConv           | String        | SI            | Identificador único de convenio
- tipoDoc            | String        |               | Tipo de documento
- numDoc             | String        |               | Número del documento
- email              | String        |               | Correo electrónico del cliente
- codPais            | String        |               | Código del país
- celular            | String        |               | Número de teléfono móvil
- datosAdi           | String        |               |Datos adicionales
+guidCiu       | String        | SI            | Identificador único del ciudadano
+ guidConv      | String        | SI            | Identificador único de convenio
+ tipoDoc       | String        | SI            | Tipo de documento del ciudadano asociado al ciudadano
+ email         | String        | SI            | Correo electrónico del ciudadano asociado al ciudadano
+ codPais       | String        | SI            | Identificador asociado a la nacionalidad del ciudadano
+ celular       | String        | SI            | Número de celular del ciudadano asociado al ciudadano
+ datosAdi      | String        | SI            | Datos adicionales del ciudadano
+ procesoConvenioGuid  | String | SI            | Identificador único del proceso del convenio
+ asesor        | String        | SI            | Nombre asociado al asesor
+ sede          | String        | SI            | Código numérico de la sede asociado al asesor
 
 
 ```
