@@ -25,21 +25,21 @@ jcenter()
 
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
-![gradle2.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/3455856124-gradle2.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586806663&Signature=vagn1e6Hy3QcmRb7FmleulGAB4k%3D)
+![gradle2.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/3455856124-gradle2.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=lwbSs934mMriewCNDw0yQJYlWAo%3D)
 
 ```
 #!java
 
-implementation 'org.bitbucket.reconoser_id:sdk_android:1.4.4'
+implementation 'org.bitbucket.reconoser_id:sdk_android:1.4.5'
 ```
 
 
-Versión actual 1.4.4
+Versión actual 1.4.5
 versión anterior 1.4.3
 
 Adicional en el build.gradle Module agrega dentro de android:
 
-![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586806663&Signature=7ud0NJZVyYx0LAD6suXa9VBIcnc%3D)
+![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=KgJpk%2F%2F%2Bg%2BlHcUU%2FrzcEr4YDR%2F0%3D)
 
 
 ```
