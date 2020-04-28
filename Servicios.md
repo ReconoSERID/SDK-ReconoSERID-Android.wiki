@@ -76,3 +76,6 @@ Todo Objeto ``RespuestaTransaccion "EsExitosa" : true`` se devolvera en onSucces
 * [**Guardar Error Log**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Guardar_Error_log)
 
 * [**Guardar Documento**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Guardar_Documento)
+
+* [**Procesos**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Proceso)
+
