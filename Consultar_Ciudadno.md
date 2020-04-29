@@ -97,4 +97,60 @@ ServicesOlimpia.getInstance().consultarCiudadano(GuidCiudadano, new OlimpiaInter
             }
         });
 ```
+
+### **Consultar Ciudadano por Documento** ###
+
+Método para devolver el guidCiudadano, enviando el documento
+
+```
+#!java
+
+public void getSearchForDocument(@NotNull SearchForDocument searchId, @NotNull OlimpiaInterface.CallbackSearchForDocument listener)
+```
+
+Parametros de entrada 
+
+#### Parámetros ####
+
+Parámetro           | Tipo          |  Requerido    |  Descripción
+------------------- | ------------- | ------------- | -------------
+ searchId           | SearchForDocument | SI        | Objeto donde estan los datos a enviar
+ CallbackSearchForDocument| Callback | SI           | Retorna un RespondSearchDocument y RespuestaTransaccion
+
+#### SearchForDocument ####
+
+Parámetro           | Tipo          |  Requerido    |  Descripción
+------------------- | ------------- | ------------- | -------------
+ convenioGuid       | String        | SI            | Convenio que se esta utilizando
+ numeroDocumento    | String        | SI            | número del documento de la persona a consultar
+
+Retorna RespondSearchDocument
+
+#### Parámetros RespondSearchDocument ####
+
+Parámetro           | Tipo          |  Descripción
+------------------- | ------------- | ------------- 
+ guidCiudadano      | Object        |  Es el guidCiudadano asociado al ciudadano
+ respuestaTransaccion| Object       |  Respuesta de la transacción
+
+```
+ 
+ej
+```
+#!java
+
+ServicesOlimpia.getInstance().getSearchForDocument(idDocument, new OlimpiaInterface.CallbackSearchForDocument() {
+
+            @Override
+            public void onSuccess(RespondSearchDocument respondSearchDocument) {
+                
+            }
+
+            @Override
+            public void onError(RespuestaTransaccion transactionResponse) {
+               
+            }
+        });
+```
+
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
