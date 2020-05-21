@@ -31,7 +31,7 @@ Con esta método se obtiene los siguientes datos del asesor:
 Objeto         | Tipo          |  Descripción
 -------------- | ------------- | ------------- 
  procesoConvenioGuid | String  | Identificador único del proceso del convenio
- guidConv      | String        | Identificador único de convenio
+ guidCiu      | String        | Identificador del ciudadano 
  estadoProceso | int           | Identificador numérico del estado del proceso
  respuestaTransaccion | Object | Estructura del  objeto respuestaTransaccion
  -esExitosa    | Boolean       | Bandera que indica si la consulta fue exitosa
