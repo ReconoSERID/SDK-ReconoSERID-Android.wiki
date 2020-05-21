@@ -44,7 +44,10 @@ guidCiu       | String        | SI            | Identificador único del ciudada
                     String email,   //Correo electrónico del cliente
                     String codPais, //Código del país 
                     String celular,  //Número de teléfono móvil
-                    String datosAdi) //Datos adicionales
+                    String datosAdi, //Datos adicionales
+                    String procesoConvenioGuid,
+                    String asesor,
+                    String sede) 
 ```
  y devuleve una clase GuardarCiudadno
 
