@@ -21,6 +21,7 @@ Parámetro      | Tipo          |  Requerido    |  Descripción
  -numDoc       | String        | SI            | Número de documento asociado al proceso
  -email        | String        | SI            | Email asociado al proceso
  -celular      | String        | SI            | Celular de documento asociado al proceso
+ estado        | int           | SI            | 1 para guardar ciudadano, 2 para validarbiometria
 
 ### **Response Obtenido** ###
 
