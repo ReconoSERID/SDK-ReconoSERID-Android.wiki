@@ -30,7 +30,7 @@ LibraryReconoSer.init(this, getApplicationContext(), "Identificador único de co
 
 ## **Métodos** ##
 * [Servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)
-* [UI](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/UI_Services)
+* [UI](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/UI_Services_147)
 
 ## **Errores** ##
 [Tabla de Errores](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
