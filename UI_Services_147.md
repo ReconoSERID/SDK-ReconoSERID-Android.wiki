@@ -101,10 +101,26 @@ Parámetro           | Tipo            |  Descripción
  documentoAnverso   | DocumentoAnverso| Datos Anverso
  documentoReverso   | DocumentoReverso| Datos Reverso
  path               | String          | Ruta Foto cache
- typeDocument       | String          | 
+ typeDocument       | String          | Tipo documento
  stateDocument      | String          | 
  textScan           | String          | Todo el texto que obtuvo al leer el documento
  documentValidations| DocumentValidations| Validaciones realizadas
+
+ **typeDocument**       
+ * Cedula colombiana anverso = 1
+ * *Cedula colombiana reverso = 2
+ * Tarjeta de identidad anverso = 3
+ * Tarjeta de identidad reverso = 4
+ * Documento ecuatoriano anverso = 5
+ * Documento ecuatoriano reverso = 6
+
+
+ **stateDocument**
+ * 0 : sin anverso y sin reverso
+ * 1 : solo anverso evaluado
+ * 2 : solo reverso evaluado
+ * 3 : anverso y reverso evaluados
+ 
 
 [Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
