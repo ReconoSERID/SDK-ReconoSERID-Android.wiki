@@ -94,6 +94,18 @@ protected void onActivityResult(int requestCode, int resultCode, @Nullable Inten
 }
 ```
 
+#### Document  ####
+
+Parámetro           | Tipo            |  Descripción
+------------------- | -------------   | ------------- 
+ documentoAnverso   | DocumentoAnverso| Datos Anverso
+ documentoReverso   | DocumentoReverso| Datos Reverso
+ path               | String          | Ruta Foto cache
+ typeDocument       | String          | 
+ stateDocument      | String          | 
+ textScan           | String          | Todo el texto que obtuvo al leer el documento
+ documentValidations| DocumentValidations| Validaciones realizadas
+
 [Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
 
