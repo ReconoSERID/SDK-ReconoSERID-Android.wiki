@@ -30,12 +30,12 @@ y para agregar el sdk solo es agregar dentro del build.gradle Module en las depe
 ```
 #!java
 
-implementation 'org.bitbucket.reconoser_id:sdk_android:1.4.6'
+implementation 'org.bitbucket.reconoser_id:sdk_android:1.4.8'
 ```
 
 
-Versión actual 1.4.6
-versión anterior 1.4.5
+Versión actual 1.4.8
+versión anterior 1.4.6
 
 Adicional en el build.gradle Module agrega dentro de android:
 
