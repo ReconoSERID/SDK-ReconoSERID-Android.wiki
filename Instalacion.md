@@ -5,7 +5,7 @@
 
 En gradle.properties debes agregar
 
-![token.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/1466467624-token.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=DQhn3M8YMdW7ZVsJ0wkEvA0j2Ww%3D)
+![token.jpg](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/gradleProperties.jpg)
 
 En build.gradle Project debes agregar 
 
