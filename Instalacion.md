@@ -25,7 +25,7 @@ jcenter()
 
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
-![gradle2.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/3455856124-gradle2.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=lwbSs934mMriewCNDw0yQJYlWAo%3D)
+![gradle2.jpg](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/implementation.jpg)
 
 ```
 #!java
