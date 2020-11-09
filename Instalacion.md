@@ -25,23 +25,15 @@ jcenter()
 
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
-![gradle2.jpg](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/implementation.jpg)
 
-```
-#!java
+Versión actual 1.5.5
+versión anterior 1.4.8
 
-implementation 'org.bitbucket.reconoser_id:sdk_android:1.4.8'
-```
-
-
-Versión actual 1.4.8
-versión anterior 1.4.6
-
-### Update 1.5.4-beta1
+### Update 1.5.5
 
 Para esta nueva versión se cambio la forma de integración del SDK, se debe realizar la siguiente implementación:
 
-``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.4-beta1:develop@aar") { transitive = true }```
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.5:staging@aar") { transitive = true }```
 
 ![](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/library%20154.jpg)
 
