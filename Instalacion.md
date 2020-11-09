@@ -35,6 +35,11 @@ Para esta nueva versión se cambio la forma de integración del SDK, se debe rea
 
 ``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.5:staging@aar") { transitive = true }```
 
+Para ambiente de pruebas colocar **staging** para producción **production** 
+
+Ejemplo
+implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.5:**ambiente**@aar") { transitive = true }
+
 ![](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/library%20154.jpg)
 
 Adicional en el build.gradle Module agrega dentro de android:
