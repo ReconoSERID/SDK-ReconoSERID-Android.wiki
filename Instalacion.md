@@ -26,8 +26,8 @@ jcenter()
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
 
-Versión actual 1.5.5
-versión anterior 1.4.8
+Versión actual 1.5.8-beta9
+versión anterior 1.5.5
 
 ### Update 1.5.5
 
