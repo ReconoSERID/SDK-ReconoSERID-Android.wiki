@@ -26,10 +26,11 @@ jcenter()
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
 
-Versión actual 1.5.8-beta9
+Versión actual 1.5.8
+
 versión anterior 1.5.5
 
-### Update 1.5.5
+### 1.5.5
 
 Para esta nueva versión se cambio la forma de integración del SDK, se debe realizar la siguiente implementación:
 
@@ -46,6 +47,10 @@ Adicional en el build.gradle Module agrega dentro de android:
 
 ![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=KgJpk%2F%2F%2Bg%2BlHcUU%2FrzcEr4YDR%2F0%3D)
 
+### Update 1.5.8
+
+Mejoras en la lectura de documentos Colombianos (CC, TI y CE)
+Se cambia mascara en biometria facial
 
 ```
 #!java
