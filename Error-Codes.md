@@ -29,24 +29,24 @@ If you are calling UI methods they will arrive in the `onActivityResult` and arr
  Biometrics | 807 | The image being validated does not correspond to a person.
  System | S_101 | Exception.Message (Error caused by uncontrolled error) for the traceability log.
  System | C_101 | "You do not have permissions on this method ({0}), because of the convention you currently handle".
-              | 100 | Record {0} updated in DB
-              | 101 | Field {0} is mandatory
-              | 102 | Field {0} is invalid
-              | 103 | Field {0} already exists
-              104 | 104 | Field {0} could not be updated in DB
-              | 105 | {0} active
-              | 106 | {0} is not active
-              | R_99 | "You have not initialized the agreement" | R_100 | "You have not initialized the agreement" | R_100 | "You have not initialized the agreement
-              | R_100 | "Could not connect to the server" | R_101 | "Unable to connect to the server" | R_100 | "Unable to connect to the server
-              | R_101 | "The agreement is not active" | R_102 | "The agreement is not active" | R_103 | "The agreement is not active
-              | R_102 | "The agreement does not have this service enabled" | R_104 | "Error".
-              | R_104 | "Error loading the image" | R_105 | "Error loading the image
-              | "Error saving image" | R_105 | "Error saving image" | R_106 | "Error saving image" | R_108 | "Error saving image
-              | R_106 | "Unable to process the image" | R_107 | "Unable to process the image" | R_108 | "Unable to process the image"
-              | "Parameter not found" | R_107 | "Parameter not found" | R_108 | "No image found" | "No image found" | "No image found
-              | "Parameter guidCitizen is not found" | R_108 | "Parameter guidCitizen is not found" | R_109 | "No image found" | "No image found
-              | R_109 | "Parameter type document not found" | R_109 | "Parameter type document not found" | R_109 | "Parameter type document not found"
-              | R_110 | "Parameter documentnumber not found" | R_111 | "Parameter documentnumber not found" | R_111 | "Parameter documentnumber not found"
-              R_111 | "Minimum or maximum length not met" | R_111 | "Minimum or maximum length not met".
+ System             | 100 | Record {0} updated in DB
+ System             | 101 | Field {0} is mandatory
+ System             | 102 | Field {0} is invalid
+ System             | 103 | Field {0} already exists
+ System             104 | 104 | Field {0} could not be updated in DB
+ System             | 105 | {0} active
+ System             | 106 | {0} is not active
+ System             | R_99 | "You have not initialized the agreement" | R_100 | "You have not initialized the agreement" | R_100 | "You have not initialized the agreement
+ System             | R_100 | "Could not connect to the server" | R_101 | "Unable to connect to the server" | R_100 | "Unable to connect to the server
+ System             | R_101 | "The agreement is not active" | R_102 | "The agreement is not active" | R_103 | "The agreement is not active
+ System             | R_102 | "The agreement does not have this service enabled" | R_104 | "Error".
+ System             | R_104 | "Error loading the image" | R_105 | "Error loading the image
+ System             | "Error saving image" | R_105 | "Error saving image" | R_106 | "Error saving image" | R_108 | "Error saving image
+ System             | R_106 | "Unable to process the image" | R_107 | "Unable to process the image" | R_108 | "Unable to process the image"
+ System             | "Parameter not found" | R_107 | "Parameter not found" | R_108 | "No image found" | "No image found" | "No image found
+ System             | "Parameter guidCitizen is not found" | R_108 | "Parameter guidCitizen is not found" | R_109 | "No image found" | "No image found
+ System             | R_109 | "Parameter type document not found" | R_109 | "Parameter type document not found" | R_109 | "Parameter type document not found"
+ System             | R_110 | "Parameter documentnumber not found" | R_111 | "Parameter documentnumber not found" | R_111 | "Parameter documentnumber not found"
+ System             R_111 | "Minimum or maximum length not met" | R_111 | "Minimum or maximum length not met".
 
 [back](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
