@@ -132,7 +132,6 @@ Parameter | Type | Description
  guidCitizen | Object | Is the guidCitizen associated with the citizen.
  responseTransaction| Object | Response of the transaction
 
-```
  
 e.g.
 ```
