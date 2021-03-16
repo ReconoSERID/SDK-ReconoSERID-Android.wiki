@@ -54,4 +54,4 @@ Additional in the build.gradle Module add inside android:
     }
 ```
 
-[back](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
+[back](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Home---English-Version)
