@@ -33,7 +33,7 @@ If you are calling UI methods they will arrive in the `onActivityResult` and arr
  System             | 101 | Field {0} is mandatory
  System             | 102 | Field {0} is invalid
  System             | 103 | Field {0} already exists
- System             104 | 104 | Field {0} could not be updated in DB
+ System             | 104 | Field {0} could not be updated in DB
  System             | 105 | {0} active
  System             | 106 | {0} is not active
  System             | R_99 | "You have not initialized the agreement" | R_100 | "You have not initialized the agreement" | R_100 | "You have not initialized the agreement
@@ -47,6 +47,6 @@ If you are calling UI methods they will arrive in the `onActivityResult` and arr
  System             | "Parameter guidCitizen is not found" | R_108 | "Parameter guidCitizen is not found" | R_109 | "No image found" | "No image found
  System             | R_109 | "Parameter type document not found" | R_109 | "Parameter type document not found" | R_109 | "Parameter type document not found"
  System             | R_110 | "Parameter documentnumber not found" | R_111 | "Parameter documentnumber not found" | R_111 | "Parameter documentnumber not found"
- System             R_111 | "Minimum or maximum length not met" | R_111 | "Minimum or maximum length not met".
+ System             | "Minimum or maximum length not met" | R_111 | "Minimum or maximum length not met".
 
 [back](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
