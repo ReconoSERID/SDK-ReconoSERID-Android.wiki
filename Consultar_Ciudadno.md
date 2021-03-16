@@ -132,8 +132,6 @@ Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
  guidCiudadano      | Object        |  Es el guidCiudadano asociado al ciudadano
  respuestaTransaccion| Object       |  Respuesta de la transacción
-
-```
  
 ej
 ```
