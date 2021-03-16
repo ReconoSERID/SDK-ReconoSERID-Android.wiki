@@ -47,4 +47,4 @@ DatosOTP datosOTP = new DatosOTP("SMS", "mensaje");
         });
 ```
 
-[volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Services)
+[Back to services](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Services)
