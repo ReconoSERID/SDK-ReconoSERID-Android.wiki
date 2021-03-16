@@ -30,23 +30,23 @@ Si estas llamando métodos UI llegaran en el `onActivityResult` y llegaran en:
  Sistema      | S_101     | Exception.Message (Error producido por error no controlado) para el log de trazabilidad
  Sistema      | C_101     | "Usted no tiene permisos sobre este método ({0}), por el convenio que actualmente maneja"
  Sistema             | 100       | Registro {0} actualizado en BD
-              | 101       | Campo {0} es obligatorio
-              | 102       | Campo {0} no es válido
-              | 103       | Campo {0} ya existe
-              | 104       | Campo {0} no se pudo actualizar en BD
-              | 105       | {0} activo
-              | 106       | {0} no está activo
-              | R_99      | "No ha inicializado el convenio"
-              | R_100     | "No se pudo hacer conexión con el servidor"
-              | R_101     | "No esta activo el convenio"
-              | R_102     | "El convenio no tiene habilitado este servicio"
-              | R_104     | "Error al cargar la imagen"
-              | R_105     | "Error al guardar la imagen"
-              | R_106     | "No se pudo procesar la imagen"
-              | R_107     | "No se encuentra el parametro"
-              | R_108     | "No se encuentra el parametro guidCiudadano"
-              | R_109     | "No se encuentra el parametro type document"
-              | R_110     | "No se encuentra el parametro número documento"
-              | R_111     | "No cumple el minimo o maximo de longitud"
+ Sistema             | 101       | Campo {0} es obligatorio
+ Sistema             | 102       | Campo {0} no es válido
+ Sistema             | 103       | Campo {0} ya existe
+ Sistema              | 104       | Campo {0} no se pudo actualizar en BD
+ Sistema              | 105       | {0} activo
+ Sistema              | 106       | {0} no está activo
+ Sistema              | R_99      | "No ha inicializado el convenio"
+ Sistema             | R_100     | "No se pudo hacer conexión con el servidor"
+ Sistema             | R_101     | "No esta activo el convenio"
+ Sistema             | R_102     | "El convenio no tiene habilitado este servicio"
+ Sistema             | R_104     | "Error al cargar la imagen"
+ Sistema             | R_105     | "Error al guardar la imagen"
+ Sistema             | R_106     | "No se pudo procesar la imagen"
+ Sistema             | R_107     | "No se encuentra el parametro"
+ Sistema             | R_108     | "No se encuentra el parametro guidCiudadano"
+ Sistema             | R_109     | "No se encuentra el parametro type document"
+ Sistema             | R_110     | "No se encuentra el parametro número documento"
+ Sistema             | R_111     | "No cumple el minimo o maximo de longitud"
 
 [volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
