@@ -50,3 +50,5 @@ Parameter | Type | Description
 Every Object ``TransactionResponse "Successful" : true`` will be returned in onSuccess. And an Object or a List<> will be returned depending on the service.
 
 ## **Services** ##
+
+* [**Consult Agreement**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/consultAgreement)
