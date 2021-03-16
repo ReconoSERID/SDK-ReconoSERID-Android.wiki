@@ -53,4 +53,4 @@ Every Object ``TransactionResponse "Successful" : true`` will be returned in onS
 
 * [**Consult Agreement**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/consultAgreement)
 * [**Send OTP**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/send-OTP)
-* [**Send OTP**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Validate-OTP)
+* [**Validate OTP**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Validate-OTP)
