@@ -61,4 +61,5 @@ Every Object ``TransactionResponse "Successful" : true`` will be returned in onS
 * [**Validate Demographics Responses**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Validate-Demographic-Responses)
 * [**Validate Biometrics**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Validate-Biometrics)
 * [**Save Error Log**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Save-Error-Log)
+* [**Save Document**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Save-Document)
 
