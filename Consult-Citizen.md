@@ -97,47 +97,46 @@ ServicesOlimpia.getInstance().consultCitizen(GuidCitizen, new OlimpiaInterface.C
             }
         });
 ```
+**Consult Citizen by Document** ### **Consult Citizen by Document** ###
 
-### **Consultar Ciudadano por Documento** ###
-
-Método para devolver el guidCiudadano, enviando el documento
+Method to return the guidCitizen, sending document
 
 ```
-##Java
+#!java
 
 public void getSearchForDocument(@NotNull SearchForDocument searchId, @NotNull OlimpiaInterface.CallbackSearchForDocument listener)
 ```
 
-Parámetros de entrada 
+Input parameters 
 
-#### Parámetros ####
+#### Parameters ####
 
-Parámetro | Tipo | Requerido | Descripción
+Parameter | Type | Required | Description
 ------------------- | ------------- | ------------- | -------------
- searchId | SearchForDocument | SI | Objeto donde están los datos a enviar
- CallbackSearchForDocument| Callback | SI | Retorna un RespondSearchDocument y RespuestaTransaccion
+ searchId | SearchForDocument | SI | Object where the data to be sent is stored
+ CallbackSearchForDocument | Callback | YES | Returns a ResponseSearchDocument and ResponseTransaction
 
 #### SearchForDocument ####
 
-Parámetro | Tipo | Requerido | Descripción
+Parameter | Type | Required | Description
 ------------------- | ------------- | ------------- | -------------
- convenioGuid | String | SI | Convenio que se está utilizando
- numeroDocumento | String | SI | número del documento de la persona a consultar
+ conventionGuid | String | String | IF | Convention being used
+ numberDocument | String | SI | number of the document of the person to be queried
 
-Retorna RespondSearchDocument
+Returns RespondSearchDocument
 
-#### Parámetros RespondSearchDocument ####
+#### Parameters RespondSearchDocument ####
 
-Parámetro | Tipo | Descripción
+Parameter | Type | Description
 ------------------- | ------------- | ------------- 
- guidCiudadano | Objeto | Es el guidCiudadano asociado al ciudadano
- respuestaTransaccion| Objeto | Respuesta de la transacción
+ guidCitizen | Object | Is the guidCitizen associated with the citizen.
+ responseTransaction| Object | Response of the transaction
 
 ```
  
-y
+e.g.
 ```
-#Java
+#!java
 
 ServicesOlimpia.getInstance().getSearchForDocument(idDocument, new OlimpiaInterface.CallbackSearchForDocument() {
 
@@ -147,10 +146,10 @@ ServicesOlimpia.getInstance().getSearchForDocument(idDocument, new OlimpiaInterf
             }
 
             @Override
-            public void onError(RespuestaTransaccion transactionResponse) {
+            public void onError(ResponseTransaction transactionResponse) {
                
             }
         });
 ```
 
-[volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Services)
+[return to services](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Services)
