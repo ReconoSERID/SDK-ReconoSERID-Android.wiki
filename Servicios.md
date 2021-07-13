@@ -9,20 +9,6 @@
 LibraryReconoSer.init(this, guidConv, datos);
 ```
 
-
-Clase que inicializa el SDK, dagger y el singleton `ServicesOlimpia` desde se llamaran los servicios. Realizara un consultar convenio para poder guardar los servicios activos.
-
-
-```
-#!java
-
- public static void init(Application app, @NotNull String guidConv, @NotNull String datos) {
-        sComponent = DaggerAppComponent.builder().appModule(new AppModule(app)).build();
-        webService = ServicesOlimpia.getInstance();
-        webService.initServer(guidConv, datos);
-        context = app;
-    }
-```
 ## **ServicesOlimpia** ##
 
 Singleton desde donde puedes llamar los servicios. Todos los metodos estan compuestos por un callback que te devolvera `onSuccess` y `onError`.
