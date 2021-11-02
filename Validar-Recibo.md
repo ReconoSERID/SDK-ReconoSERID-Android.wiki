@@ -27,15 +27,16 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  ValidateReceiptIn | Object        | SI            | Object con parametros requeridos
  CallbackValidationReceipt| Callback     | SI            | Retorna un ValidateReceiptOut y RespuestaTransaccion
 
-## Parámetros GuardarBiometriaIn ##
+## Parámetros ValidateReceiptIn ##
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- GuidCiu            | String        | SI            | Identificación único del ciudadano
- IdServicio         | int           | SI            | Id del servicio
- SubTipo            | String        | SI            | Diferencia el servicio
- valor              | String        | SI            | Datos biométricos Base64
  formato            | String        | SI            | Tipo de formato de imagen
- datosAdi           | String        | SI            | Datos adicionales
+ guidProcesoConvenio| String        | SI            | Identificación único del proceso
+ idServicio         | int           | SI            | Id del servicio
+ image              | String        | SI            | Datos biométricos Base64
+ subTipo            | String        | SI            | Diferencia el servicio
  usuario            | String        | SI            | Usuario que guarda información
+ guidBillProcess    | String        | SI            | Identificación único del recibo de domicilio
+ 
 
