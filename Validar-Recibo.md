@@ -165,4 +165,30 @@ validateReceiptIn.setGuidProcesoConvenio(guidProcesoConvenio);
                 })
 
 ...
+
+```
+#!java
+
+GuardarBiometriaIn guardarBiometriaIn = new GuardarBiometriaIn();
+        guardarBiometriaIn.setGuidCiu(guidCiu);
+        guardarBiometriaIn.setIdServicio("5");
+        guardarBiometriaIn.setSubTipo(subtipo);
+        guardarBiometriaIn.setFormato("JPG_B64");
+        guardarBiometriaIn.setDatosAdi("");
+        guardarBiometriaIn.setUsuario("test");
+        guardarBiometriaIn.setValor(ImageUtils.getEncodedBase64FromFilePath(stringExtra));
+
+        ServicesOlimpia.getInstance().guardarBiometria(guardarBiometriaIn, new OlimpiaInterface.CallbackSaveBiometry() {
+            @Override
+            public void onSuccess(GuardarBiometria saveBiometry) {
+                //
+            }
+
+            @Override
+            public void onError(RespuestaTransaccion transactionResponse) {
+                //
+            }
+        });
+```
+[volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
