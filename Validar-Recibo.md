@@ -9,7 +9,7 @@ Los valores que retornan son unos porcentajes de validación que indican sí el 
 
 #!java
 
-public void consultCitizen(@NotNull ValidateReceiptIn validateReceiptIn, @NotNull CallbackValidationReceipt listener
+public void onValidationReceipt(@NotNull ValidateReceiptIn validateReceiptIn, @NotNull CallbackValidationReceipt listener)
 ```
 
 ```
