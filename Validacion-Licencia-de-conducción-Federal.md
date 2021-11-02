@@ -29,7 +29,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  ValidateFederalDriverLicenseIn  | Object        | SI            | Object con parametros requeridos
  CallbackValidationFederalDriverLicense| Callback| SI            | Retorna un ValidateFederalDriverLicenseOut y RespuestaTransaccion
 
-## Parámetros ValidateReceiptIn ##
+## Parámetros ValidateFederalDriverLicenseIn ##
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
@@ -45,30 +45,34 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 ```
 #!java
 
-public ValidateReceiptIn( String formato,    //Tipo de formato de imagen (B64_PDF, B64_JPG o B64_PNG)
+public ValidateFederalDriverLicenseIn( String formato,    //Tipo de formato de imagen (B64_PDF, B64_JPG o B64_PNG)
                           String guidProcesoConvenio,    //Identificación único del ciudadano
                           String idServicio, //Id del servicio
                           String image,      //Datos biométricos Base64
                           String subTipo,    //Diferencia el servicio
-                          String usuario)    //Usuario que guarda información 
+                          String usuario,    //Usuario que guarda información 
+                          String numLicencia,//Número de licencia asociado al documento
+                          String numMedPreventiva) //Número de medida preventiva asociado al documento 
                           
 ```
 
 ```
 #!Kotlin
 
-fun ValidateReceiptIn( formato : String ,    //Tipo de formato de imagen (B64_PDF, B64_JPG o B64_PNG)
+fun ValidateFederalDriverLicenseIn( formato : String ,    //Tipo de formato de imagen (B64_PDF, B64_JPG o B64_PNG)
                        guidProcesoConvenio : String ,    //Identificación único del ciudadano
                        idServicio : String , //Id del servicio
                        image : String ,      //Datos biométricos Base64
                        subTipo : String,     //Diferencia el servicio
-                       usuario : String)     //Usuario que guarda información 
+                       usuario : String,     //Usuario que guarda información 
+                       numLicencia : String, //Número de licencia asociado al documento
+                       numMedPreventiva : String) //Número de medida preventiva asociado al documento 
                           
 ```
 
-y devuelve la clase ValidateReceiptOut
+y devuelve la clase ValidateFederalDriverLicenseOut
 
-#### Parámetros ValidateReceiptOut ####
+#### Parámetros ValidateFederalDriverLicenseOut ####
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
@@ -103,13 +107,13 @@ fun Card(docProcess : String, //Datos asociados al recibo al recibo escaneado
 ```
 #!java
 
-public ValidateReceiptOut(Card card, Trasaccion trasaccion)
+public ValidateFederalDriverLicenseOut(Card card, Trasaccion trasaccion)
 ```
 
 ```
 #!Kotlin
 
-fun ValidateReceiptOut(card : Card, trasaccion : Trasaccion)                    
+fun ValidateFederalDriverLicenseOut(card : Card, trasaccion : Trasaccion)                    
 ```
 
 
@@ -119,17 +123,18 @@ ej:
 ```
 #!java
 
-ValidateReceiptIn validateReceiptIn = new ValidateReceiptIn();
-        validateReceiptIn.setGuidProcesoConvenio(guidProcesoConvenio);
-        validateReceiptIn.setIdServicio(28);
-        validateReceiptIn.setSubTipo(7);
-        validateReceiptIn.setFormato("JPG_B64");
-        validateReceiptIn.setUsuario("loremipsum@mail.com");
-        validateReceiptIn.setImage(ImageUtils.getEncodedBase64FromFilePath(stringExtra));
+ValidateFederalDriverLicenseIn validateFederalDriverLicenseIn = new ValidateFederalDriverLicenseIn();
+        validateFederalDriverLicenseIn.setGuidProcesoConvenio(guidProcesoConvenio);
+        validateFederalDriverLicenseIn.setIdServicio(28);
+        validateFederalDriverLicenseIn.setSubTipo(7);
+        validateFederalDriverLicenseIn.setFormato("JPG_B64");
+        validateFederalDriverLicenseIn.setUsuario("loremipsum@mail.com");
+        validateFederalDriverLicenseIn.setImage(ImageUtils.getEncodedBase64FromFilePath(stringExtra));
 
-        ServicesOlimpia.getInstance().onValidationReceipt(validateReceiptIn, new OlimpiaInterface.CallbackValidationReceipt() {
+        ServicesOlimpia.getInstance().onValidationFederalDriverLicense(validateFederalDriverLicenseIn, 
+                                      new OlimpiaInterface.CallbackValidationFederalDriverLicense() {
             @Override
-            public void onSuccess(ValidateReceiptOut validateReceiptOut) {
+            public void onSuccess(ValidateFederalDriverLicenseOut validateFederalDriverLicenseOut) {
                 //
             }
 
@@ -143,23 +148,22 @@ ValidateReceiptIn validateReceiptIn = new ValidateReceiptIn();
 ```
 #!Kotlin
 
-val validateReceiptIn = ValidateReceiptIn()
+val validateFederalDriverLicenseIn = ValidateFederalDriverLicenseIn()
 
-validateReceiptIn.setGuidProcesoConvenio(guidProcesoConvenio);
-
-        validateReceiptIn.formato = "JPG_B64"
-        validateReceiptIn.guidProcesoConvenio = guidProcesoConvenio
-        validateReceiptIn.idServicio = 28
-        validateReceiptIn.image = ImageUtils.getEncodedBase64FromFilePath(stringExtra)
-        validateReceiptIn.subTipo = 7
-        validateReceiptIn.usuario = "loremipsum@mail.com"
+        validateFederalDriverLicenseIn.setGuidProcesoConvenio(guidProcesoConvenio);
+        validateFederalDriverLicenseIn.formato = "JPG_B64"
+        validateFederalDriverLicenseIn.guidProcesoConvenio = guidProcesoConvenio
+        validateFederalDriverLicenseIn.idServicio = 28
+        validateFederalDriverLicenseIn.image = ImageUtils.getEncodedBase64FromFilePath(stringExtra)
+        validateFederalDriverLicenseIn.subTipo = 7
+        validateFederalDriverLicenseIn.usuario = "loremipsum@mail.com"
 
         ServicesOlimpia.getInstance()
-            .onValidationReceipt(
-                validateReceiptIn,
-                object : OlimpiaInterface.CallbackValidationReceipt {
+            .onValidationFederalDriverLicense(
+                validateFederalDriverLicenseIn,
+                object : OlimpiaInterface.CallbackValidationFederalDriverLicense {
 
-                    override fun onSuccess(validateReceiptOut: ValidateReceiptOut?) {
+                    override fun onSuccess(validateFederalDriverLicenseOut: ValidateFederalDriverLicenseOut?) {
                         //
                     }
 
