@@ -38,6 +38,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  subTipo            | String        | SI            | Diferencia el servicio
  usuario            | String        | SI            | Usuario que guarda información
  
+```
 #!java
 
 public ValidateReceiptIn( String formato,    //Tipo de formato de imagen (B64_PDF, B64_JPG o B64_PNG)
@@ -49,6 +50,7 @@ public ValidateReceiptIn( String formato,    //Tipo de formato de imagen (B64_PD
                           
 ```
 
+```
 #!Kotlin
 
 fun ValidateReceiptIn( formato : String ,    //Tipo de formato de imagen (B64_PDF, B64_JPG o B64_PNG)
