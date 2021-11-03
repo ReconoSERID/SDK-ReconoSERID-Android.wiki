@@ -20,14 +20,14 @@ fun onValidationDriverLicense(validateDriverLicenseIn : ValidateDriverLicenseIn,
                                      listener: CallbackValidationDriverLicense)
 ```
 
-Recibe como paramteros
+Recibe como parámteros
 
 ## Parámetros ##
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
  ValidateDriverLicenseIn  | Object        | SI            | Object con parametros requeridos
- CallbackValidationDriverLicense| Callback| SI            | Retorna un ValidateFederalDriverLicenseOut y RespuestaTransaccion
+ CallbackValidationDriverLicense| Callback| SI            | Retorna un ValidateDriverLicenseOut y RespuestaTransaccion
 
 ## Parámetros ValidateDriverLicenseIn ##
 
@@ -71,7 +71,7 @@ y devuelve la clase ValidateDriverLicenseOut
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
  Card               | Object        | Object con parámatros requeridos
- RespuestaTransaccion | List          | Respuesta de la transacción
+ RespuestaTransaccion | List        | Respuesta de la transacción
 
 
 ## Parámetros Card ##
@@ -101,13 +101,13 @@ fun Card(docProcess : String, //Datos asociados al recibo al recibo escaneado
 ```
 #!java
 
-public ValidateDriverLicenseOut(Card card, Trasaccion trasaccion)
+public ValidateDriverLicenseOut(Card card, RespuestaTransaccion respuestaTransaccion)
 ```
 
 ```
 #!Kotlin
 
-fun ValidateDriverLicenseOut(card : Card, trasaccion : Trasaccion)                    
+fun ValidateDriverLicenseOut(card : Card, respuestaTransaccion : RespuestaTransaccion)                    
 ```
 
 
