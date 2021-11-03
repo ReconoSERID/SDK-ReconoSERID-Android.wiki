@@ -1,4 +1,4 @@
-### **Validacion Licencia de conducción** ###
+### **Validacion Licencia de conducción Federal** ###
 
 Método para validar un recibo de la licencia de conducción federal para ciudadanos mexicanos, para determinar por medio de un código QR sí el ciudadano que se está registrando es la persona a quien pertenece la licencia de conducción federal que se está escaneando por medio de la cámara del dispositivo.
 
@@ -125,7 +125,7 @@ ej:
 
 ValidateFederalDriverLicenseIn validateFederalDriverLicenseIn = new ValidateFederalDriverLicenseIn();
         validateFederalDriverLicenseIn.setGuidProcesoConvenio(guidProcesoConvenio);
-        validateFederalDriverLicenseIn.setIdServicio(28);
+        validateFederalDriverLicenseIn.setIdServicio(35);
         validateFederalDriverLicenseIn.setSubTipo(7);
         validateFederalDriverLicenseIn.setFormato("JPG_B64");
         validateFederalDriverLicenseIn.setUsuario("loremipsum@mail.com");
@@ -153,7 +153,7 @@ val validateFederalDriverLicenseIn = ValidateFederalDriverLicenseIn()
         validateFederalDriverLicenseIn.setGuidProcesoConvenio(guidProcesoConvenio);
         validateFederalDriverLicenseIn.formato = "JPG_B64"
         validateFederalDriverLicenseIn.guidProcesoConvenio = guidProcesoConvenio
-        validateFederalDriverLicenseIn.idServicio = 28
+        validateFederalDriverLicenseIn.idServicio = 35
         validateFederalDriverLicenseIn.image = ImageUtils.getEncodedBase64FromFilePath(stringExtra)
         validateFederalDriverLicenseIn.subTipo = 7
         validateFederalDriverLicenseIn.usuario = "loremipsum@mail.com"
