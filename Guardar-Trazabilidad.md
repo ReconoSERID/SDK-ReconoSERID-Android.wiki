@@ -1,4 +1,4 @@
-### **Validación Licencia de conducción** ###
+### **Guardar Trazabilidad** ###
 
 Método para guardar la trazabilidad desde donde se está realizando el consumo de los servicios, para dicha trazabilidad se tiene en cuenta el tipo de evento que se desea guardar la trazabilidad.
 
