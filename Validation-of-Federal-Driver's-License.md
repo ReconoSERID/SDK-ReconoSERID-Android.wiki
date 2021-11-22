@@ -118,7 +118,7 @@ fun ValidateFederalDriverLicenseOut(card : Card, trasaccion : Trasaccion)
 ```
 
 
-ej:
+Ex:
 
 
 ```
