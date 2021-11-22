@@ -74,9 +74,9 @@ Parameter           | Type          |  Description
  RespuestaTransaccion | List        | Transaction response
 
 
-## Parámetros Card ##
+## Card Card Parameters ##
 
-Parámetro           | Tipo          |  Requerido    |  Descripción
+Parameter           | Type          |  Required    |  Description
 ------------------- | ------------- | ------------- | -------------
  docProcess         | String        | YES            | Data associated with the receipt to the scanned receipt
  estado             | String        | YES            | Request status
