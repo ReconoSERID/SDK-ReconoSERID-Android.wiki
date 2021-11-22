@@ -72,7 +72,7 @@ Parameter             | Type          |  Description
  RespuestaTransaccion | List          | Transaction response
 
 
-## Parámetros Card ##
+## Card Parameters ##
 
 Parameter           | Type          |  Required    |  Description
 ------------------- | ------------- | ------------- | -------------
