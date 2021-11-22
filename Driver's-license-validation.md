@@ -33,12 +33,12 @@ Parameter           | Type          |  Required    |  Description
 
 Parameter           | Type          |  Required    |  Description
 ------------------- | ------------- | ------------- | -------------
- formato            | String        | SI            | Image format type (B64_PDF, B64_JPG o B64_PNG)
- guidProcesoConvenio| String        | SI            | Unique identification of the process
- idServicio         | int           | SI            | Service ID
- image              | String        | SI            | Biometric data Base64
- subTipo            | String        | SI            | Service difference
- usuario            | String        | SI            | User saving information
+ formato            | String        | YES            | Image format type (B64_PDF, B64_JPG o B64_PNG)
+ guidProcesoConvenio| String        | YES            | Unique identification of the process
+ idServicio         | int           | YES            | Service ID
+ image              | String        | YES            | Biometric data Base64
+ subTipo            | String        | YES            | Service difference
+ usuario            | String        | YES            | User saving information
  
 ```
 #!java
