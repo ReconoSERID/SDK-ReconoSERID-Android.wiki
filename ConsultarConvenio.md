@@ -43,6 +43,7 @@ Parámetro           | Tipo          |  Descripción
 
 ej:
 
+
 ```
 #!java
 
@@ -59,5 +60,4 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
                          }
                    });
 ...
-
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)
