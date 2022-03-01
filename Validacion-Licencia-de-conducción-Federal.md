@@ -142,7 +142,8 @@ ValidateFederalDriverLicenseIn validateFederalDriverLicenseIn = new ValidateFede
             public void onError(RespuestaTransaccion transactionResponse) {
                 //
             }
-        });
+        }
+        );
 ```
 
 ```
