@@ -56,7 +56,6 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
 
                     @Override
                     public void onError(boolean estado, RespuestaTransaccion transactionResponse) {
-                         // Implementación
                          //
             }
         });
