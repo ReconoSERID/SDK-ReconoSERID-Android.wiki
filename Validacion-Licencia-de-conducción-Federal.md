@@ -141,9 +141,8 @@ ValidateFederalDriverLicenseIn validateFederalDriverLicenseIn = new ValidateFede
             @Override
             public void onError(RespuestaTransaccion transactionResponse) {
                 //
-            }
-        }
-        );
+                   }
+        });
 ```
 
 ```
