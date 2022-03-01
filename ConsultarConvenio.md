@@ -69,9 +69,10 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos
                     override fun onSuccess(estado: Boolean, serviciosConv: List<ServiciosConv>) {
                         // Implementación
                     }
-
-                   
-
+                    override fun onError(estado: Boolean, transactionResponse: RespuestaTransaccion?) {
+                        // Implementación
+                    }
+                })
 ...
 
 
