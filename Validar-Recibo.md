@@ -164,6 +164,6 @@ validateReceiptIn.setGuidProcesoConvenio(guidProcesoConvenio);
                     }
                 })
 
-...
+```
 
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
