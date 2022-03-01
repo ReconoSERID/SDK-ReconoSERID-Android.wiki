@@ -1,4 +1,4 @@
-### **Traer Token ** ###
+### **Traer Token** ###
 
 Método para obtener el token, que se necesitará para el consumo de los demás servicios.
 ```
