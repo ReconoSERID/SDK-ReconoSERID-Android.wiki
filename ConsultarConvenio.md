@@ -59,7 +59,7 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
 
                     }
                 }
-        );
+);
 ```
 
 ```
