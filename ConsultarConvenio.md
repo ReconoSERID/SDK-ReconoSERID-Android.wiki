@@ -41,6 +41,8 @@ Parámetro           | Tipo          |  Descripción
  esperaReintentos   | int           |  Tiempo de espera entre reintento  
 
 
+ej:
+
 ```
 #!java
 
@@ -60,7 +62,7 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
         );
 ```
 
-
+```
 #!Kotlin
 
 ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos
