@@ -63,8 +63,7 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
 ...
 #!Kotlin
 
-ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos
-                object : OlimpiaInterface.CallbackConsultAgreement {
+ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, object : OlimpiaInterface.CallbackConsultAgreement {
 
                     override fun onSuccess(estado: Boolean, serviciosConv: List<ServiciosConv>) {
                         // Implementación
@@ -75,5 +74,4 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos
                 })
 ...
 
-...
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)
