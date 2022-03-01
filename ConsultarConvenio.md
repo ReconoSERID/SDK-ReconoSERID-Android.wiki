@@ -26,7 +26,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 Respuesta: 
 
-## Parámetros ServiciosConv##
+## Parámetros ServiciosConv ##
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
