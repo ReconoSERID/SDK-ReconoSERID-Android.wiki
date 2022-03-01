@@ -58,6 +58,9 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
                          // Implementación
                          }
                    });
+...
+
+...
 #!Kotlin
 
 ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos
