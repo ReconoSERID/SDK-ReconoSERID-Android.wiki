@@ -7,6 +7,13 @@ acuerdo al id suministrado.
 
 public void consultarConvenio(@NotNull String guidConv, @NotNull String datos, @NotNull CallbackConsultAgreement callbackOlimpia)
 ```
+
+```
+#!Kotlin
+
+fun consultarConvenio(guidConv : String, datos : String,
+                                     listener: CallbackConsultAgreement)
+```
 Recibe como parametros un String guidConv, String datos, CallbackConsultAgreement listener.
 
 ## Parámetros ##
@@ -15,7 +22,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
  guidConv           | String        | SI            | Identificador único de convenio
  datos              | String        | SI            | Datos adicionales
- CallbackConsultAgreement | Callback      | SI            | Retorna un List<ServiciosConv> y RespuestaTransaccion
+ listener | CallbackConsultAgreement      | SI            | Retorna un List<ServiciosConv> y RespuestaTransaccion
 
 Respuesta: 
 
@@ -52,4 +59,21 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
                 }
         );
 ```
+
+
+#!Kotlin
+
+ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos
+                object : OlimpiaInterface.CallbackConsultAgreement {
+
+                    override fun onSuccess(estado: Boolean, serviciosConv: List<ServiciosConv>) {
+                        // Implementación
+                    }
+
+                    override fun onError(estado: Boolean, transactionResponse: RespuestaTransaccion?) {
+                        // Implementación
+                    }
+                })
+...
+
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)
