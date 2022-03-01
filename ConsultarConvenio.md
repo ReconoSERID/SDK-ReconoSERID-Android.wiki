@@ -72,5 +72,5 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos
                 })
 ...
 
-
+...
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)
