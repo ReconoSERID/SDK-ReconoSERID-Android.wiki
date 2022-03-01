@@ -67,10 +67,10 @@ ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, new OlimpiaInte
 ServicesOlimpia.getInstance().consultarConvenio(guidConv, datos, object : OlimpiaInterface.CallbackConsultAgreement {
 
                     override fun onSuccess(estado: Boolean, serviciosConv: List<ServiciosConv>) {
-                        //
+                        // Implementación
                     }
                     override fun onError(estado: Boolean, transactionResponse: RespuestaTransaccion?) {
-                        //
+                        // Implementación
                     }
 })
 ```
