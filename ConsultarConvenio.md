@@ -1,4 +1,4 @@
-### **Consultar Convenio ** ###
+### **Consultar Convenio** ###
 
 Método para consultar si el convenio del cliente se encuentra activo de
 acuerdo al id suministrado.
