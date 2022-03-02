@@ -77,6 +77,7 @@ public Ciudadano(String guidCiu,  //Identificador del ciudadano
                  String datosAdi) //Datos adicionales
 ```
 
+```
 #!Kotlin
 
 fun Ciudadano( guidCiu : String ,    //Identificador del ciudadano
@@ -99,14 +100,13 @@ Parámetro           | Tipo          |  Descripción
  terminado          | boolean       |  Es validación para saber si el ciudadano lo uso
 
 
+ej
+
 ```
 #!java
 
 public StatusCiudadano(String servicio, boolean terminado)
 ```
-
- 
-ej
 
 ```
 #!Kotlin
