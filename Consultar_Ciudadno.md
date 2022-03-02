@@ -9,6 +9,12 @@ etapa esta, y que servicios a concluido.
 public void consultarCiudadano(@NotNull String guidCiudadano, @NotNull CallbackConsultResident listener)
 ```
 
+```
+#!Kotlin
+
+fun consultarCiudadano(guidCiudadano : String, listener: CallbackConsultResident)
+```
+
 Parametros de entrada 
 
 #### Parámetros ####
@@ -34,6 +40,14 @@ Parámetro           | Tipo          |  Descripción
 public ConsultarCiudadano(Ciudadano ciudadano, //Es   el   objeto   que   describe   al ciudadano y los campos que este ya diligencio
                           List<StatusCiudadano> status, //Es una lista del objeto status con los   servicios   que probó   en   el sistema
                           RespuestaTransaccion respuestaTransaccion) //Respuesta de la transacción
+```
+
+```
+#!Kotlin
+
+fun ConsultarCiudadano(ciudadano : Ciudadano, //Es   el   objeto   que   describe   al ciudadano y los campos que este ya diligencio
+                       status : List<StatusCiudadano>, //Es una lista del objeto status con los   servicios   que probó   en   el sistema
+                       respuestaTransaccion: RespuestaTransaccion) // Respuesta de la transacción
 ```
 
 ## Parámetros Ciudadano ##
@@ -63,6 +77,19 @@ public Ciudadano(String guidCiu,  //Identificador del ciudadano
                  String datosAdi) //Datos adicionales
 ```
 
+#!Kotlin
+
+fun Ciudadano( guidCiu : String ,    //Identificador del ciudadano
+               guidConv : String ,   //Identificación única de convenio
+               tipoDoc : String ,    //Tipo de documento
+               numDoc : String ,     //Número del documento
+               email : String,       //Correo electrónico del cliente
+               codPais : String,     //Código del país 
+               celular : String,     //Número de teléfono móvil
+               datosAdi : String)    //Datos adicionales
+                          
+```
+
 
 ## Parámetros StatusCiudadano ##
 
@@ -81,21 +108,40 @@ public StatusCiudadano(String servicio, boolean terminado)
  
 ej
 
+```
+#!Kotlin
+
+fun StatusCiudadano(servicio : String, terminado: Boolean)
+```
 
 ```
 #!java
 
-ServicesOlimpia.getInstance().consultarCiudadano(GuidCiudadano, new OlimpiaInterface.CallbackConsultResident() {
+ServicesOlimpia.getInstance().consultarCiudadano(guidCiudadano, new OlimpiaInterface.CallbackConsultResident() {
             @Override
             public void onSuccess(ConsultarCiudadano consultResident) {
-                //
+                // Implementación
             }
 
             @Override
             public void onError(RespuestaTransaccion transactionResponse) {
-              //                
+              // Implementación                
             }
         });
+```
+
+```
+#!Kotlin
+
+ServicesOlimpia.getInstance().consultarCiudadano(guidCiudadano, object : OlimpiaInterface.CallbackConsultResident {
+
+                    override fun onSuccess(consultResident: ConsultarCiudadano) {
+                        // Implementación
+                    }
+                    override fun onError(transactionResponse: RespuestaTransaccion?) {
+                        // Implementación
+                    }
+})
 ```
 
 ### **Consultar Ciudadano por Documento** ###
@@ -106,6 +152,13 @@ Método para devolver el guidCiudadano, enviando el documento
 #!java
 
 public void getSearchForDocument(@NotNull SearchForDocument searchId, @NotNull OlimpiaInterface.CallbackSearchForDocument listener)
+```
+
+
+```
+#!Kotlin
+
+fun getSearchForDocument(searchId : SearchForDocument, listener: OlimpiaInterface.CallbackSearchForDocument)
 ```
 
 Parametros de entrada 
@@ -141,14 +194,27 @@ ServicesOlimpia.getInstance().getSearchForDocument(idDocument, new OlimpiaInterf
 
             @Override
             public void onSuccess(RespondSearchDocument respondSearchDocument) {
-                
+                // Implementación
             }
 
             @Override
             public void onError(RespuestaTransaccion transactionResponse) {
-               
+               // Implementación
             }
         });
 ```
+
+```
+#!Kotlin
+
+ServicesOlimpia.getInstance().getSearchForDocument(idDocument, object : OlimpiaInterface.CallbackSearchForDocument {
+
+                    override fun onSuccess(respondSearchDocument: RespondSearchDocument) {
+                        // Implementación
+                    }
+                    override fun onError(transactionResponse: RespuestaTransaccion?) {
+                        // Implementación
+                    }
+})
 
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
