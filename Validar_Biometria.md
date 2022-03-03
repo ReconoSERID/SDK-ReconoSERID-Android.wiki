@@ -90,7 +90,6 @@ ej:
  ValidarBiometriaIn data = new ValidarBiometriaIn();
         data.setGuiCiudadano(GuiCiudadano);
         data.setGuidProcesoConvenio(GuiCiudadano);
-        data.setIdServicio("JPG_B64");
         data.setFormato("JPG_B64");
         data.setIdServicio(5);
         data.setBiometria(ImageUtils.convert64String(pathFace));
@@ -114,7 +113,6 @@ ej:
         val validarBiometriaIn = ValidarBiometriaIn()
         validarBiometriaIn.guiCiudadano(GuiCiudadano);
         validarBiometriaIn.guidProcesoConvenio(GuiCiudadano);
-        validarBiometriaIn.idServicio("JPG_B64");
         validarBiometriaIn.formato("JPG_B64");
         validarBiometriaIn.idServicio(5);
         validarBiometriaIn.biometria(ImageUtils.convert64String(pathFace));
