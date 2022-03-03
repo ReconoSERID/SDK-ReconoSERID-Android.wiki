@@ -53,7 +53,7 @@ Retorna SolicitudProcesoOut
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
  procesoConvenioGuid  | String      |  Identificador único del proceso de convenio
- estadoProceso        | int         |  Descripción que informa si la petición a sido exitosa o no
+ estadoProceso        | int         |  Descripción que informa el estado del proceso
  guidCiu              | String      |  Identificador único del proceso del ciudadano
  RespuestaTransaccion | Object      |  Objeto que describe si el servicio fue o no consultado correctamente
 
