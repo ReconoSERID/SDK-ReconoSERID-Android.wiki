@@ -84,6 +84,7 @@ fun ValidarBiometria(esValido: boolean, //Es la aceptaci√≥n o no de la validaci√
 
 ej:
 
+```
 #!java
 
  ValidarBiometriaIn data = new ValidarBiometriaIn();
