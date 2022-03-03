@@ -62,7 +62,7 @@ Parámetro           | Tipo          |  Descripción
  esValido           | boolean       | Es la aceptación o no de la validación
  score              | String        | Es el puntaje máximo según la validación
  intentos           | Integer       | Cantidad de intentos realizados por el usuario
- RespuestaTransaccion| Object       | //Objeto que describe si el servicio fue o no consultado
+ RespuestaTransaccion| Object       | Objeto que describe si el servicio fue o no consultado
 
 ```
 #!java
