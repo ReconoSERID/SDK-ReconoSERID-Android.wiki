@@ -30,14 +30,14 @@ Retorna ConsultarCiudadano
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
- ciudadano          | Object        |  Es el objeto que describe al ciudadano y los campos que este ya diligencio
+ ciudadano          | Object        |  Es el objeto que describe al ciudadano y los campos que este ya diligenció
  status             | List          |  Es una lista del objeto status con los servicios que probó en el sistema
  respuestaTransaccion| Object       |  Respuesta de la transacción
 
 ```
 #!java
 
-public ConsultarCiudadano(Ciudadano ciudadano, //Es   el   objeto   que   describe   al ciudadano y los campos que este ya diligencio
+public ConsultarCiudadano(Ciudadano ciudadano, //Es   el   objeto   que   describe   al ciudadano y los campos que este ya diligenció
                           List<StatusCiudadano> status, //Es una lista del objeto status con los   servicios   que probó   en   el sistema
                           RespuestaTransaccion respuestaTransaccion) //Respuesta de la transacción
 ```
@@ -45,7 +45,7 @@ public ConsultarCiudadano(Ciudadano ciudadano, //Es   el   objeto   que   descri
 ```
 #!Kotlin
 
-fun ConsultarCiudadano(ciudadano : Ciudadano, //Es   el   objeto   que   describe   al ciudadano y los campos que este ya diligencio
+fun ConsultarCiudadano(ciudadano : Ciudadano, //Es   el   objeto   que   describe   al ciudadano y los campos que este ya diligenció
                        status : List<StatusCiudadano>, //Es una lista del objeto status con los   servicios   que probó   en   el sistema
                        respuestaTransaccion: RespuestaTransaccion) // Respuesta de la transacción
 ```
