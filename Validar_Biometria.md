@@ -9,6 +9,12 @@ guardada en la base de datos.
 public void validarBiometria(@NotNull ValidarBiometriaIn validarBiometriaIn, @NotNull CallbackValidateBiometry listener)
 ```
 
+```
+#!Kotlin
+
+fun validarBiometria(validarBiometriaIn : ValidarBiometriaIn, listener: CallbackValidateBiometry)                        
+```
+
 Se recibe como parametros 
 
 
