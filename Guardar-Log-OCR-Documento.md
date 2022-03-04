@@ -20,7 +20,7 @@ Recibe como paramteros
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- LogSaveOCR         | Object        | SI            | Object con parametros requeridos
+ LogSaveOCR         | Object        | SI            | Object con parámetros requeridos
  CallbackLogSaveOCR | Callback      | SI            | Retorna un RespondLogMobileResult
 
 
@@ -75,7 +75,7 @@ fun LogSaveOCR(ciudadanoGuid : String,    //Identificación único del ciudadano
                sexo : String)            // Genero del ciudadano
 ```
 
-y devuelve la clase GuardarBiometria
+y devuelve la clase RespondLogMobileResult
 
 #### Parámetros RespondLogMobileResult ####
 
