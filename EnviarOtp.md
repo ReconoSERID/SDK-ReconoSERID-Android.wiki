@@ -42,6 +42,14 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  mensaje            | String        | SI            | Mensaje que se le envía al usuario
 
 
+EnviarOTPIn
+
+Parámetro           | Tipo          |  Requerido    |  Descripción
+------------------- | ------------- | ------------- | -------------
+ guidCiudadano      | String        | SI            | Es el identificador único del ciudadano
+ guidProcesoConvenio | String       | SI            | Es el identificador único del proceso ciudadano
+ datosOTP           | Object        | SI            | Es una objeto que contiene los datos de la OTP
+
 Retorna EnviarOTP
 
 #### Parámetros EnviarOTP ####
@@ -64,15 +72,6 @@ public EnviarOTP( String guidOTP, //Identificador único del GUID obtenido con e
 fun EnviarOTP(guidOTP: String, //Identificador único del GUID obtenido con el OTP
               respuestaTransaccion: RespuestaTransaccion)  //Respuesta de la transacción
 ```
-
-
-EnviarOTPIn
-
-Parámetro           | Tipo          |  Requerido    |  Descripción
-------------------- | ------------- | ------------- | -------------
- guidCiudadano      | String        | SI            | Es el identificador único del ciudadano
- guidProcesoConvenio | String       | SI            | Es el identificador único del proceso ciudadano
- datosOTP           | Object        | SI            | Es una objeto que contiene los datos de la OTP
 
 Ej:
 ```
