@@ -20,8 +20,8 @@ Parametros de entrada
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- GetCitizenProcessIn     | Object     | SI            | Objeto asociado a la consulta del proceso del ciudadano
- CallbackGetCitizenProcess | Callback   | SI          | Retorna un GetCitizenProcessOut y RespuestaTransaccion
+ GetCitizenProcessIn       | Object     | SI            | Objeto asociado a la consulta del proceso del ciudadano
+ CallbackGetCitizenProcess | Callback   | SI          | Retorna un RespondComparasionFace y RespuestaTransaccion
 
 ## Parámetros ConsultarFuenteIn ##
 
@@ -83,7 +83,7 @@ Ej:
             }
 
             @Override
-            public void onError(RespuestaTransaccion transactionResponse) {
+            public void onError(RespuestaTransaccion respuestaTransaccion) {
                 // Implementación 
             }
         });
