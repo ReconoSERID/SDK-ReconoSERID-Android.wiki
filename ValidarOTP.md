@@ -9,6 +9,12 @@ envió el ciudadano.
 public void validarOTP(@NotNull String guidOTP, @NotNull String oTP, @NotNull CallbackValidateOTP listener)
 ```
 
+```
+#!Kotlin
+
+fun validarOTP(guidOTP : String,  oTP : String, listener: CallbackValidateOTP)
+```
+
 Parametro de entrada 
 
 ## Parámetros ##
@@ -19,14 +25,29 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  oTP                | String        | SI            | Es una cadena que contiene un código de verificación
  CallbackValidateOTP | Callback     | SI            | Retorna un ValidarOTP y RespuestaTransaccion
 
+
 Recibe ValidarOTP
 
 ## Parámetros ValidarOTP ##
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
- esValida           | boolean       |  Es la respuesta de la validación que se realizó con la OTP
+ esValida           | Boolean       |  Es la aceptación o no de la validación
  respuestaTransaccion| Object       |  Respuesta de la transacción
+
+```
+#!java
+
+public ValidarOTP( Boolean esValida, //Es la aceptación o no de la validación
+                  RespuestaTransaccion respuestaTransaccion)  //Respuesta de la transacción
+```
+
+```
+#!Kotlin
+
+fun ValidarOTP(Boolean: esValida, //Es la aceptación o no de la validación
+              respuestaTransaccion: RespuestaTransaccion)  //Respuesta de la transacción
+```
 
 
 Ej:
@@ -45,4 +66,21 @@ ServicesOlimpia.getInstance().validarOTP(guidOTP, oTP, new OlimpiaInterface.Call
             }
         });
 ```
+
+```
+#!Kotlin
+
+           
+ ServicesOlimpia.getInstance()
+                .validarOTP(guidOTP, oTP, object : CallbackValidateOTP {
+                    override fun onSuccess(validarOTP: ValidarOTP) {
+                        // Implementación 
+                    }
+
+                    override fun onError(respuestaTransaccion: RespuestaTransaccion) {
+                        // Implementación 
+                    }
+                })
+```
+
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
