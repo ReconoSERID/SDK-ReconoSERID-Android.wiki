@@ -8,13 +8,19 @@ Método para guardar la información del registro de un ciudadano.
 public void guardarCiudadano(@NotNull CiudadanoIn guardarCiudadanoIn, @NotNull CallbackSaveResident listener)
 ```
 
+```
+#!Kotlin
+
+fun guardarCiudadano(guardarCiudadanoIn : CiudadanoIn, listener: CallbackSaveResident)
+```
+
 Recibe 
 
 #### Parámetros ####
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- CiudadanoIn        | Object        | SI            | Identificador único de convenio
+ CiudadanoIn        | Object        | SI            | Objeto asociado al guardado de un ciudadano
  CallbackSaveResident  | Callback   | SI            | Retorna un GuardarCiudadano y RespuestaTransaccion
 
 
@@ -22,12 +28,13 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
-guidCiu       | String        | SI            | Identificador único del ciudadano
+ guidCiu       | String        | SI            | Identificador único del ciudadano
  guidConv      | String        | SI            | Identificador único de convenio
  tipoDoc       | String        | SI            | Tipo de documento del ciudadano asociado al ciudadano
+ numDoc        | String        | SI            | Número de documento del ciudadano asociado al ciudadano
  email         | String        | SI            | Correo electrónico del ciudadano asociado al ciudadano
  codPais       | String        | SI            | Identificador asociado a la nacionalidad del ciudadano
- celular       | String        | SI            | Número de celular del ciudadano asociado al ciudadano
+ celular       | String        | SI            | Número de celular asociado al ciudadano
  datosAdi      | String        | SI            | Datos adicionales del ciudadano
  procesoConvenioGuid  | String | SI            | Identificador único del proceso del convenio
  asesor        | String        | SI            | Nombre asociado al asesor
@@ -45,11 +52,28 @@ guidCiu       | String        | SI            | Identificador único del ciudada
                     String codPais, //Código del país 
                     String celular,  //Número de teléfono móvil
                     String datosAdi, //Datos adicionales
-                    String procesoConvenioGuid,
-                    String asesor,
-                    String sede) 
+                    String procesoConvenioGuid, //Identificador único del proceso del convenio
+                    String asesor,    //Nombre asociado al asesor
+                    String sede)      //Código numérico de la sede asociado al asesor
 ```
- y devuleve una clase GuardarCiudadno
+
+```
+#!Kotlin
+
+         fun CiudadanoIn(guidCiu : String,   //Identificador del ciudadano
+                         guidConv : String, //Identificación única de convenio
+                         tipoDoc : String,  //Tipo de documento
+                         numDoc : String,  //Número del documento
+                         email : String,   //Correo electrónico del cliente
+                         codPais : String, //Código del país 
+                         celular : String,  //Número de teléfono móvil
+                         datosAdi : String, //Datos adicionales
+                         procesoConvenioGuid : String, //Identificador único del proceso del convenio
+                         asesor : String,    //Nombre asociado al asesor
+                         sede : String)      //Código numérico de la sede asociado al asesor
+```
+
+y devuleve una clase GuardarCiudadno
 
 ## Parámetros GuardarCiudadno ##
 
@@ -83,6 +107,23 @@ public GuardarCiudadano(String guidCiu,      //Identificador único del ciudadan
                         RespuestaTransaccion respuestaTransaccion) //Respuesta de la transacción
 ```
 
+
+```
+#!Kotlin
+
+   fun GuardarCiudadano(guidCiu : String,      //Identificador único del ciudadano 
+                        primerNombre : String,  //Primer nombre del ciudadano
+                        segundoNombre : String, //Segundo nombre del ciudadano
+                        primerApellido : String, //Primer apellido del ciudadano
+                        segundoApellido : String, //Segundo apellido del ciudadano
+                        vivo : Boolean, //Indica si está vivo el ciudadano
+                        estadoDoc : String, //Estado del documento
+                        fechaExp : String, //Fecha de expedición del documento
+                        fechaNac : String, //Fecha de nacimiento del ciudadano
+                        localizacion : String, //Usuario que guardó la información
+                        respuestaTransaccion : RespuestaTransaccion) //Respuesta de la transacción
+```
+
 ej:
 ```
 #!java
@@ -96,6 +137,9 @@ ej:
         ciudadano.setCodPais(CodPais); //Código del país 
         ciudadano.setCelular(Celular); //Número de teléfono móvil
         ciudadano.setDatosAdi(DatosAdi); //Datos adicionales
+        ciudadano.setCodPais(ProcesoConvenioGuid); //Identificador único del proceso del convenio
+        ciudadano.setCelular(Asesor); //Nombre asociado al asesor
+        ciudadano.setDatosAdi(Sede);  //Código numérico de la sede asociado al asesor
 
         ServicesOlimpia.getInstance().guardarCiudadano(ciudadano, new OlimpiaInterface.CallbackSaveResident() {
             @Override
@@ -108,6 +152,34 @@ ej:
                 //
             }
         });
+```
+
+```
+#!Kotlin
+
+    val ciudadano = CiudadanoIn();
+        ciudadano.guidConv(GuidConv); //Identificación única de convenio
+        ciudadano.guidCiu(GuidCiu); //Identificador del ciudadano
+        ciudadano.tipoDoc(TipoDoc); //Tipo de documento
+        ciudadano.numDoc(NumDoc); //Número del documento
+        ciudadano.email(Email); //Correo electrónico del cliente
+        ciudadano.codPais(CodPais); //Código del país 
+        ciudadano.celular(Celular); //Número de teléfono móvil
+        ciudadano.datosAdi(DatosAdi); //Datos adicionales
+        ciudadano.codPais(ProcesoConvenioGuid); //Identificador único del proceso del convenio
+        ciudadano.celular(Asesor); //Nombre asociado al asesor
+        ciudadano.datosAdi(Sede);  //Código numérico de la sede asociado al asesor
+      
+            ServicesOlimpia.getInstance()
+                .guardarCiudadano(ciudadano, object : CallbackSaveResident {
+                    override fun onSuccess(saveResident: GuardarCiudadano) {
+                        // Implementación 
+                    }
+
+                    override fun onError(respuestaTransaccion: RespuestaTransaccion) {
+                        // Implementación 
+                    }
+                })
 ```
 
 [volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
