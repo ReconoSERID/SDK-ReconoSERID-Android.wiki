@@ -11,6 +11,7 @@ public void validarDocumento() {
         Intent intent = new Intent(this, GeneralDocumentActivity.class);
         intent.putExtra(IntentExtras.TEXT_SCAN, "Documento");
         intent.putExtra(IntentExtras.TYPE_DOCUMENT, "Tipo de documento");  //Depende del tipo de documento del pais
+        intent.putExtra(IntentExtras.GUID_PROCESS_AGREEMENT, "guidProcesoConvenio");  //Identificación único del proceso del convenio
         startActivityForResult(intent, GENERAL_DOCUMENT);                  //Importante saber que GENERAL_DOCUMENT = 5
     }
 ```
@@ -22,6 +23,7 @@ public void validarDocumento() {
         val intent = Intent(this, GeneralDocumentActivity::class.java)
         intent.putExtra(IntentExtras.TEXT_SCAN, "Documento")
         intent.putExtra( IntentExtras.TYPE_DOCUMENT, "Tipo de documento") //Depende del tipo de documento del pais
+        intent.putExtra(IntentExtras.GUID_PROCESS_AGREEMENT, "guidProcesoConvenio");  //Identificación único del proceso del convenio
         startActivityForResult(
             intent,
             GENERAL_DOCUMENT
@@ -157,6 +159,7 @@ public void validarDocumento() {
         Intent intent = new Intent(this, GeneralDocumentActivity.class);
         intent.putExtra(IntentExtras.TEXT_SCAN, "Documento");
         intent.putExtra(IntentExtras.TYPE_DOCUMENT, "Tipo de documento");  //Depende del tipo de documento del pais
+        intent.putExtra(IntentExtras.GUID_PROCESS_AGREEMENT, "guidProcesoConvenio");  //Identificación único del proceso del convenio
         startActivityForResult(intent, GENERAL_DOCUMENT);                  //Importante saber que GENERAL_DOCUMENT = 5
     }
 
@@ -202,10 +205,8 @@ public void validarDocumento() {
     fun validarDocumento() {
         val intent = Intent(this, GeneralDocumentActivity::class.java)
         intent.putExtra(IntentExtras.TEXT_SCAN, "Documento")
-        intent.putExtra(
-            IntentExtras.TYPE_DOCUMENT,
-            "Tipo de documento"
-        ) //Depende del tipo de documento del pais
+        intent.putExtra(IntentExtras.TYPE_DOCUMENT, "Tipo de documento") //Depende del tipo de documento del pais
+        intent.putExtra(IntentExtras.GUID_PROCESS_AGREEMENT, "guidProcesoConvenio");  //Identificación único del proceso del convenio
         startActivityForResult(intent, GENERAL_DOCUMENT) //Importante saber que GENERAL_DOCUMENT = 5
     }
 
