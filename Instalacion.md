@@ -22,6 +22,16 @@ jcenter()
         }
 ```
 
+```
+#!Kotlin
+
+jcenter()
+        maven {
+            url 'https://jitpack.io'
+            credentials { username authToken }
+        }
+```
+
 
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
