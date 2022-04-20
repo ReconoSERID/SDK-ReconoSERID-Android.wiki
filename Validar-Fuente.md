@@ -127,13 +127,13 @@ DataComparisonFace dataComparisonFace = new DataComparisonFace();
 ```
 #!Kotlin
 
-DataValidateFace dataValidateFace = DataValidateFace();
-        dataValidateFace.guidConvenio(guidConvenio);
-        dataValidateFace.codigoPais(codigoPais);
-        dataValidateFace.formato(formato);
-        dataValidateFace.imagen(imagen);
-        dataValidateFace.numDocumento(numDocumento);
-        dataValidateFace.tipoDocumento(tipoDocumento);
+DataValidateFace dataValidateFace = DataValidateFace()
+        dataValidateFace.guidConvenio(guidConvenio)
+        dataValidateFace.codigoPais(codigoPais)
+        dataValidateFace.formato(formato)
+        dataValidateFace.imagen(imagen)
+        dataValidateFace.numDocumento(numDocumento)
+        dataValidateFace.tipoDocumento(tipoDocumento)
 
       
             ServicesOlimpia.getInstance()
