@@ -15,41 +15,54 @@ En build.gradle Project debes agregar
 ```
 #!java
 
-jcenter()
+allprojects {
+    repositories {
+        jcenter()
         maven {
             url 'https://jitpack.io'
             credentials { username authToken }
         }
+   }
+}
 ```
 
 ```
 #!Kotlin
 
-jcenter()
+allprojects {
+    repositories {
+        jcenter()
         maven {
             url 'https://jitpack.io'
             credentials { username authToken }
         }
+   }
+}
 ```
 
 
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
 
-Versión actual 1.5.8
+Versión actual 1.5.15-beta5
 
-versión anterior 1.5.5
+versiones anteriores 1.5.5 & 1.5.8
 
-### 1.5.5
+### 1.5.15-beta5
 
 Para esta nueva versión se cambio la forma de integración del SDK, se debe realizar la siguiente implementación:
 
-``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.5:staging@aar") { transitive = true }```
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:staging@aar") { transitive = true }```
 
-Para ambiente de pruebas colocar **staging** para producción **production** 
+Para ambiente de desarrollo colocar **develop**
 
 Ejemplo
-implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.5:**ambiente**@aar") { transitive = true }
+implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:**ambiente**@aar") { transitive = true }
+
+Para ambiente de pruebas para producción **production** 
+
+Ejemplo
+implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:**ambiente**@aar") { transitive = true }
 
 ![](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/library%20154.jpg)
 
@@ -62,12 +75,25 @@ Adicional en el build.gradle Module agrega dentro de android:
 Mejoras en la lectura de documentos Colombianos (CC, TI y CE)
 Se cambia mascara en biometria facial
 
+### Update 1.5.15-beta5
+
+Mejoras en la lectura de documentos Colombianos, lectura de documentos adicionales y extranjeros.
+Mascara mejorada para lectura de documentos y validación de biometría facial.
+Actualizaciones y optimizaciones en varios servicios.
+
+
+Adicional en el build.gradle Module agrega dentro de android:
+
 ```
-#!java
+#!java & !Kotlin
 
  compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
         targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+ kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
     }
 ```
 
