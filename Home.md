@@ -17,9 +17,15 @@ Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios
 
    
 ```
-#!android
+#!Java
 
 LibraryReconoSer.init(this, getApplicationContext(), "Identificador único de convenio", "Datos adicionales");
+```
+
+```
+#!Kotlin
+
+LibraryReconoSer.init(this, applicationContext, "Identificador único de convenio", "Datos adicionales")
 ```
 
 ![](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/3266264550-initSdk.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586798035&Signature=O90pwmHLG%2BNBd0KmoEgLSnYdWgc%3D)
