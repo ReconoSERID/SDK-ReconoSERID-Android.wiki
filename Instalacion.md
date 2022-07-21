@@ -106,12 +106,12 @@ Para esta nueva versión se cambio la forma de integración del SDK, se debe rea
 Para ambiente de desarrollo colocar **develop**
 
 Ejemplo
-``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.6.0:develop@aar") { transitive = true }
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.6.0:develop@aar") { transitive = true }```
 
 Para ambiente de pruebas para producción **production** 
 
 Ejemplo
-``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:producción@aar") { transitive = true }
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:producción@aar") { transitive = true }```
 
 ![](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/library%20154.jpg)
 
@@ -121,14 +121,14 @@ Sin embargo, una forma mas elegante, simple y fácil de implementar se puede rea
     flavorSDK = 'develop'
     sdkVersion = '1.6.0'
     reconoserIdVersion = "org.bitbucket.reconoser_id.sdk_android:reconosersdk:$sdkVersion:$flavorSDK@aar"
-}
+}```
 
 Siendo para este ejemplo "flavorSDK", uno de los ambientes de desarrollos anteriormente nombrados, "sdkVersion" la versión del sdk a implementar, mientras que "reconoserIdVersion" la implementación completa de la librería donde se aloja el SDK.
 
 Adicionalmente, en el build.gradle app solo con la siguiente linea de código se puede descargar e implementar la librería del SDK, ya que en build.gradle Module se realizó la concatenación de caracteres (Strings) para su respectiva implementación:
 
  ``` /* ReconoSER ID */
-    implementation("$reconoserIdVersion"){ transitive = true }
+    implementation("$reconoserIdVersion"){ transitive = true }```
 
 
 ![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=KgJpk%2F%2F%2Bg%2BlHcUU%2FrzcEr4YDR%2F0%3D)
