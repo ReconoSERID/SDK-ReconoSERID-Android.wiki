@@ -127,6 +127,8 @@ ext {
 }
 ```
 
+```Imagen de ext aquí```
+
 Siendo para este ejemplo "flavorSDK", uno de los ambientes de desarrollos anteriormente nombrados, "sdkVersion" la versión del sdk a implementar, mientras que "reconoserIdVersion" la implementación completa de la librería donde se aloja el SDK.
 
 Adicionalmente, en el build.gradle app solo con la siguiente linea de código se puede descargar e implementar la librería del SDK, ya que en build.gradle Module se realizó la concatenación de caracteres (Strings) para su respectiva implementación:
@@ -135,6 +137,8 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
  /* ReconoSER ID */
     implementation("$reconoserIdVersion"){ transitive = true }
 ```
+
+```Imagen de implementación aquí```
 
 ![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=KgJpk%2F%2F%2Bg%2BlHcUU%2FrzcEr4YDR%2F0%3D)
 
