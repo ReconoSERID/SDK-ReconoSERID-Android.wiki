@@ -127,7 +127,7 @@ ext {
 }
 ```
 
-```Imagen de ext aquí```
+![token.jpg](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/Ext.png)
 
 Siendo para este ejemplo "flavorSDK", uno de los ambientes de desarrollos anteriormente nombrados, "sdkVersion" la versión del sdk a implementar, mientras que "reconoserIdVersion" la implementación completa de la librería donde se aloja el SDK.
 
