@@ -106,11 +106,13 @@ Para esta nueva versión se cambio la forma de integración del SDK, se debe rea
 Para ambiente de desarrollo colocar **develop**
 
 Ejemplo
+
 ``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.6.0:develop@aar") { transitive = true }```
 
 Para ambiente de pruebas para producción **production** 
 
 Ejemplo
+
 ``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:producción@aar") { transitive = true }```
 
 ![](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/library%20154.jpg)
