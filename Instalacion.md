@@ -136,7 +136,6 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
     implementation("$reconoserIdVersion"){ transitive = true }
 ```
 
-
 ![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=KgJpk%2F%2F%2Bg%2BlHcUU%2FrzcEr4YDR%2F0%3D)
 
 
