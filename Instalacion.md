@@ -119,11 +119,13 @@ Ejemplo
 
 Sin embargo, una forma mas elegante, simple y fácil de implementar se puede realizar en el build.gradle Module dentro de android:
 
-``` ext {
+``` 
+ext {
     flavorSDK = 'develop'
     sdkVersion = '1.6.0'
     reconoserIdVersion = "org.bitbucket.reconoser_id.sdk_android:reconosersdk:$sdkVersion:$flavorSDK@aar"
-}```
+}
+```
 
 Siendo para este ejemplo "flavorSDK", uno de los ambientes de desarrollos anteriormente nombrados, "sdkVersion" la versión del sdk a implementar, mientras que "reconoserIdVersion" la implementación completa de la librería donde se aloja el SDK.
 
