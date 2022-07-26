@@ -5,13 +5,13 @@ Método para finalizar el proceso de un ciudadano que se encuentra en la base de
 ```
 #!java
 
-public void onFinishProcess(@NotNull String idProceso, @NotNull CallbackFinishProcess listener)
+public void onFinishProcess(@NotNull String idProceso, @NotNull boolean estado, @NotNull CallbackFinishProcess listener)
 ```
 
 ```
 #!Kotlin
 
-fun onFinishProcess(idProceso : String, listener: CallbackFinishProcess)
+fun onFinishProcess(idProceso : String, estado: Boolean, listener: CallbackFinishProcess)
 ```
 
 Parametros de entrada 
@@ -21,9 +21,10 @@ Parametros de entrada
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
  idProceso          | String        | SI            | Id asociado al proceso a finalizar
+ estado             | Boolean       | SI            | Boolean requerido para finalizar correctamente el proceso, debe ir en true
  CallbackFinishProcess | Callback   | SI            | Retorna un Boolean y RespuestaTransaccion
 
-Retorna GetCitizenProcessOut
+Retorna RespondFinishProcess
 
 #### Parámetros Boolean ####
 
@@ -37,7 +38,9 @@ Ej:
 ```
 #!java
 
-        ServicesOlimpia.getInstance().finishProcess(idProceso, new OlimpiaInterface.CallbackFinishProcess() {
+        //This state is always true when the process is successful finish
+        boolean state = true;
+        ServicesOlimpia.getInstance().finishProcess(idProceso, state, new OlimpiaInterface.CallbackFinishProcess() {
             @Override
             public void onSuccess(Boolean esExitosa) {
                 // Implementación 
@@ -53,8 +56,11 @@ Ej:
 ```
 #!Kotlin
       
+//This state is always true when the process is successful finish
+        val state : Boolean = true
+
             ServicesOlimpia.getInstance()
-                .finishProcess(idProceso, object : CallbackFinishProcess {
+                .finishProcess(idProceso, state, object : CallbackFinishProcess {
                     override fun onSuccess(esExitosa: Boolean) {
                         // Implementación 
                     }
