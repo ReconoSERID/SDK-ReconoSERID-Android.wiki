@@ -12,7 +12,7 @@ public void enviarOTP(@NotNull EnviarOTPIn enviarOTPIn, @NotNull DatosOTP datosO
 ```
 #!Kotlin
 
-fun enviarOTP(enviarOTPIn : EnviarOTPIn, listener: CallbackGetCitizenProcess)
+fun enviarOTP(enviarOTPIn : EnviarOTPIn, listener: CallbackSendOTP)
 ```
 
 Parametros de entrada 
