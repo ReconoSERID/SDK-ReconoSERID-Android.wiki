@@ -24,6 +24,11 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  consultStepsIn     | ConsultStepsIn| SI            | Es una objeto que contiene los datos de la consulta de los pasos
  CallbackConsultSteps | Callback    | SI            | Retorna un ConsultStepsOut y RespuestaTransaccion
 
+## Parámetros ConsultStepsIn ##
+
+Parámetro           | Tipo          |  Requerido    |  Descripción
+------------------- | ------------- | ------------- | -------------
+ guidProcesoConvenio| String        | SI            | Identificación único del proceso del convenio
 
 ```
 #!java
