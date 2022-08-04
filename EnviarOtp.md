@@ -41,15 +41,6 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  tipoOTP            | String        | SI            | Es el identificador puede ser "MAIL" o "SMS"
  mensaje            | String        | SI            | Mensaje que se le envía al usuario
 
-
-EnviarOTPIn
-
-Parámetro           | Tipo          |  Requerido    |  Descripción
-------------------- | ------------- | ------------- | -------------
- guidCiudadano      | String        | SI            | Es el identificador único del ciudadano
- guidProcesoConvenio | String       | SI            | Es el identificador único del proceso ciudadano
- datosOTP           | Object        | SI            | Es una objeto que contiene los datos de la OTP
-
 Retorna EnviarOTP
 
 #### Parámetros EnviarOTP ####
