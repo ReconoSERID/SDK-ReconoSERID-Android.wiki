@@ -157,7 +157,8 @@ RequestValidationIn requestValidationIn = new RequestValidationIn();
         requestValidationIn.setAsesor("asesor");
         requestValidationIn.setCelular("celular"); 
         requestValidationIn.setCiudadanoData(CiudadanoData());  //Se crea el objeto vacío, ya que es opcional
-        consultSrequestValidationIntepsIn.setClave("clave"); 
+        requestValidationIn.setClave("clave"); 
+        requestValidationIn.setCodigoCliente("codigoCliente"); 
         requestValidationIn.setConsultaFuentes(true);
         requestValidationIn.setEmail("email"); 
         requestValidationIn.setGuidConv("guidConv"); 
