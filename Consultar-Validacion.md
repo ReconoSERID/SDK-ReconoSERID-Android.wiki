@@ -1,4 +1,4 @@
-### **Consultar Pasos ** ###
+### ** Consultar Validacion ** ###
 
 Método para consultar una solicitud de validación
 
