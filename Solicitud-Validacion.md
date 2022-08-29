@@ -54,7 +54,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  primerApellido     | String        | SI            | Primer apellido del solicitante
  primerNombre       | String        | SI            | Primer nombre del solicitante
  segundoApellido    | String        | SI            | Segundo apellido del solicitante
- segundoNombre      | String        | SI            | Segundo ombre del solicitante
+ segundoNombre      | String        | SI            | Segundo nombre del solicitante
 
 ```
 #!java
