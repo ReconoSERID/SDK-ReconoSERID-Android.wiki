@@ -1,6 +1,6 @@
-### ** Consultar Validacion ** ###
+### ** Consultar Validación ** ###
 
-Método para consultar una solicitud de validación
+Método para consultar una validación
 
 ```
 #!java
