@@ -34,7 +34,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  guidCiu            | String        | SI            | Identificador del ciudadano creado
  reverso            | Objeto        | SI            | Información asociada al reverso del documento
  usuario            | String        | SI            | Nombre del asesor que se entregó con las credenciales del convenio
- trazabilidad       | Objeto        | Opcional      | Trazabilidad del dispositivo que envía la información
+ trazabilidad       | Objeto        | Opcional      | Trazabilidad del dispositivo que envía la información (opcional) 
  logsOcrbarcode     | Objeto        | SI            | Logs asociados al anverso, reverso y barcode del documento
 
 
@@ -138,7 +138,7 @@ public SaveDocumentSidesIn( Anverso anverso,               //Información asocia
                           String guidCiu,                  //Identificador del ciudadano creado  
                           Reverso reverso,                 //Información asociada al reverso del documento
                           String usuario,                  //Nombre del asesor que se entregó con las credenciales del convenio
-                          Trazabilidad trazabilidad,       //Trazabilidad del dispositivo que envía la información
+                          Trazabilidad trazabilidad,       //Trazabilidad del dispositivo que envía la información (opcional) 
                           LogsOcrbarcode logsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento                               
 ```
 
@@ -151,7 +151,7 @@ fun RequestValidationIn( anverso : Anverso,                 //Información asoci
                          guidCiu : String,                  //Identificador del ciudadano creado 
                          reverso : Reverso,                 //Información asociada al reverso del documento
                          usuario : String,                  //Nombre del asesor que se entregó con las credenciales del convenio
-                         trazabilidad : Trazabilidad,       //Trazabilidad del dispositivo que envía la información
+                         trazabilidad : Trazabilidad,       //Trazabilidad del dispositivo que envía la información (opcional) 
                          logsOcrbarcode : LogsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento                               
 ```
 
@@ -293,7 +293,7 @@ public SaveDocumentSidesIn( Anverso anverso,               //Información asocia
                           String guidCiu,                  //Identificador del ciudadano creado  
                           Reverso reverso,                 //Información asociada al reverso del documento
                           String usuario,                  //Nombre del asesor que se entregó con las credenciales del convenio
-                          Trazabilidad trazabilidad,       //Trazabilidad del dispositivo que envía la información
+                          Trazabilidad trazabilidad,       //Trazabilidad del dispositivo que envía la información (opcional) 
                           LogsOcrbarcode logsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento  
 
 #!java
