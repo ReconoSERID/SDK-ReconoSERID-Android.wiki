@@ -39,7 +39,7 @@ Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
  Datos              | Object        | Objeto que contiene la solicitud del ciudadano
  DataError          | Object        | Objeto que describe si el servicio fue o no consultado correctamente
- RespuestaTransaccion | Object      | Objeto que contiene la solicitud del ciudadano
+ RespuestaTransaccion | Object      | Objeto que describe si el servicio fue o no consultado
 
 #### Parámetros Datos ####
 
