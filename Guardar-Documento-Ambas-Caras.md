@@ -302,7 +302,7 @@ SaveDocumentSidesIn saveDocumentSidesIn = new SaveDocumentSidesIn();
         saveDocumentSidesIn.setAnverso(Anverso());                          //Información asociada al anverso del documento
         saveDocumentSidesIn.setGuidProcesoConvenio("guidProcesoConvenio");  //Identificador del proceso
         saveDocumentSidesIn.setDatosAdi("datosAdi");                        //Tipo de documento a almacenar ( CC, CE, TI, etc)
-        saveDocumentSidesIn.setGuidCiu("guidCiu";                           //Identificador del ciudadano creado  
+        saveDocumentSidesIn.setGuidCiu("guidCiu");                           //Identificador del ciudadano creado  
         saveDocumentSidesIn.setReverso(Reverso());                          //Información asociada al reverso del documento
         saveDocumentSidesIn.setUsuario("usuario");                          //Nombre del asesor que se entregó con las credenciales del convenio
         saveDocumentSidesIn.setTrazabilidad(Trazabilidad());                //Trazabilidad del dispositivo que envía la información (opcional)   
@@ -329,7 +329,7 @@ SaveDocumentSidesIn saveDocumentSidesIn = new SaveDocumentSidesIn();
         saveDocumentSidesIn.anverso(Anverso());                          //Información asociada al anverso del documento
         saveDocumentSidesIn.guidProcesoConvenio("guidProcesoConvenio");  //Identificador del proceso
         saveDocumentSidesIn.datosAdi("datosAdi");                        //Tipo de documento a almacenar ( CC, CE, TI, etc)
-        saveDocumentSidesIn.guidCiu("guidCiu";                           //Identificador del ciudadano creado  
+        saveDocumentSidesIn.guidCiu("guidCiu");                           //Identificador del ciudadano creado  
         saveDocumentSidesIn.reverso(Reverso());                          //Información asociada al reverso del documento
         saveDocumentSidesIn.usuario("usuario");                          //Nombre del asesor que se entregó con las credenciales del convenio
         saveDocumentSidesIn.trazabilidad(Trazabilidad());                //Trazabilidad del dispositivo que envía la información (opcional)   
