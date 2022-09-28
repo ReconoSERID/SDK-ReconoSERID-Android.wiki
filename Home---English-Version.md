@@ -30,6 +30,7 @@ LibraryReconoSer.init(this, getApplicationContext(), "Unique convention identifi
 ## **Methods** ##
 * [Services](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Services)
 * [UI](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI)
+* [Documents](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
 
 ## **Errors** ##
 [Error Table](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Error-Codes)
