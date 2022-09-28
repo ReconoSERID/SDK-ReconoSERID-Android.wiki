@@ -64,6 +64,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
  userAgent          | String        | Opcional      | No aplica, enviar ""
  versionNavegador   | String        | Opcional      | No aplica, enviar ""
 
+
 ### Parámetros LogsOcrbarcode ###
 
 Parámetro           | Tipo          | Requerido     | Descripción
@@ -71,6 +72,8 @@ Parámetro           | Tipo          | Requerido     | Descripción
  LogOcrAnverso      | String        | Si            | Los asociados al OCR anverso del documento
  LogOcrReverso      | String        | Si            | Los asociados al OCR reverso del documento
  LogBarcodeReader   | String        | Si            | Los asociados al OCR barcode del documento
+
+Para poder implementar en esta clase los valores obtenidos al realizar un escaneo al documento (OCR & BARCODE), en las clases apropiadas para la implementación se pueden encontrar en el siguiente enlace: [Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos) 
 
 ## Parámetros LogOcrAnverso ##
 
