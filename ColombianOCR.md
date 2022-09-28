@@ -28,11 +28,10 @@ private val colombianOCR : ColombianOCR = ColombianOCR.getInstance()!!
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- cedula             | String        | SI            | Número de identificación del ciudadano (Formato YYYY-MM-DD)
+ cedula             | String        | SI            | Número de identificación del ciudadano
  fechaNacimiento    | String        | SI            | Fecha de nacimiento del ciudadano (Formato YYYY-MM-DD)
  fechaExpedicion    | String        | SI            | Fecha de expedición del documento (Formato YYYY-MM-DD)
  fechaElaboracion   | String        | OPCIONAL      | Fecha de expiración del documento (solo aplica para TI)
- cedula             | String        | SI            | Tipo de documento a almacenar ( CC, CE, TI, etc)
  sexo               | String        | SI            | Genero del ciudadano
  genderString       | String        | OPCIONAL      | Genero del ciudadano encontrado al reverso del documento
  genderNumber       | String        | OPCIONAL      | Genero del ciudadano asociado al número de documento (solo aplica para números de identificación menores a 1.000'000.000)
@@ -61,6 +60,8 @@ public ColombianOCR( String cedula,
 
 //También se puede escribir o sobrescribir un valor de la siguiente forma (ya sea total o individual)
 
+        colombianOCR = ColombianOCR.Companion.getInstance();
+
         colombianOCR.setCedula("cedula");                          
         colombianOCR.setFechaNacimiento("fechaNacimiento");  
         colombianOCR.setFechaExpedicion("fechaExpedicion");  
@@ -84,7 +85,7 @@ public ColombianOCR( String cedula,
                          fechaNacimiento:  String?,        
                          fechaExpedicion:  String?,                   
                          fechaElaboracion:  String? ,                 
-                         sexo: String?                   
+                         sexo: String?,                   
                          genderString String? ,                  
                          genderNumber  String?,                   
                          ocrState  Integer?,                  
@@ -94,17 +95,19 @@ public ColombianOCR( String cedula,
 
 //También se puede escribir o sobrescribir un valor de la siguiente forma (ya sea total o individual)
 
-        colombianOCR.cedula("cedula");                          
-        colombianOCR.fechaNacimiento("fechaNacimiento");  
-        colombianOCR.fechaExpedicion("fechaExpedicion");  
-        colombianOCR.fechaElaboracion("fechaElaboracion");  
-        colombianOCR.sexo("sexo");                        
-        colombianOCR.genderString("genderString");                
-        colombianOCR.genderNumber("genderNumber)";
-        colombianOCR.ocrState(3);
-        colombianOCR.documentType(2);
-        colombianOCR.names("names");
-        colombianOCR.lastNames("lastNames"); 
+        colombianOCR = ColombianOCR.getInstance()!!
+
+        colombianOCR.cedula("cedula")                         
+        colombianOCR.fechaNacimiento("fechaNacimiento")  
+        colombianOCR.fechaExpedicion("fechaExpedicion")  
+        colombianOCR.fechaElaboracion("fechaElaboracion")  
+        colombianOCR.sexo("sexo")                        
+        colombianOCR.genderString("genderString")                
+        colombianOCR.genderNumber("genderNumber")
+        colombianOCR.ocrState(3)
+        colombianOCR.documentType(2)
+        colombianOCR.names("names")
+        colombianOCR.lastNames("lastNames")
                            
 ```
 ## Lectura ColombianOCR ##
@@ -126,7 +129,7 @@ public ColombianOCR( String cedula,
         int ocrState = colombianOCR.getOcrState();
         documentType = colombianOCR.getDocumentType();
         String names= colombianOCR.getNames();
-        String lastNames = colombianOCR.setLastNames(); 
+        String lastNames = colombianOCR.getLastNames(); 
 
                                            
 ```
@@ -136,13 +139,15 @@ public ColombianOCR( String cedula,
 
 //Lectura del objeto dentro de la clase que desea implementar (ya sea total o individual)
 
+         colombianOCR : ColombianOCR = ColombianOCR.getInstance()!!
+
          val cedula : String? = colombianOCR.cedula                
          val fechaNacimiento:  String? = colombianOCR.fechaNacimiento   
          val fechaExpedicion:  String? = colombianOCR.fechaExpedicion                  
-         val fechaElaboracion:  String? = colombianOCR.sexo                 
-         val sexo: String?  = colombianOCR.genderString                  
-         val genderString String? = colombianOCR.genderNumber                 
-         val genderNumber  String? = colombianOCR.ocrState                  
+         val fechaElaboracion:  String? = colombianOCR.fechaElaboracion                 
+         val sexo: String?  = colombianOCR.sexo                  
+         val genderString String? = colombianOCR.genderString                 
+         val genderNumber  String? = colombianOCR.genderNumber                  
          val ocrState  Integer? = colombianOCR.ocrState                
          val documentType  Integer? = colombianOCR.documentType                  
          val names String? = colombianOCR.names                                          
