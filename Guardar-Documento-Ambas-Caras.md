@@ -32,10 +32,10 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  guidProcesoConvenio | String       | SI            | Identificador del proceso
  datosAdi           | String        | SI            | Tipo de documento a almacenar ( CC, CE, TI, etc)
  guidCiu            | String        | SI            | Identificador del ciudadano creado
- reverso            | Objeto        | SI            | Información asociada al reverso del documento
+ Reverso            | Objeto        | SI            | Información asociada al reverso del documento
  usuario            | String        | SI            | Nombre del asesor que se entregó con las credenciales del convenio
  trazabilidad       | Objeto        | Opcional      | Trazabilidad del dispositivo que envía la información (opcional) 
- logsOcrbarcode     | Objeto        | SI            | Logs asociados al anverso, reverso y barcode del documento
+ LogsOcrbarcode     | Objeto        | SI            | Logs asociados al anverso, reverso y barcode del documento
 
 
 ### Parámetros Anverso ###
