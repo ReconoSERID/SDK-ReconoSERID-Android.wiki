@@ -66,8 +66,11 @@ Parámetro           | Tipo          | Descripción
  ejecutarEnMovil    | boolean       | Si la solicitud del ciudadano fue hecha en un dispositivo móvil
  estadoProceso      | Integer       | Devuelve 1- si es enrolamiento y 2 – si es validación 
  finalizado         | boolean       | Si la solicitud ya fue finalizada correctamente arroja un true
+ estadoForense      | Integer       | Devuelve el valor asociado al estado forense (no obligatorio para el flujo)
  fechaRegistro      | String        | Fecha de registro de la solicitud
  fechaFinalizacion  | String        | Fecha de finalización de la solicitud
+ fechaExpedicion    | String        | Fecha de expedición del documento
+ lugarExpedicion    | String        | Lugar de expedición del documento
  biometrias         | Object        | Segundo apellido del solicitante
 
  #### Parámetros Biometrias ####
