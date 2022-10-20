@@ -80,7 +80,7 @@ Para poder implementar en esta clase los valores obtenidos al realizar un escane
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
  ciudadanoGuid      | String        | SI            | Identificador del ciudadano
- numeroDocumento    | String        | SI            | Tipo de documento a almacenar ( CC, CE, TI, etc)
+ numeroDocumento    | String        | SI            | Número del documento a almacenar
  primerNombre       | String        | SI            | Primer nombre del solicitante
  segundoNombre      | String        | SI            | Segundo nombre del solicitante
  primerApellido     | String        | SI            | Primer apellido del solicitante
@@ -98,7 +98,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
  ciudadanoGuid      | String        | SI            | Identificador del ciudadano
- numeroDocumento    | String        | SI            | Tipo de documento a almacenar ( CC, CE, TI, etc)
+ numeroDocumento    | String        | SI            | Número del documento a almacenar
  primerNombre       | String        | SI            | Primer nombre del solicitante
  segundoNombre      | String        | SI            | Segundo nombre del solicitante
  primerApellido     | String        | SI            | Primer apellido del solicitante
@@ -117,7 +117,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
  id                 | Integer       | SI            | Identificador del proceso
  ciudadanoId        | Integer       | SI            | Identificador del proceso
- numeroDocumento    | String        | SI            | Tipo de documento a almacenar ( CC, CE, TI, etc)
+ numeroDocumento    | String        | SI            | Número del documento a almacenar
  primerNombre       | String        | SI            | Primer nombre del solicitante
  segundoNombre      | String        | SI            | Segundo nombre del solicitante
  primerApellido     | String        | SI            | Primer apellido del solicitante
