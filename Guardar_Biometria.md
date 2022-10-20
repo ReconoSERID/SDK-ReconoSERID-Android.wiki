@@ -32,7 +32,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  GuidProcesoConvenio | String       | SI            | Identificación único del proceso del convenio
  IdServicio         | int           | SI            | Id del servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
  SubTipo            | String        | SI            | Diferencia el servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
- valor              | String        | SI            | Datos biométricos Base64
+ valor              | String        | SI            | Datos biométricos Base64 (formato de la imagen "JPG_B64")
  formato            | String        | SI            | Tipo de formato de imagen
  datosAdi           | String        | SI            | Datos adicionales
  usuario            | String        | SI            | Usuario que guarda información
@@ -47,7 +47,7 @@ public GuardarBiometriaIn(String guidCiu,    //Identificación único del ciudad
                           String idServicio, //Id del servicio
                           String subTipo,    //Diferencia el servicio
                           String valor,      //Datos biométricos Base64
-                          String formato,    //Tipo de formato de imagen
+                          String formato,    //Tipo de formato de imagen (formato de la imagen "JPG_B64")
                           String datosAdi,   //Datos adicionales
                           String usuario,    //Usuario que guarda información
                           String guidConvenio,   //Identificación único del convenio
@@ -62,7 +62,7 @@ fun GuardarBiometriaIn(guidCiu : String,    //Identificación único del ciudada
                        idServicio : String, //Id del servicio
                        subTipo : String,    //Diferencia el servicio
                        valor : String,      //Datos biométricos Base64
-                       formato : String,    //Tipo de formato de imagen
+                       formato : String,    //Tipo de formato de imagen (formato de la imagen "JPG_B64")
                        datosAdi : String,   //Datos adicionales
                        usuario : String,    //Usuario que guarda información
                        guidConvenio : String,   //Identificación único del convenio
