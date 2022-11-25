@@ -39,17 +39,17 @@ Parámetro           | Tipo          |  Descripción
 ```
 #!java
 
-public ObtainDataEasyTrackOut(Code code, //Es el valor de respuesta del servicio
+public ObtainDataEasyTrackOut(Code code,     //Es el valor de respuesta del servicio
                           CodeName codeName, //Es un indicador del consumo del servicio
-                          Data data) //Es el objeto que describe al ciudadano 
+                          Data data).        //Es el objeto que describe al ciudadano 
 ```
 
 ```
 #!Kotlin
 
-fun ObtainDataEasyTrackOut(code : Code, //Es el valor de respuesta del servicio
+fun ObtainDataEasyTrackOut(code : Code,     //Es el valor de respuesta del servicio
                        codeName : CodeName, //Es un indicador del consumo del servicio
-                       data: Data) // Es el objeto que describe al ciudadano 
+                       data: Data)          // Es el objeto que describe al ciudadano 
 ```
 
 #### Parámetros data ####
@@ -66,7 +66,7 @@ Parámetro           | Tipo          |  Descripción
 ```
 #!java
 
-public data(String documento,       //Número del documento
+public data(String documento,            //Número del documento
                  String guidConvenio,    //Identificación única de convenio
                  String nombreConvenio,  //Convenio asociado al usuario 
                  String tipoDoc,         //Tipo de documento
@@ -77,7 +77,7 @@ public data(String documento,       //Número del documento
 ```
 #!Kotlin
 
-fun data( documento : String ,      //Número del documento
+fun data( documento : String ,           //Número del documento
                guidConvenio : String ,   //Identificación única de convenio
                nombreConvenio : String , //Convenio asociado al usuario 
                tipoDoc : String ,        //Tipo de documento
