@@ -85,12 +85,7 @@ fun data( documento : String ,           //Número del documento
              
                           
 ```
-
-```
-
 Ej:
-```
-
 ```
 #!java
 
