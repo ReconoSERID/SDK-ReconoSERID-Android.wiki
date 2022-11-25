@@ -26,7 +26,7 @@ Parámetro                    | Tipo          |  Requerido    |  Descripción
 
 Retorna ObtenerDataEasyTrack
 
-#### Parámetros ObtenerDataEasyTrack ####
+#### Parámetros ObtainDataEasyTrack ####
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
@@ -39,7 +39,7 @@ Parámetro           | Tipo          |  Descripción
 ```
 #!java
 
-public ObtenerDataEasyTrack(Code code, //Es el valor de respuesta del servicio
+public ObtainDataEasyTrackOut(Code code, //Es el valor de respuesta del servicio
                           CodeName codeName, //Es un indicador del consumo del servicio
                           Data data) //Es el objeto que describe al ciudadano 
 ```
@@ -47,7 +47,7 @@ public ObtenerDataEasyTrack(Code code, //Es el valor de respuesta del servicio
 ```
 #!Kotlin
 
-fun ObtenerDataEasyTrack(code : Code, //Es el valor de respuesta del servicio
+fun ObtainDataEasyTrackOut(code : Code, //Es el valor de respuesta del servicio
                        codeName : CodeName, //Es un indicador del consumo del servicio
                        data: Data) // Es el objeto que describe al ciudadano 
 ```
@@ -85,3 +85,39 @@ fun data( documento : String ,      //Número del documento
              
                           
 ```
+
+
+
+```
+#!java
+
+ServicesOlimpia.getInstance().getObtainDataEasyTrack(obtainDataEasyTrackIn, new OlimpiaInterface.CallbackObtainDataEasyTrack() {
+            @Override
+            public void onSuccess(ObtainDataEasyTrackOut obtainDataEasyTrackOut) {
+                // Implementación
+            }
+
+            @Override
+            public void onError(ObtainDataEasyTrackOut transactionResponse) {
+              // Implementación                
+            }
+        });
+```
+
+```
+#!Kotlin
+
+ServicesOlimpia.getInstance().getObtainDataEasyTrack(obtainDataEasyTrackIn,
+            object :
+                OlimpiaInterface.CallbackObtainDataEasyTrack  {
+
+                    override fun onSuccess(obtainDataEasyTrackOut: ObtainDataEasyTrackOut) {
+                        // Implementación
+                    }
+                    override fun onError(transactionResponse: RespuestaTransaccion?) {
+                        // Implementación
+                    }
+})
+```
+
+[volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Servicios)
