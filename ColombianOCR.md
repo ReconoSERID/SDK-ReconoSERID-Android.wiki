@@ -68,11 +68,11 @@ public ColombianOCR( String cedula,
         colombianOCR.setFechaElaboracion("fechaElaboracion");  
         colombianOCR.setSexo("sexo");                        
         colombianOCR.setGenderString("genderString");                
-        colombianOCR.setGenderNumber("genderNumber)";
+        colombianOCR.setGenderNumber("genderNumber");
         colombianOCR.setOcrState(3)";
         colombianOCR.setDocumentType(2);
-        colombianOCR.setNames("names)";
-        colombianOCR.setLastNames("lastNames)"; 
+        colombianOCR.setNames("names");
+        colombianOCR.setLastNames("lastNames"); 
 
                                            
 ```
@@ -88,8 +88,8 @@ public ColombianOCR( String cedula,
                          sexo: String?,                   
                          genderString String? ,                  
                          genderNumber  String?,                   
-                         ocrState  Integer?,                  
-                         documentType  Integer? ,                 
+                         ocrState  Int?,                  
+                         documentType  Int? ,                 
                          names String?,                                           
                          lastNames String? )   
 
@@ -148,8 +148,8 @@ public ColombianOCR( String cedula,
          val sexo: String?  = colombianOCR.sexo                  
          val genderString String? = colombianOCR.genderString                 
          val genderNumber  String? = colombianOCR.genderNumber                  
-         val ocrState  Integer? = colombianOCR.ocrState                
-         val documentType  Integer? = colombianOCR.documentType                  
+         val ocrState  Int? = colombianOCR.ocrState                
+         val documentType  Int? = colombianOCR.documentType                  
          val names String? = colombianOCR.names                                          
          val lastNames String? = colombianOCR.lastNames
                            
