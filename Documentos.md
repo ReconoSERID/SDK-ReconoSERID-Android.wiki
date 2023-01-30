@@ -24,3 +24,7 @@ private val exampleDocument : ExampleDocument = ExampleDocument.getInstance()!!
 * [**ColombianOCR**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianOCR)
 
 * [**ColombianCitizenBarcode**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianCitizenBarcode) 
+
+* [**ColombianCCD**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianCCD) 
+
+
