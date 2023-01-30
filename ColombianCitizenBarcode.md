@@ -136,4 +136,4 @@ public ColombianCitizenBarcode( String primerApellido,
                            
 ```
 
-[volver a servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)
+[volver a documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
