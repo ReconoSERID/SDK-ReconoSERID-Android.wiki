@@ -30,12 +30,13 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
  Anverso            | Objeto        | SI            | Información asociada al anverso del documento
  guidProcesoConvenio | String       | SI            | Identificador del proceso
- datosAdi           | String        | SI            | Tipo de documento a almacenar ( CC, CE, TI, etc)
+ datosAdi           | String        | SI            | Tipo de documento a almacenar ( CC (en caso de la cédula amarilla y cédula digital), CE, TI, etc)
  guidCiu            | String        | SI            | Identificador del ciudadano creado
  Reverso            | Objeto        | SI            | Información asociada al reverso del documento
  usuario            | String        | SI            | Nombre del asesor que se entregó con las credenciales del convenio
- trazabilidad       | Objeto        | Opcional      | Trazabilidad del dispositivo que envía la información (opcional) 
+ trazabilidad       | Objeto        | SI            | Trazabilidad del dispositivo que envía la información (se crea de forma automática) 
  LogsOcrbarcode     | Objeto        | SI            | Logs asociados al anverso, reverso y barcode del documento
+ configuracionEspecial     | List (String)        | Opcional            | Solo se debe usar cuando la lectura del anverso, reverso o ambos haya fallado, solo se debe crear un array como se muestra en los ejemplos
 
 
 ### Parámetros Anverso ###
@@ -79,58 +80,47 @@ Para poder implementar en esta clase los valores obtenidos al realizar un escane
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- ciudadanoGuid      | String        | SI            | Identificador del ciudadano
+ ciudadanoGuid      | String        | Opcional      | Identificador del ciudadano
  numeroDocumento    | String        | SI            | Número del documento a almacenar
  primerNombre       | String        | SI            | Primer nombre del solicitante
- segundoNombre      | String        | SI            | Segundo nombre del solicitante
+ segundoNombre      | String        | Opcional      | Segundo nombre del solicitante
  primerApellido     | String        | SI            | Primer apellido del solicitante
- segundoApellido    | String        | SI            | Segundo apellido del solicitante
+ segundoApellido    | String        | Opcional      | Segundo apellido del solicitante
  sexo               | String        | SI            | Genero del solicitante
- rh                 | String        | SI            | RH del solicitante
- fechaNacimiento    | String        | SI            | Fecha de nacimiento del solicitante
- fechaExpedicionDoc | String        | SI            | Fecha de expedición del documento
- idAnversoReverso   | Integer       | SI            | id del anvero-reverso del documento
- estadoOcr          | Integer       | SI            | estado del OCR del documento
- estadoBarcode      | Integer       | SI            | estado del barcode del documento
+ rh                 | String        | Opcional      | RH del solicitante
+ fechaNacimiento    | String        | Opcional      | Fecha de nacimiento del solicitante
+ fechaExpedicionDoc | String        | Opcional      | Fecha de expedición del documento
 
 ## Parámetros LogOcrReverso ##
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- ciudadanoGuid      | String        | SI            | Identificador del ciudadano
+ ciudadanoGuid      | String        | Opcional      | Identificador del ciudadano
  numeroDocumento    | String        | SI            | Número del documento a almacenar
  primerNombre       | String        | SI            | Primer nombre del solicitante
- segundoNombre      | String        | SI            | Segundo nombre del solicitante
+ segundoNombre      | String        | Opcional      | Segundo nombre del solicitante
  primerApellido     | String        | SI            | Primer apellido del solicitante
- segundoApellido    | String        | SI            | Segundo apellido del solicitante
+ segundoApellido    | String        | Opcional      | Segundo apellido del solicitante
  sexo               | String        | SI            | Genero del solicitante
- rh                 | String        | SI            | RH del solicitante
- fechaNacimiento    | String        | SI            | Fecha de nacimiento del solicitante
- fechaExpedicionDoc | String        | SI            | Fecha de expedición del documento
- idAnversoReverso   | Integer       | SI            | id del anvero-reverso del documento
- estadoOcr          | Integer       | SI            | estado del OCR del documento
- estadoBarcode      | Integer       | SI            | estado del barcode del documento
+ rh                 | String        | Opcional      | RH del solicitante
+ fechaNacimiento    | String        | Opcional      | Fecha de nacimiento del solicitante
+ fechaExpedicionDoc | String        | Opcional      | Fecha de expedición del documento
 
 ## Parámetros LogBarcodeReader ##
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- id                 | Integer       | SI            | Identificador del proceso
- ciudadanoId        | Integer       | SI            | Identificador del proceso
  numeroDocumento    | String        | SI            | Número del documento a almacenar
  primerNombre       | String        | SI            | Primer nombre del solicitante
- segundoNombre      | String        | SI            | Segundo nombre del solicitante
+ segundoNombre      | String        | Opcional      | Segundo nombre del solicitante
  primerApellido     | String        | SI            | Primer apellido del solicitante
- segundoApellido    | String        | SI            | Segundo apellido del solicitante
- sexo               | String        | SI            | Genero del solicitante
- rh                 | String        | SI            | RH del solicitante
+ segundoApellido    | String        | Opcional      | Segundo apellido del solicitante
+ sexo               | String        | Opcional      | Genero del solicitante
+ rh                 | String        | Opcional      | RH del solicitante
  fechaNacimiento    | String        | SI            | Fecha de nacimiento del solicitante
  fechaExpedicionDoc | String        | SI            | Fecha de expedición del documento
- biometriaGuid      | String        | SI            | Identificador único de biometría (se puede obtener en el response de guardarBiometria)
- provider           | Integer       | SI            | No aplica, enviar en '0'
- createdAt          | String        | SI            | Fecha de creación del servicio (Formato YYYY-MM-DD)
- updatedAt          | String        | SI            | Fecha de actaulización del servicio (Formato YYYY-MM-DD)
  
+Los valores opcionales se les puede asignar más de una vez un valor de acuerdo al documento, por ejemplo hay fechas en documentos que solo están en el anverso o en el reverso, en ese caso se puede asignar el mismo valor ya sea encontrado en el anverso, reverso o barcode a cada una de las respectivas clases (LogOcrAnverso, LogOcrReverso, LogBarcodeReader)
 
 ```
 #!java
@@ -142,7 +132,8 @@ public SaveDocumentSidesIn( Anverso anverso,               //Información asocia
                           Reverso reverso,                 //Información asociada al reverso del documento
                           String usuario,                  //Nombre del asesor que se entregó con las credenciales del convenio
                           Trazabilidad trazabilidad,       //Trazabilidad del dispositivo que envía la información (opcional) 
-                          LogsOcrbarcode logsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento                               
+                          LogsOcrbarcode logsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento 
+                          // List<String> configuracionEspecial)   //Solo se usa cuando la lectura del documento ha fallado                              
 ```
 
 ```
@@ -155,7 +146,8 @@ fun RequestValidationIn( anverso : Anverso,                 //Información asoci
                          reverso : Reverso,                 //Información asociada al reverso del documento
                          usuario : String,                  //Nombre del asesor que se entregó con las credenciales del convenio
                          trazabilidad : Trazabilidad,       //Trazabilidad del dispositivo que envía la información (opcional) 
-                         logsOcrbarcode : LogsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento                               
+                         logsOcrbarcode : LogsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento   
+                         // configuracionEspecial : List<String>)   //Solo se usa cuando la lectura del documento ha fallado                              
 ```
 
 
@@ -286,30 +278,20 @@ fun RequestValidationOut(datos : Datos,          //Objeto que contiene la inform
 ```
 
 Ej:
-```
-#!java
-
-
-public SaveDocumentSidesIn( Anverso anverso,               //Información asociada al anverso del documento
-                          String guidProcesoConvenio       //Identificador del proceso
-                          String datosAdi                  //Tipo de documento a almacenar ( CC, CE, TI, etc)
-                          String guidCiu,                  //Identificador del ciudadano creado  
-                          Reverso reverso,                 //Información asociada al reverso del documento
-                          String usuario,                  //Nombre del asesor que se entregó con las credenciales del convenio
-                          Trazabilidad trazabilidad,       //Trazabilidad del dispositivo que envía la información (opcional) 
-                          LogsOcrbarcode logsOcrbarcode)   //Logs asociados al anverso, reverso y barcode del documento  
-
+``` 
 #!java
                           
-SaveDocumentSidesIn saveDocumentSidesIn = new SaveDocumentSidesIn();
+        SaveDocumentSidesIn saveDocumentSidesIn = new SaveDocumentSidesIn();
         saveDocumentSidesIn.setAnverso(Anverso());                          //Información asociada al anverso del documento
         saveDocumentSidesIn.setGuidProcesoConvenio("guidProcesoConvenio");  //Identificador del proceso
         saveDocumentSidesIn.setDatosAdi("datosAdi");                        //Tipo de documento a almacenar ( CC, CE, TI, etc)
-        saveDocumentSidesIn.setGuidCiu("guidCiu");                           //Identificador del ciudadano creado  
+        saveDocumentSidesIn.setGuidCiu("guidCiu");                          //Identificador del ciudadano creado  
         saveDocumentSidesIn.setReverso(Reverso());                          //Información asociada al reverso del documento
         saveDocumentSidesIn.setUsuario("usuario");                          //Nombre del asesor que se entregó con las credenciales del convenio
         saveDocumentSidesIn.setTrazabilidad(Trazabilidad());                //Trazabilidad del dispositivo que envía la información (opcional)   
         saveDocumentSidesIn.setLogsOcrbarcode(LogsOcrbarcode());            //Logs asociados al anverso, reverso y barcode del documento 
+        // saveDocumentSidesIn.setConfiguracionEspecial(Arrays.asList("ForzarLecturaMovil"));  //Solo se usa cuando la lectura del documento ha fallado     
+
        
 
         ServicesOlimpia.getInstance().getSaveDocumentSides(saveDocumentSidesIn, new OlimpiaInterface.CallbackSaveDocumentSides() {
@@ -329,14 +311,15 @@ SaveDocumentSidesIn saveDocumentSidesIn = new SaveDocumentSidesIn();
 #!Kotlin
 
     val saveDocumentSidesIn = SaveDocumentSidesIn()
-        saveDocumentSidesIn.anverso(Anverso());                          //Información asociada al anverso del documento
-        saveDocumentSidesIn.guidProcesoConvenio("guidProcesoConvenio");  //Identificador del proceso
-        saveDocumentSidesIn.datosAdi("datosAdi");                        //Tipo de documento a almacenar ( CC, CE, TI, etc)
-        saveDocumentSidesIn.guidCiu("guidCiu");                           //Identificador del ciudadano creado  
-        saveDocumentSidesIn.reverso(Reverso());                          //Información asociada al reverso del documento
-        saveDocumentSidesIn.usuario("usuario");                          //Nombre del asesor que se entregó con las credenciales del convenio
-        saveDocumentSidesIn.trazabilidad(Trazabilidad());                //Trazabilidad del dispositivo que envía la información (opcional)   
-        saveDocumentSidesIn.logsOcrbarcode(LogsOcrbarcode());            //Logs asociados al anverso, reverso y barcode del documento                   
+        saveDocumentSidesIn.anverso(Anverso())                          //Información asociada al anverso del documento
+        saveDocumentSidesIn.guidProcesoConvenio("guidProcesoConvenio")  //Identificador del proceso
+        saveDocumentSidesIn.datosAdi("datosAdi")                        //Tipo de documento a almacenar ( CC, CE, TI, etc)
+        saveDocumentSidesIn.guidCiu("guidCiu")                           //Identificador del ciudadano creado  
+        saveDocumentSidesIn.reverso(Reverso())                          //Información asociada al reverso del documento
+        saveDocumentSidesIn.usuario("usuario")                          //Nombre del asesor que se entregó con las credenciales del convenio
+        saveDocumentSidesIn.trazabilidad(Trazabilidad())                //Trazabilidad del dispositivo que envía la información (opcional)   
+        saveDocumentSidesIn.logsOcrbarcode(LogsOcrbarcode())            //Logs asociados al anverso, reverso y barcode del documento 
+        // saveDocumentSidesIn.configuracionEspecial(listOf("ForzarLecturaMovil"))  //Solo se usa cuando la lectura del documento ha fallado                   
            
         ServicesOlimpia.getInstance()
                 .getSaveDocumentSides(saveDocumentSidesIn, object : CallbackSaveDocumentSides {
