@@ -2,11 +2,37 @@
 
 ## **LibraryReconoSer** ##
 
-
+## **Versiones previas a la 2.2.6.beta5 usan esta forma de instanciar** ##
 ```
 #!java
 
 LibraryReconoSer.init(this, guidConv, datos);
+```
+
+```
+#!Kotlin
+
+LibraryReconoSer.init(application, CONVENIO_GUID, datos)     
+```
+
+## **Versione 2.2.6.beta5  y superior usan esta forma de instanciar** ##
+```
+#!java
+
+LibraryReconoSer.init(this, guidConv, datos, clientId, clientSecret);
+
+//Si desconoce el clientId y el clientSecret, por favor dejarlos vacíos
+//LibraryReconoSer.init(this, guidConv, datos, "","");
+```
+
+```
+#!Kotlin
+
+LibraryReconoSer.init(application, CONVENIO_GUID, datos, clientId, clientSecret)   
+
+//Si desconoce el clientId y el clientSecret, por favor dejarlos vacíos
+//LibraryReconoSer.init(application, CONVENIO_GUID, datos,"", "") 
+  
 ```
 
 ## **ServicesOlimpia** ##
