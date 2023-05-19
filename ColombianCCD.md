@@ -1,6 +1,6 @@
 ### ** ColombianCCD ** ###
 
-Clase adicional que permite la captura de la información del documento de cédula de ciudadanía digital, tanto en el anverso como el reverso por medio de la cámara del dispositivo móvil. Cabe resaltar que el código QR del reverso de este documento a leer no se encuentra disponible para ducha lectura. 
+Clase adicional que permite la captura de la información del documento de cédula de ciudadanía digital, tanto el anverso como el reverso por medio de la cámara del dispositivo móvil. Cabe resaltar que el código QR del reverso de este documento a leer no se encuentra disponible para ducha lectura. 
 
 Para poder implementar esta clase se debe tener instalado a una version  2.3.0 o superior (para saber cual versión actualmente esta implementado, siga el siguiente enlace: [Instalación](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Instalacion) 
 
@@ -44,6 +44,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
  lastNamesObverse          | String        | SI            | Apellidos del ciudadano encontrados al anverso del documento
  namesReverse              | String        | SI            | Nombres del ciudadano encontrados al reverso del documento (MRZ)
  lastNamesReverse          | String        | SI            | Apellidos del ciudadano encontrados al reverso del documento (MRZ)
+ rH                        | String        | OPCIONAL      | rH asociado al ciudadano (se encuentra solo en el anverso)
  
 
 ## Escritura ColombianCitizenBarcode ##
@@ -66,7 +67,8 @@ public ColombianCitizenBarcode( String cedulaObverse,
                           String namesObverse,                                           
                           String lastNamesObverse,
                           String namesReverse,                                           
-                          String lastNamesReverse)       
+                          String lastNamesReverse,
+                          String rH)       
 
 //También se puede escribir o sobrescribir un valor de la siguiente forma (ya sea total o individual)
 
@@ -88,6 +90,7 @@ public ColombianCitizenBarcode( String cedulaObverse,
         colombianCCD.setNamesReverse("lastNames");
         colombianCCD.setLastNamesObverse("names");
         colombianCCD.setLastNamesReverse("lastNames");
+        colombianCCD.setRH("lastNames");
 
                                            
 ```
@@ -111,7 +114,8 @@ public ColombianCitizenBarcode( String cedulaObverse,
                         namesObverse String?,
                         lastNamesObverse String?,
                         namesReverse String?,
-                        lastNamesReverse String?)                     
+                        lastNamesReverse String?,
+                        rH String?)                     
 
 //También se puede escribir o sobrescribir un valor de la siguiente forma (ya sea total o individual)
 
@@ -133,9 +137,10 @@ public ColombianCitizenBarcode( String cedulaObverse,
         colombianCCD.namesReverse("namesReverse")
         colombianCCD.lastNamesObverse("lastNamesObverse")
         colombianCCD.lastNamesReverse("lastNamesReverse")
+        colombianCCD.rH("rH")
                            
 ```
-## Lectura ColombianOCR ##
+## Lectura colombianCCD ##
 
 ```
 #!java
@@ -160,6 +165,7 @@ public ColombianCitizenBarcode( String cedulaObverse,
         String lastNamesObverse = colombianCCD.getLastNamesObverse(); 
         String namesReverse= colombianCCD.getNamesReverse();
         String lastNamesReverse = colombianCCD.getLastNamesReverse(); 
+        String rH = colombianCCD.getRH(); 
 
                                            
 ```
@@ -183,10 +189,11 @@ public ColombianCitizenBarcode( String cedulaObverse,
          val genderNumber  String? = colombianCCD.genderNumber                  
          val ocrState  Int? = colombianCCD.ocrState                
          val documentType  Int? = colombianCCD.documentType                  
-         val namesObverse String? = colombianOCR.namesObverse   
-         val namesReverse String? = colombianOCR.namesReverse                                        
-         val lastNamesObverse String? = colombianOCR.lastNamesObverse 
-         val lastNamesReverse String? = colombianOCR.lastNamesReverse
+         val namesObverse String? = colombianCCD.namesObverse   
+         val namesReverse String? = colombianCCD.namesReverse                                        
+         val lastNamesObverse String? = colombianCCD.lastNamesObverse 
+         val lastNamesReverse String? = colombianCCD.lastNamesReverse
+         val rH String? = colombianCCD.rH
                            
 ```
 
