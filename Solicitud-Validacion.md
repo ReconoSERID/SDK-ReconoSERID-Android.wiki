@@ -164,7 +164,7 @@ RequestValidationIn requestValidationIn = new RequestValidationIn();
         requestValidationIn.setGuidConv("guidConv"); 
         requestValidationIn.setNumDoc("numDoc"); 
         requestValidationIn.setPrefCelular("prefCelular");
-        requestValidationIn.setProcesoWhatsappo(true); 
+        requestValidationIn.setProcesoWhatsapp(true); 
         requestValidationIn.setSede("sede");
         requestValidationIn.setTipoDoc("tipoDoc"); 
         requestValidationIn.setTipoValidacion("4); 
