@@ -167,7 +167,7 @@ RequestValidationIn requestValidationIn = new RequestValidationIn();
         requestValidationIn.setProcesoWhatsapp(true); 
         requestValidationIn.setSede("sede");
         requestValidationIn.setTipoDoc("tipoDoc"); 
-        requestValidationIn.setTipoValidacion("4"); 
+        requestValidationIn.setTipoValidacion(4"); 
         requestValidationIn.setUsuario("usuario");
        
 
