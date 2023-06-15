@@ -33,7 +33,6 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  celular            | String        | SI            | Es donde llegara el link de validación de acuerdo a la opción seleccionada en tipo de parámetro
  ciudadanoData      | Objeto        | Opcional      | Este Objeto es opcional y se utiliza para actualizar los nombres, apellidos y fechas de los tipos de documento con los que no se cuente con la posibilidad de traer esa data
  clave              | String        | SI            | Clave del asesor que se entregó con las credenciales del convenio
- codigoCliente      | String        | SI            | Código asociado al cliente, se crea en la solicitud
  consultaFuentes    | Boolean       | SI            | Consulta en las fuentes de la BD
  email              | String        | SI            | Es donde llegara el link de validación de acuerdo a la opción seleccionada en tipo de parámetro
  guidConv           | String        | SI            | Identificador del convenio
@@ -63,8 +62,7 @@ public RequestValidationIn( String infCandidato,    //Información de la compañ
                           String asesor
                           String celular
                           CiudadanoData ciudadanoData,      
-                          String clave,    
-                          String codigoCliente,   
+                          String clave,   
                           boolean consultaFuentes,    
                           String email,   
                           String guidConv, 
@@ -86,7 +84,6 @@ fun RequestValidationIn( infCandidato : String,         //Información de la com
                     celular : String,
                     ciudadanoData : CiudadanoData, 
                     clave : String,
-                    codigoCliente : String,
                     consultaFuentes : Boolean,
                     email : String,
                     guidConv : String,
@@ -153,12 +150,11 @@ Ej:
 #!java
                           
 RequestValidationIn requestValidationIn = new RequestValidationIn();
-        consultStepsIn.setInfCandidato("{\"company\":\"companyName\"}"{\"company\":\"companyName\"}");   //Información de la compañia asociada, debe ir así: 
+        requestValidationIn.setInfCandidato("{\"company\":\"companyName\"}"{\"company\":\"companyName\"}");   //Información de la compañia asociada, debe ir así: 
         requestValidationIn.setAsesor("asesor");
         requestValidationIn.setCelular("celular"); 
         requestValidationIn.setCiudadanoData(CiudadanoData());  //Se crea el objeto vacío, ya que es opcional
         requestValidationIn.setClave("clave"); 
-        requestValidationIn.setCodigoCliente("codigoCliente"); 
         requestValidationIn.setConsultaFuentes(true);
         requestValidationIn.setEmail("email"); 
         requestValidationIn.setGuidConv("guidConv"); 
@@ -167,7 +163,7 @@ RequestValidationIn requestValidationIn = new RequestValidationIn();
         requestValidationIn.setProcesoWhatsapp(true); 
         requestValidationIn.setSede("sede");
         requestValidationIn.setTipoDoc("tipoDoc"); 
-        requestValidationIn.setTipoValidacion(4"); 
+        requestValidationIn.setTipoValidacion(1); 
         requestValidationIn.setUsuario("usuario");
        
 
@@ -192,8 +188,7 @@ RequestValidationIn requestValidationIn = new RequestValidationIn();
         requestValidationIn.asesor("asesor")  
         requestValidationIn.celular("celular")    
         requestValidationIn.ciudadanoData(CiudadanoData())  //Se crea el objeto vacío, ya que es opcional
-        requestValidationIn.clave("clave")    
-        requestValidationIn.codigoCliente("codigoCliente")  
+        requestValidationIn.clave("clave")     
         requestValidationIn.consultaFuentes(true)    
         requestValidationIn.email("email")
         requestValidationIn.guidConv("guidConv")    
@@ -202,7 +197,7 @@ RequestValidationIn requestValidationIn = new RequestValidationIn();
         requestValidationIn.procesoWhatsapp(true)  
         requestValidationIn.sede("sede")    
         requestValidationIn.tipoDoc("tipoDoc")  
-        requestValidationIn.tipoValidacion(4)    
+        requestValidationIn.tipoValidacion(1)    
         requestValidationIn.usuario("usuario")                   
            
         ServicesOlimpia.getInstance()
