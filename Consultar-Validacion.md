@@ -115,7 +115,7 @@ un ConsultValidationIn( clave : String,
                          procesoConvenioGuid : String,                   
                          usuario : String)
                           
-ConsultValidationIn consultValidationIn = new RequestValidationIn();
+ConsultValidationIn consultValidationIn = new ConsultValidationIn();
         consultValidationIn.setClave("clave"); 
         requestValidationIn.setCodigoCliente("");  //Se recomienda que vaya vacío
         requestValidationIn.setGuidConv("guidConv"); 
