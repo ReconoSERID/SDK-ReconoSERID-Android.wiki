@@ -34,7 +34,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  guidProcesoConvenio | String       | SI            | Identificador único del proceso de convenio
  idServicio         | Integer       | SI            | Id asociado al tipo de biometria a validar
  subTipo            | String        | SI            | Subtipo asociado al tipo de biometria a validar
- biometria          | String        | SI            | String en BASE64 que contiene la imagen a enviar
+ biometria          | String        | SI            | String en BASE64 que contiene la imagen a enviar Datos biométricos Base64 (Puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
  formato            | String        | SI            | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
 
 ```
@@ -95,19 +95,20 @@ ej:
 
  ValidarBiometriaIn data = new ValidarBiometriaIn();
         data.setGuiCiudadano(GuiCiudadano);
-        data.setGuidProcesoConvenio(GuiCiudadano);
+        data.setGuidProcesoConvenio(GuidProcesoConvenio);
         data.setFormato("JPG_B64");
         data.setIdServicio(5);
-        data.setBiometria(ImageUtils.convert64String(pathFace));
+        data.setSubTipo("Frontal");
+        data.setBiometria(ImageUtils.getEncodedBase64FromFilePath(pathFace));
 
         ServicesOlimpia.getInstance().validarBiometria(data, new OlimpiaInterface.CallbackValidateBiometry() {
             @Override
-            public void onSuccess(ValidarBiometria validateBiometry) {
+            public void onSuccess(ValidarBiometria validarBiometria) {
                 // Implementación 
             }
 
             @Override
-            public void onError(RespuestaTransaccion transactionResponse) {
+            public void onError(RespuestaTransaccion respuestaTransaccion) {
                 // Implementación 
             }
         });
@@ -117,13 +118,14 @@ ej:
 #!Kotlin
 
         val validarBiometriaIn = ValidarBiometriaIn()
-        validarBiometriaIn.guiCiudadano(GuiCiudadano);
-        validarBiometriaIn.guidProcesoConvenio(GuiCiudadano);
-        validarBiometriaIn.formato("JPG_B64");
-        validarBiometriaIn.idServicio(5);
-        validarBiometriaIn.biometria(ImageUtils.convert64String(pathFace));
+        validarBiometriaIn.guidCiudadano = guidCiudadanoBlackBox
+        validarBiometriaIn.guidProcesoConvenio = procesoConvenioGuidBlacBox
+        validarBiometriaIn.subTipo = "Frontal"
+        validarBiometriaIn.formato = "JPG_B64"
+        validarBiometriaIn.idServicio = 5
+        validarBiometriaIn.biometria =  ImageUtils.getEncodedBase64FromFilePath(pathFace)
             ServicesOlimpia.getInstance()
-                .validarBiometria(validarBiometriaIn, object : CallbackSolicitudProceso {
+                .validarBiometria(validarBiometriaIn, object : CallbackValidateBiometry {
                     override fun onSuccess(validarBiometria: ValidarBiometria) {
                         // Implementación 
                     }
