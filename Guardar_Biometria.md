@@ -30,21 +30,21 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
  GuidCiu            | String        | SI            | Identificación único del ciudadano
  GuidProcesoConvenio | String       | SI            | Identificación único del proceso del convenio
- IdServicio         | int           | SI            | Id del servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
+ IdServicio         | Integer       | SI            | Id del servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
  SubTipo            | String        | SI            | Diferencia el servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
- valor              | String        | SI            | Datos biométricos Base64 (formato de la imagen "JPG_B64")
- formato            | String        | SI            | Tipo de formato de imagen
- datosAdi           | String        | SI            | Datos adicionales
+ valor              | String        | SI            | Datos biométricos Base64 (formato de la imagen "JPG_B64", apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
+ formato            | String        | SI            | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64) 
+ datosAdi           | String        | Opcional      | Datos adicionales, al ser opcional puede ir vacío ("")
  usuario            | String        | SI            | Usuario que guarda información
  GuidConvenio       | String        | SI            | Identificación único del convenio
- actualizar         | Boolean       | SI            | default)false no se actualiza la biometria. *true: se actualiza la biometria (re enrolamiento)
+ actualizar         | Boolean       | SI            | (default)false no se actualiza la biometria. *true: se actualiza la biometria (re enrolamiento)
 
 ```
 #!java
 
 public GuardarBiometriaIn(String guidCiu,    //Identificación único del ciudadano
                           String GuidProcesoConvenio,    //Identificación único del ciudadano
-                          String idServicio, //Id del servicio
+                          int idServicio,    //Id del servicio
                           String subTipo,    //Diferencia el servicio
                           String valor,      //Datos biométricos Base64
                           String formato,    //Tipo de formato de imagen (formato de la imagen "JPG_B64")
@@ -59,7 +59,7 @@ public GuardarBiometriaIn(String guidCiu,    //Identificación único del ciudad
 
 fun GuardarBiometriaIn(guidCiu : String,    //Identificación único del ciudadano
                        GuidProcesoConvenio : String,    //Identificación único del ciudadano
-                       idServicio : String, //Id del servicio
+                       idServicio : Integer,//Id del servicio
                        subTipo : String,    //Diferencia el servicio
                        valor : String,      //Datos biométricos Base64
                        formato : String,    //Tipo de formato de imagen (formato de la imagen "JPG_B64")
@@ -113,7 +113,7 @@ GuardarBiometriaIn guardarBiometriaIn = new GuardarBiometriaIn();
         guardarBiometriaIn.setFormato("JPG_B64");
         guardarBiometriaIn.setDatosAdi("");
         guardarBiometriaIn.setUsuario("test");
-        guardarBiometriaIn.setValor(ImageUtils.getEncodedBase64FromFilePath(stringExtra));
+        guardarBiometriaIn.setValor(ImageUtils.getEncodedBase64FromFilePath(pathFace));
         guardarBiometriaIn.setGuidConvenio(GuidConvenio);
         guardarBiometriaIn.setActualizar(false);
 
