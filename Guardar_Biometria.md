@@ -32,7 +32,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  GuidProcesoConvenio | String       | SI            | Identificación único del proceso del convenio
  IdServicio         | Integer       | SI            | Id del servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
  SubTipo            | String        | SI            | Diferencia el servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
- valor              | String        | SI            | Datos biométricos Base64 (formato de la imagen "JPG_B64", apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
+ valor              | String        | SI            | Datos biométricos Base64 (formato de la imagen "JPG_B64", puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
  formato            | String        | SI            | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64) 
  datosAdi           | String        | Opcional      | Datos adicionales, al ser opcional puede ir vacío ("")
  usuario            | String        | SI            | Usuario que guarda información
@@ -134,16 +134,16 @@ GuardarBiometriaIn guardarBiometriaIn = new GuardarBiometriaIn();
 #!Kotlin
 
 val guardarBiometriaIn = GuardarBiometriaIn();
-        guardarBiometriaIn.guidCiu(guidCiu);
-        guardarBiometriaIn.guidProcesoConvenio(guidProcesoConvenio);
-        guardarBiometriaIn.idServicio("5");
-        guardarBiometriaIn.subTipo(subtipo);
-        guardarBiometriaIn.formato("JPG_B64");
-        guardarBiometriaIn.datosAdi("");
-        guardarBiometriaIn.usuario("test");
-        guardarBiometriaIn.valor(ImageUtils.getEncodedBase64FromFilePath(stringExtra));
-        guardarBiometriaIn.guidConvenio(GuidConvenio);
-        guardarBiometriaIn.actualizar(false);
+        guardarBiometriaIn.guidCiu = guidCiu
+        guardarBiometriaIn.guidProcesoConvenio = guidProcesoConvenio
+        guardarBiometriaIn.idServicio = 5
+        guardarBiometriaIn.subTipo = "Frontal"
+        guardarBiometriaIn.formato = JPG_B64"
+        guardarBiometriaIn.datosAdi = ""
+        guardarBiometriaIn.usuario = "test"
+        guardarBiometriaIn.valor = ImageUtils.getEncodedBase64FromFilePath(stringExtra)
+        guardarBiometriaIn.guidConvenio = GuidConvenio
+        guardarBiometriaIn.actualizar = false
       
             ServicesOlimpia.getInstance()
                 .guardarBiometria(guardarBiometriaIn, object : CallbackSaveBiometry {
