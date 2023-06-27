@@ -40,7 +40,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  prefCelular        | String        | SI            | Prefijo del país del solicitante (ej: Colombia = 57, España = 34, USA = 1)
  procesoWhatsapp    | Boolean       | SI            | Solicitud que notifica al WhatsApp
  sede               | String        | SI            | Código de sede que se entregó con las credenciales del convenio
- tipoDoc            | String        | SI            | Tipo de documento del ciudadano al que se realiza la validación( CURP – Credencial para votar (INE), PPM - Pasaporte )
+ tipoDoc            | String        | SI            | Tipo de documento del ciudadano al que se realiza la validación( CURP – Credencial para votar (INE), PPM - Pasaporte, CC - Cédula de ciudadanía o cédula digital, CE - cédula de extranjería, etc )
  tipoValidacion     | Integer       | SI            | Notificación al ciudadano (1: Ninguno, 2: Correo, 3: SMS, 4: Ambos)
  usuario            | String        | SI            | Nombre del asesor que se entregó con las credenciales del convenio
 
@@ -119,10 +119,19 @@ Parámetro           | Tipo          |  Descripción
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
+ esExitosa          | Boolean       | Identificador que indica si la solicitud fue exitosa o no
+ errorEntransaccion | Object        | Objeto que contiene la descripción del fallo en el servicio en caso de que la solicitud no sea exitosa
  estadoProceso      | Integer       | Devuelve 1- si es enrolamiento y 2 – si es validación 
  guidCiudadano      | String        | Devuelve el ciudadano creado
  procesoConvenioGuid| String        | Identificador del proceso
  url                | String        | Ruta de para la validación
+
+#### Parámetros ErrorEntransaccion ####
+
+Parámetro           | Tipo          |  Descripción
+------------------- | ------------- | ------------- 
+ codigo             | String        | Código asociado al error presentado
+ descripcion        | String        | Descripción asociada al error presentado
 
 ```
 #!java
