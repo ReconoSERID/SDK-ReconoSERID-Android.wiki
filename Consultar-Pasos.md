@@ -60,6 +60,7 @@ Parámetro           | Tipo          |  Descripción
  code               | Integer       | Código asociado a la consulta del servicio
  codeName           | String        | Descripción asociada a la consulta del servicio
  data               | Object        | Objeto que contiene la consulta de cada paso en cada servicio
+ DataError          | Object        | Objeto que describe si el servicio fue o no consultado correctamente
 
 #### Parámetros Data ####
 
@@ -101,7 +102,7 @@ Ej:
 ConsultStepsIn consultStepsIn = new ConsultStepsIn();
         consultStepsIn.setGuidProcesoConvenio("guidProcesoConvenio"); //Identificación único del proceso del convenio
 
-        ServicesOlimpia.getInstance().enviarOTP(consultStepsIn, new OlimpiaInterface.CallbackConsultSteps() {
+        ServicesOlimpia.getInstance().getConsultSteps(consultStepsIn, new OlimpiaInterface.CallbackConsultSteps() {
             @Override
             public void onSuccess(ConsultStepsOut consultStepsOut) {
                //Implementación
@@ -121,7 +122,7 @@ ConsultStepsIn consultStepsIn = new ConsultStepsIn();
         enviarOTPIn.guidProcesoConvenio("guidProcesoConvenio")       //Identificación único del proceso del convenio
            
         ServicesOlimpia.getInstance()
-                .enviarOTP(consultStepsIn, object : CallbackConsultSteps {
+                .getConsultSteps(consultStepsIn, object : OlimpiaInterface.CallbackConsultSteps {
                     override fun onSuccess(consultStepsOut: ConsultStepsOut) {
                         // Implementación 
                     }
