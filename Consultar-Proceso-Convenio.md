@@ -47,7 +47,7 @@ Parámetro           | Tipo          | Descripción
 ------------------- | ------------- | -----------
  guidConv           | String        | Identificador del convenio
  procesoConvenioGuid| String        | Identificador del proceso
- guidCiudadano      | String        | Identificador del ciudadano creado
+ guidCiu            | String        | Identificador del ciudadano creado
  primerNombre       | String        | Primer nombre del solicitante
  segundoNombre      | String        | Segundo nombre del solicitante
  primerApellido     | String        | Primer apellido del solicitante 
@@ -61,7 +61,7 @@ Parámetro           | Tipo          | Descripción
  parámetro
  asesor             | String        | Nombre del asesor que se entregó con las credenciales del convenio 
  sede               | String        | Código de sede que se entregó con las credenciales del convenio
- nombreSede.        | String        | Nombre de sede que se entregó con las credenciales del convenio
+ nombreSede         | String        | Nombre de sede que se entregó con las credenciales del convenio
  codigoCliente      | String        | Código del cliente asociado del ciudadano creado 
  ejecutarEnMovil    | boolean       | Si la solicitud del ciudadano fue hecha en un dispositivo móvil
  estadoProceso      | Integer       | Devuelve 1- si es enrolamiento y 2 – si es validación 
@@ -90,8 +90,9 @@ Ej:
 #!java
 
 public ConsultAgreementProcessOut( Datos datos,                         //Objeto que contiene la solicitud del ciudadano
-                             DataError dataError,                       //Objeto que describe si el servicio fue o no consultado correctamente
-                             RespuestaTransaccion respuestaTransaccion) //Objeto que contiene la consulta de validación del ciudadano
+                             RespuestaTransaccion respuestaTransaccion, //Objeto que contiene la consulta de validación del ciudadano
+                             DataError dataError)                       //Objeto que describe si el servicio fue o no consultado correctamente
+                             
 
 ```
 
@@ -99,8 +100,9 @@ public ConsultAgreementProcessOut( Datos datos,                         //Objeto
 #!Kotlin
 
 fun ConsultAgreementProcessOut(datos: Datos,                          //Objeto que contiene la solicitud del ciudadano
-                         dataError: DataError,                        //Objeto que describe si el servicio fue o no consultado correctamente
-                         respuestaTransaccion: RespuestaTransaccion)  //Objeto que describe si el servicio fue o no consultado correctamente
+                         respuestaTransaccion: RespuestaTransaccion,  //Objeto que contiene la consulta de validación del ciudadano
+                         dataError: DataError)                        //Objeto que describe si el servicio fue o no consultado correctamente
+
 ```
 
 Ej:
@@ -126,7 +128,7 @@ Ej:
 #!Kotlin                 
            
         ServicesOlimpia.getInstance()
-                .getListConsultAgreementProcess(procesoConvenioGuid, object : CallbackConsultAgreementProcess {
+                .getListConsultAgreementProcess(procesoConvenioGuid, object : OlimpiaInterface.CallbackConsultAgreementProcess {
                     override fun onSuccess(consultAgreementProcessOut: ConsultAgreementProcessOut) {
                         // Implementación 
                     }
