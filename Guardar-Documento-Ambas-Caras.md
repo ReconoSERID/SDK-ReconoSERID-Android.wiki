@@ -34,7 +34,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  guidCiu            | String        | SI            | Identificador del ciudadano creado
  Reverso            | Objeto        | SI            | Información asociada al reverso del documento
  usuario            | String        | SI            | Nombre del asesor que se entregó con las credenciales del convenio
- trazabilidad       | Objeto        | SI            | Trazabilidad del dispositivo que envía la información (se crea de forma automática) 
+ trazabilidad       | Objeto        | Opcional      | Trazabilidad del dispositivo que envía la información (se crea de forma automática) 
  LogsOcrbarcode     | Objeto        | SI            | Logs asociados al anverso, reverso y barcode del documento
  configuracionEspecial     | List (String)        | Opcional            | Solo se debe usar cuando la lectura del anverso, reverso o ambos haya fallado, solo se debe crear un array como se muestra en los ejemplos
 
@@ -43,15 +43,15 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- formato            | String        | SI            | Tipo de formato de imagen (JPG o PNG)
- valor              | String        | SI            | Datos biométricos Base64
+ formato            | String        | SI            | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
+ valor              | String        | SI            | String en BASE64 que contiene la imagen a enviar Datos biométricos Base64 (Puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFront) para pasar la imagen a B64 )
 
 ### Parámetros Reverso ###
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- formato            | String        | SI            | Tipo de formato de imagen (JPG o PNG)
- valor              | String        | SI            | Datos biométricos Base64
+ formato            | String        | SI            | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
+ valor              | String        | SI            | String en BASE64 que contiene la imagen a enviar Datos biométricos Base64 (Puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathBack) para pasar la imagen a B64 )
 
 ### Parámetros Trazabilidad ###
 
@@ -74,7 +74,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
  LogOcrReverso      | String        | Si            | Los asociados al OCR reverso del documento
  LogBarcodeReader   | String        | Si            | Los asociados al OCR barcode del documento
 
-Para poder implementar en esta clase los valores obtenidos al realizar un escaneo al documento (OCR & BARCODE), en las clases apropiadas para la implementación se pueden encontrar en el siguiente enlace: [Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos) 
+Para poder implementar en esta clase los valores obtenidos al realizar un escaneo al documento (OCR & BARCODE) en las clases apropiadas para la implementación, se pueden encontrar en el siguiente enlace: [Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos) 
 
 ## Parámetros LogOcrAnverso ##
 
@@ -120,7 +120,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
  fechaNacimiento    | String        | SI            | Fecha de nacimiento del solicitante
  fechaExpedicionDoc | String        | SI            | Fecha de expedición del documento
  
-Los valores opcionales se les puede asignar más de una vez un valor de acuerdo al documento, por ejemplo hay fechas en documentos que solo están en el anverso o en el reverso, en ese caso se puede asignar el mismo valor ya sea encontrado en el anverso, reverso o barcode a cada una de las respectivas clases (LogOcrAnverso, LogOcrReverso, LogBarcodeReader)
+Los valores opcionales se les puede asignar más de una vez un valor de acuerdo al documento, por ejemplo hay fechas en documentos que solo están en el anverso o en el reverso, en ese caso se puede asignar el mismo valor (por ejemplo la fecha de expedición del documento) ya sea encontrado en el anverso, reverso o barcode a cada una de las respectivas clases (LogOcrAnverso, LogOcrReverso, LogBarcodeReader)
 
 ```
 #!java
@@ -176,12 +176,12 @@ Parámetro           | Tipo          |  Descripción
 
 Parámetro           | Tipo          |  Descripción
 ------------------- | ------------- | ------------- 
- Data               | Object       | Objeto que contiene la solicitud del ciudadano 
- OcrList            | List<Object> | Objeto que contiene una información listada del OCR del documento
- BarcodeList        | List<Object> | Objeto que contiene una información listada del Barcode del documento (si lo tiene)
- MrzList            | List<Object> | Objeto que contiene una información listada del MRZ del documento (si lo tiene)
+ Data               | Object        | Objeto que contiene la solicitud del ciudadano 
+ OcrList            | List<Object>  | Objeto que contiene una información listada del OCR del documento
+ BarcodeList        | List<Object>  | Objeto que contiene una información listada del Barcode del documento (si lo tiene)
+ MrzList            | List<Object>  | Objeto que contiene una información listada del MRZ del documento (si lo tiene)
 
-### Parámetros Datos ###
+### Parámetros Data ###
 
 Parámetro           | Tipo          | Descripción
 ------------------- | ------------- | -----------
@@ -218,7 +218,7 @@ Parámetro           | Tipo          | Descripción
 Parámetro           | Tipo          | Descripción
 ------------------- | ------------- | -----------
  idType             | String        | Tipo de documento almacenado ( CC, CE, TI, etc)
- documentType       | String        | Descripción del tipo de documento
+ descripcion        | String        | Descripción del tipo de documento
  valor              | String        | Valor del OCR
 
 ### Parámetros BarcodeList ###
@@ -226,7 +226,7 @@ Parámetro           | Tipo          | Descripción
 Parámetro           | Tipo          | Descripción
 ------------------- | ------------- | -----------
  idType             | String        | Tipo de documento almacenado ( CC, CE, TI, etc)
- documentType       | String        | Descripción del tipo de documento
+ descripcion        | String        | Descripción del tipo de documento
  valor              | String        | Valor del BarcodeList
 
 ### Parámetros MrzList ###
@@ -234,21 +234,8 @@ Parámetro           | Tipo          | Descripción
 Parámetro           | Tipo          | Descripción
 ------------------- | ------------- | -----------
  idType             | String        | Tipo de documento almacenado ( CC, CE, TI, etc)
- documentType       | String        | Descripción del tipo de documento
+ descripcion       | String        | Descripción del tipo de documento
  valor              | String        | Valor del MrzList
-
-#### Parámetros SaveDocumentSidesOut ####
-
-Parámetro           | Tipo          |  Descripción
-------------------- | ------------- | ------------- 
- Datos              | Object        | Objeto que contiene la información resumida del almacenamiento de los documentos
- guidBioAnv         | String        | Identificador del documento Anverso
- guidBioRev         | String        | Identificador del documento Reverso
- anvExitoso         | Boolean       | Validación exitosa del Anverso
- revExitoso         | Boolean       | Validación exitosa del Reverso
- anvMensaje         | String        | Mensaje de la validación del Anverso
- revMensaje         | String        | Mensaje de la validación del Reverso
- RespuestaTransaccion | Object      | Objeto que describe si el servicio fue o no consultado
 
 
 ```
@@ -322,7 +309,7 @@ Ej:
         // saveDocumentSidesIn.configuracionEspecial(listOf("ForzarLecturaMovil"))  //Solo se usa cuando la lectura del documento ha fallado                   
            
         ServicesOlimpia.getInstance()
-                .getSaveDocumentSides(saveDocumentSidesIn, object : CallbackSaveDocumentSides {
+                .getSaveDocumentSides(saveDocumentSidesIn, object : OlimpiaInterface.CallbackSaveDocumentSides {
                     override fun onSuccess(saveDocumentSidesOut: SaveDocumentSidesOut) {
                         // Implementación 
                     }
