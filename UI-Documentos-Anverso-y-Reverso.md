@@ -158,11 +158,12 @@ Se realiza el llamado por intent y se le debe pasar "Anverso" y `static final in
     }
 ```
 
+#### Document  ####
+
 Por su parte para obtener el path (donde se encuentra la ubicación del archivo) del documento leído, debe asignarse a un String la siguiente data: data.getStringExtra(IntentExtras.PATH_FILE_PHOTO).
 
-Mientras la variable de salida Document ( data.extras!!.getParcelable(IntentExtras.DATA_DOCUMENT) ), contiene la información asociada al documento leído. Principalmente la llave-valor "typeDocument" es la encargada de indicar por medio de un valor predeterminado, cual fue el documento que se encontró, además de indicar si lo que se leyó fue el anverso o el reverso.
+Mientras la variable de salida Document ( data.extras!!.getParcelable(IntentExtras.DATA_DOCUMENT) ), contiene la información asociada al documento leído. Principalmente la llave-valor "typeDocument" es la encargada de indicar por medio de un valor predeterminado, el cual fue el documento que se encontró, además de indicar si lo que se leyó fue el anverso o el reverso.
 
-#### Document  ####
 
 Parámetro           | Tipo            |  Descripción
 ------------------- | -------------   | ------------- 
