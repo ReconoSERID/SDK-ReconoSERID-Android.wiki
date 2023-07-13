@@ -24,11 +24,33 @@ static final int FACE = 3;
 
 Intent intent = new Intent(this, LivePreviewActivity.class);
         intent.putExtra(IntentExtras.GUID_CIUDADANO, "xxxxx-xxxxx-xxxxx-xxxxx"); //Obligatorio para convenio 0
-        intent.putExtra(IntentExtras.TYPE_DOCUMENT, "CC");  //Obligatorio para convenio 0 y 3
+        intent.putExtra(IntentExtras.TYPE_DOCUMENT, "CC");        //Obligatorio para convenio 0 y 3 
         intent.putExtra(IntentExtras.NUM_DOCUMENT, "123456789");  //Obligatorio para convenio 0 y 3
-        intent.putExtra(IntentExtras.SAVE_USER, "xxxx"); //Obligatorio para convenio 0
-        intent.putExtra(IntentExtras.VALIDATE_FACE, false); //Obligatorio para convenio 0 si envias true se valida el rostro
+        intent.putExtra(IntentExtras.SAVE_USER, "xxxx");     //Obligatorio para convenio
+        intent.putExtra(IntentExtras.VALIDATE_FACE, false);  //Opcional, si se desea enviar en false    
+        intent.putExtra(IntentExtras.ACTIVATE_FLASH, false); //Activa el flash de la cámara (si lo tiene), por default esta apagado (false)
+        intent.putExtra(IntentExtras.CHANGE_CAMERA, false);  //Cambia de la cámara delantera a la trasera, por default esta la cámara delantera activada
+        intent.putExtra(IntentExtras.ADVISER, "Asesor Android"); //Obligatorio para convenio 0 y 3 
+        intent.putExtra(IntentExtras.CAMPUS, "Sede Android");    //Obligatorio para convenio 0 y 3  
         startActivityForResult(intent, FACE);
+```
+
+```
+#!Kotlin
+
+   const val FACE = 3
+
+    val intent = Intent(this, LivePreviewActivity.class);
+        intent.putExtra(IntentExtras.GUID_CIUDADANO, "xxxxx-xxxxx-xxxxx-xxxxx") //Obligatorio para convenio 0
+        intent.putExtra(IntentExtras.TYPE_DOCUMENT, "CC")        //Obligatorio para convenio 0 y 3
+        intent.putExtra(IntentExtras.NUM_DOCUMENT, "123456789")  //Obligatorio para convenio 0 y 3
+        intent.putExtra(IntentExtras.SAVE_USER, "xxxx")     //Obligatorio para convenio   
+        intent.putExtra(IntentExtras.VALIDATE_FACE, false)  //Opcional, si se desea enviar en false 
+        intent.putExtra(IntentExtras.ACTIVATE_FLASH, false) //Activa el flash de la cámara (si lo tiene), por default esta apagado (false)
+        intent.putExtra(IntentExtras.CHANGE_CAMERA, false)  //Cambia de la cámara delantera a la trasera, por default esta la cámara delantera activada
+        intent.putExtra(IntentExtras.ADVISER, "Asesor Android") //Obligatorio para convenio 0 y 3 
+        intent.putExtra(IntentExtras.CAMPUS, "Sede Android")    //Obligatorio para convenio 0 y 3  
+        startActivityForResult(intent, FACE)
 ```
 
 se devuelve en el onActivityResult
@@ -38,12 +60,11 @@ se devuelve en el onActivityResult
 #!java
 
  protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        binding.btnIntent.setEnabled(true);
+        super.onActivityResult(requestCode, resultCode, data);     
         if (requestCode == FACE){
-            if (resultCode == RESULT_OK){
-                data.getStringExtra(IntentExtras.PATH_FILE_PHOTO_R) //path foto tomada 
-                data.getStringExtra(IntentExtras.VALIDATE_FACE) //si enviaste true en el intent IntentExtras.VALIDATE_FACE
+            if (resultCode == RESULT_OK){               
+                String pathFront = data.getStringExtra(IntentExtras.PATH_FILE_PHOTO);  //path foto tomada 
+                String isValidateFace = data.getStringExtra(IntentExtras.VALIDATE_FACE) //si enviaste true en el intent IntentExtras.VALIDATE_FACE
             }else if (resultCode == IntentExtras.ERROR_INTENT){
                 data.getStringExtra(IntentExtras.ERROR_MSG)  //mensaje de error
                 data.getExtras().getParcelable(IntentExtras.ERROR_SDK) //errores generados en el SDK
@@ -51,6 +72,25 @@ se devuelve en el onActivityResult
         } 
     }
 ```
+
+```
+#!Kotlin
+
+ override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == FACE){
+            if (resultCode == RESULT_OK){
+                val isValidateFace: String? =  data.getStringExtra(IntentExtras.VALIDATE_FACE) //si enviaste true en el intent IntentExtras.VALIDATE_FACE
+                val pathFace: String? = data.getStringExtra(IntentExtras.PATH_FILE_PHOTO_R)  //path de la imagen tomada
+            } else if (resultCode == IntentExtras.ERROR_INTENT){
+                data.extras!!.getStringExtra(IntentExtras.ERROR_MSG)!!      //mensaje de error
+                data.extras!!.getParcelable(IntentExtras.ERROR_SDK)!!       //errores generados en el SDK
+            }
+        } 
+    }
+```
+
+Para saber más sobre los errores de lectura que puede entregar el SDK en caso de error, verificar el siguiente enlace:
 
 [Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
