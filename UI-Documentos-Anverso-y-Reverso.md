@@ -1,7 +1,5 @@
 ## **UI Documentos Anverso y Reverso** ##
 
-//Interfaz grafica para los servicios de Biometría facial y documento.
-
 Interfaz gráfica para los servicios de Documento anverso y reverso.
 
 Dependiendo del tipo de convenio ciertos parametros son obligatorios enviar en el intent
@@ -85,6 +83,8 @@ Se realiza el llamado por intent y se le debe pasar "Anverso" y `static final in
         } 
     }
 ```
+
+Para saber más sobre los errores de lectura que puede entregar el SDK en caso de error, verificar el siguiente enlace:
 
 [Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
@@ -177,20 +177,26 @@ Parámetro           | Tipo            |  Descripción
 
 ### Parámetros typeDocument ###
 
-Tipo de documento   | Valor         | 
-------------------- | ------------- | 
- Cédula colombiana anverso          | 1        
- Cédula colombiana reverso          | 2      
- Tarjeta de identidad anverso       | 3        
- Tarjeta de identidad reverso       | 4       
- Documento ecuatoriano anverso      | 5        
- Documento ecuatoriano reverso      | 6      
- Cédula de extranjería anverso      | 9        
- Cédula de extranjería reverso      | 10       
- Cédula digital colombiana anverso  | 11     
- Cédula digital colombiana reverso  | 12      
- Permiso de protección temporal (PPT)  | 13     
- Permiso de protección temporal (PPT)  | 14      
+Tipo de documento   | Valor         | Documento parseado
+------------------- | ------------- | ------------- 
+ Cédula colombiana anverso          | 1 |     [ColombianOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianOCR)       
+ Cédula colombiana reverso          | 2 |     [ColombianOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianOCR)     
+ Tarjeta de identidad anverso       | 3 |     [ColombianOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianOCR)       
+ Tarjeta de identidad reverso       | 4 |     [ColombianOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianOCR)     
+ Documento ecuatoriano anverso      | 5 |       
+ Documento ecuatoriano reverso      | 6 |     
+ Cédula de extranjería anverso      | 9 |     [ForeignOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ForeignOCR)      
+ Cédula de extranjería reverso      | 10 |    [ForeignOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ForeignOCR)   
+ Cédula digital colombiana anverso  | 11 |    [ColombianCCD](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianCCD)  
+ Cédula digital colombiana reverso  | 12 |    [ColombianCCD](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ColombianCCD)  
+ Permiso de protección temporal (PPT)  | 13 | [PPTOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/PPTOCR)   
+ Permiso de protección temporal (PPT)  | 14 | [PPTOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/PPTOCR)   
+
+Cuando se detecta que tipo de documento fue leído, dependiendo del valor encontrado, a continuación se debe leer la información de la clase asociada de acuerdo a los valores detectados por el SDK como lo muestra la anterior tabla. 
+
+Para saber más sobre los documentos y barcode que puede leer el SDK, verificar el siguiente enlace:
+
+[Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)   
 
 
 ### Parámetros stateDocument ###
@@ -210,96 +216,7 @@ Tipo de documento   | Valor         |
  * 3 : anverso y reverso evaluados
 
  
-
-[Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
-
-
-### **Documento Barcode** ###
-
-Lee el barcode de las cedulas colombianas y devuelve un string.
-
-```
-#!java
-
-static final int BARCODE_DOCUMENT = 2;
-
-Intent intent = new Intent(this, BarCodeActivity.class);
-        startActivityForResult(intent, BARCODE_DOCUMENT);
-```
-
-El resultado se devuelve en el onActivityResult
-
-
-```
-#!java
-
-protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        binding.btnIntent.setEnabled(true);
-        if (requestCode == BARCODE_DOCUMENT){
-            if (resultCode == RESULT_OK) {
-                data.getStringExtra(IntentExtras.DATA_BARCODE); //string del barcode
-            }
-            else if (resultCode == IntentExtras.ERROR_INTENT){
-                onErrorIntent(data);
-            }
-        }
-    }
-```
-
-[Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
-
-### **Biometría Facial** ###
-
-Valida que haya un rostro humano y realice movimientos aleatorios (sonria, parpadear, gire a la derecha o a la izquierda)
-
-Dependiendo del tipo de convenio ciertos parametros son obligatorios enviar en el intent
-
-* Para tipo 0:
-
-       1.  Se debe enviar como llave "guid_ciudadano" acompañado del guidCiudadano
-
-* Para tipo 3:
-
-       1.  Se debe enviar como llave "type_document" acompañado del tipo de documento
-
-       2.  Se debe enviar como llave "num_document" acompañado del número documento
-
-
-```
-#!java
-
-static final int FACE = 3;
-
-Intent intent = new Intent(this, LivePreviewActivity.class);
-        intent.putExtra(IntentExtras.GUID_CIUDADANO, "xxxxx-xxxxx-xxxxx-xxxxx"); //Obligatorio para convenio 0
-        intent.putExtra(IntentExtras.TYPE_DOCUMENT, "CC");  //Obligatorio para convenio 0 y 3
-        intent.putExtra(IntentExtras.NUM_DOCUMENT, "123456789");  //Obligatorio para convenio 0 y 3
-        intent.putExtra(IntentExtras.SAVE_USER, "xxxx"); //Obligatorio para convenio 0
-        intent.putExtra(IntentExtras.VALIDATE_FACE, false); //Obligatorio para convenio 0 si envias true se valida el rostro
-        startActivityForResult(intent, FACE);
-```
-
-se devuelve en el onActivityResult
-
-
-```
-#!java
-
- protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        binding.btnIntent.setEnabled(true);
-        if (requestCode == FACE){
-            if (resultCode == RESULT_OK){
-                data.getStringExtra(IntentExtras.PATH_FILE_PHOTO_R) //path foto tomada 
-                data.getStringExtra(IntentExtras.VALIDATE_FACE) //si enviaste true en el intent IntentExtras.VALIDATE_FACE
-            }else if (resultCode == IntentExtras.ERROR_INTENT){
-                data.getStringExtra(IntentExtras.ERROR_MSG)  //mensaje de error
-                data.getExtras().getParcelable(IntentExtras.ERROR_SDK) //errores generados en el SDK
-            }
-        } 
-    }
-```
+Para saber más sobre los errores de lectura que puede entregar el SDK en caso de error, verificar el siguiente enlace:
 
 [Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
