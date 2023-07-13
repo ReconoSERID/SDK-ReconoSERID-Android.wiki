@@ -85,7 +85,7 @@ public ColombianCitizenBarcode( String cedulaObverse,
         colombianCCD.setGenderString("genderString");
         colombianCCD.setGenderNumber("genderNumber");
         colombianCCD.setOcrState(3);
-        colombianCCD.setDocumentType(2);
+        colombianCCD.setDocumentType(12);
         colombianCCD.setNamesObverse("names");
         colombianCCD.setNamesReverse("lastNames");
         colombianCCD.setLastNamesObverse("names");
@@ -132,7 +132,7 @@ public ColombianCitizenBarcode( String cedulaObverse,
         colombianCCD.genderString("genderString")
         colombianCCD.genderNumber("genderNumber")
         colombianCCD.ocrState(3)
-        colombianCCD.documentType(2)
+        colombianCCD.documentType(12)
         colombianCCD.namesObverse("namesObverse")
         colombianCCD.namesReverse("namesReverse")
         colombianCCD.lastNamesObverse("lastNamesObverse")
