@@ -80,3 +80,5 @@ Para saber más sobre los documentos y barcode que puede leer el SDK, verificar 
 Para saber más sobre los errores de lectura que puede entregar el SDK en caso de error, verificar el siguiente enlace:
 
 [Códigos de Error](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
+
+[volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
