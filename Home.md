@@ -36,7 +36,7 @@ LibraryReconoSer.init(this, applicationContext, "Identificador único de conveni
 
 ## **Métodos** ##
 * [Servicios](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)
-* [UI](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/UI_Services_147)
+* [UI](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-‐‐-Interfaces-del-SDK)
 * [Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
 
 ## **Errores** ##
