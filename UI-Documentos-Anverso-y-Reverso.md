@@ -77,8 +77,8 @@ Se realiza el llamado por intent y se le debe pasar "Anverso" y `static final in
                 val document: Document? =  data.extras!!.getParcelable(IntentExtras.DATA_DOCUMENT) //datos leidos en el documento
                 val pathFront: String? =  data.getStringExtra(IntentExtras.PATH_FILE_PHOTO)  //path de la imagen tomada
             } else if (resultCode == IntentExtras.ERROR_INTENT){
-                data.getStringExtra(IntentExtras.ERROR_MSG)  //mensaje de error
-                data.getExtras().getParcelable(IntentExtras.ERROR_SDK) //errores generados en el SDK
+                data.extras!!.getStringExtra(IntentExtras.ERROR_MSG)!!      //mensaje de error
+                data.extras!!.getParcelable(IntentExtras.ERROR_SDK)!!       //errores generados en el SDK
             }
         } 
     }
