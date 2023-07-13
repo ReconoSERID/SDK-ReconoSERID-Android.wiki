@@ -63,6 +63,8 @@ protected void onActivityResult(int requestCode, int resultCode, @Nullable Inten
     }
 ```
 
+### Tipos de barcode ###
+
 Dependiendo del barcode léido (barcode que viene en formato PDF_471) que se toma de la variable String "barcodeType" , podemos encontrarnos tres tipos de documentos a leer, que se describen a continuación:
 
 Tipo de documento   | Valor         | Barcode Parseado
