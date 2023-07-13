@@ -56,8 +56,8 @@ protected void onActivityResult(int requestCode, int resultCode, @Nullable Inten
                 val barcodeType: String? = data.getStringExtra(IntentExtras.TYPE_BARCODE); //Tipo del barcode 
                 val barcode: String? = data.getStringExtra(IntentExtras.DATA_BARCODE);     //string del barcode                
             } else if (resultCode == IntentExtras.ERROR_INTENT){
-                data.getStringExtra(IntentExtras.ERROR_MSG)  //mensaje de error
-                data.getExtras().getParcelable(IntentExtras.ERROR_SDK) //errores generados en el SDK
+                data.extras!!.getStringExtra(IntentExtras.ERROR_MSG)!!      //mensaje de error
+                data.extras!!.getParcelable(IntentExtras.ERROR_SDK)!!       //errores generados en el SDK
             }
         } 
     }
