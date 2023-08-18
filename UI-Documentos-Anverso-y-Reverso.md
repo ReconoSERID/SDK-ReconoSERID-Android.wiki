@@ -24,7 +24,7 @@ Para saber que documento capturó, se debe remitir a la sección "Parametro type
  
 ```
 #!java
-
+static final int DOCUMENT_FRONT = 1;
 Intent intent = new Intent(this, RequestDocumentActivity.class);
         intent.putExtra(IntentExtras.TEXT_SCAN, "Anverso");
         intent.putExtra(IntentExtras.GUID_CIUDADANO, "xxxxx-xxxxx-xxxxx-xxxxx"); //Obligatorio para convenio 0
@@ -37,6 +37,7 @@ Intent intent = new Intent(this, RequestDocumentActivity.class);
 ```
 #!Kotlin
 
+const val DOCUMENT_FRONT = 1
     val intent = Intent(this, RequestDocumentActivity::class.java)
         intent.putExtra(IntentExtras.TEXT_SCAN, "Anverso")       
         intent.putExtra(IntentExtras.GUID_CIUDADANO, "xxxxx-xxxxx-xxxxx-xxxxx") //Obligatorio para convenio 0
@@ -98,7 +99,7 @@ Para saber que documento capturó, se debe remitir a la sección "Parametro type
  
 ```
 #!java
-
+static final int DOCUMENT_BACK = 2;
 Intent intent = new Intent(this, RequestDocumentActivity.class);
         intent.putExtra(IntentExtras.TEXT_SCAN, "Reverso");
         intent.putExtra(IntentExtras.GUID_CIUDADANO, "xxxxx-xxxxx-xxxxx-xxxxx"); //Obligatorio para convenio 0
@@ -111,6 +112,7 @@ Intent intent = new Intent(this, RequestDocumentActivity.class);
 ```
 #!Kotlin
 
+ const val DOCUMENT_BACK = 2
     val intent = Intent(this, RequestDocumentActivity::class.java)
         intent.putExtra(IntentExtras.TEXT_SCAN, "Reverso")       
         intent.putExtra(IntentExtras.GUID_CIUDADANO, "xxxxx-xxxxx-xxxxx-xxxxx") //Obligatorio para convenio 0
