@@ -44,8 +44,6 @@ allprojects {
 y para agregar el sdk solo es agregar dentro del build.gradle Module en las dependencies:
 
 
-Versión actual 1.5.15-beta5
-
 versiones anteriores 1.5.5 & 1.5.8
 
 ### 1.5.15-beta5
@@ -56,13 +54,11 @@ Para esta nueva versión se cambio la forma de integración del SDK, se debe rea
 
 Para ambiente de desarrollo colocar **develop**
 
-Ejemplo
-implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:**ambiente**@aar") { transitive = true }
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:**ambiente**@aar") { transitive = true } ```
 
 Para ambiente de pruebas para producción **production** 
 
-Ejemplo
-implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:**ambiente**@aar") { transitive = true }
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:**ambiente**@aar") { transitive = true } ```
 
 ![](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/library%20154.jpg)
 
@@ -75,7 +71,7 @@ Adicional en el build.gradle Module agrega dentro de android:
 Mejoras en la lectura de documentos Colombianos (CC, TI y CE)
 Se cambia mascara en biometria facial
 
-### Update 1.5.15-beta5
+### Update 1.5.15-beta5 en adelante
 
 Mejoras en la lectura de documentos Colombianos, lectura de documentos adicionales y extranjeros.
 Mascara mejorada para lectura de documentos y validación de biometría facial.
@@ -92,12 +88,18 @@ Adicional en el build.gradle Module agrega dentro de android:
         targetCompatibility JavaVersion.VERSION_1_8
     }
 
+ //Para versiones superiores a la 2.2.8.beta5, usar DataBinding y ViewBinding
+ buildFeatures {
+        dataBinding true // for data binding
+        viewBinding true // for view binding
+    }
+
  kotlinOptions {
         jvmTarget = JavaVersion.VERSION_1_8
     }
 ```
 
-### 1.6.0
+### 1.6.0 en adelante
 
 Para esta nueva versión se cambio la forma de integración del SDK, se debe realizar la siguiente implementación:
 
@@ -113,7 +115,7 @@ Para ambiente de pruebas para producción **production**
 
 Ejemplo
 
-``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.5.15-beta5:producción@aar") { transitive = true }```
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.6.0:producción@aar") { transitive = true }```
 
 ![](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/library%20154.jpg)
 
