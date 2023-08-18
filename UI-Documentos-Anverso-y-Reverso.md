@@ -120,7 +120,7 @@ Intent intent = new Intent(this, RequestDocumentActivity.class);
         startActivityForResult(intent, DOCUMENT_BACK)
 ```
 
-Se realiza el llamado por intent y se le debe pasar "Anverso" y `static final int DOCUMENT_BACK = 2;` y recibes la respuesta en el onActivityResult
+Se realiza el llamado por intent y se le debe pasar "Reverso" y `static final int DOCUMENT_BACK = 2;` y recibes la respuesta en el onActivityResult
 
 
 ```
