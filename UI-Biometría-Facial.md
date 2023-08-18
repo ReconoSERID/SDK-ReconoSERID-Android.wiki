@@ -63,8 +63,8 @@ se devuelve en el onActivityResult
         super.onActivityResult(requestCode, resultCode, data);     
         if (requestCode == FACE){
             if (resultCode == RESULT_OK){               
-                String pathFront = data.getStringExtra(IntentExtras.PATH_FILE_PHOTO);    //path foto tomada 
-                String isValidateFace = data.getStringExtra(IntentExtras.VALIDATE_FACE); //si enviaste true en el intent IntentExtras.VALIDATE_FACE
+                String pathFront = data.getStringExtra(IntentExtras.PATH_FILE_PHOTO_R);    //path foto tomada
+                boo isValidateFace = data.getStringExtra(IntentExtras.VALIDATE_FACE); //si enviaste true en el intent IntentExtras.VALIDATE_FACE
             }else if (resultCode == IntentExtras.ERROR_INTENT){
                 data.getStringExtra(IntentExtras.ERROR_MSG);             //mensaje de error
                 data.getExtras().getParcelable(IntentExtras.ERROR_SDK);  //errores generados en el SDK
