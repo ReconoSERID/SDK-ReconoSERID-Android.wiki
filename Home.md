@@ -40,4 +40,4 @@ LibraryReconoSer.init(this, applicationContext, "Identificador único de conveni
 * [Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
 
 ## **Errores** ##
-[Tabla de Errores](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
+* [Tabla de Errores](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
