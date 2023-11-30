@@ -34,8 +34,7 @@ Biometrías   | default       | ¡Lo sentimos! No pudimos procesar tu solicitud,
 
  Sistema      | S_101     | Exception.Message (Error producido por error no controlado) para el log de trazabilidad
  Sistema      | C_101     | "Usted no tiene permisos sobre este método ({0}), por el convenio que actualmente maneja"
-
- Sistema      | 100       | Registro {0} actualizado en BD
+Sistema      | 100       | Registro {0} actualizado en BD
  Sistema      | 101       | Campo {0} es obligatorio
  Sistema             | 102       | Campo {0} no es válido
  Sistema             | 103       | Campo {0} ya existe
