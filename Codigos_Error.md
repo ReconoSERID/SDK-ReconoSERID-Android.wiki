@@ -63,5 +63,5 @@ Sistema              | 951       | ¡Lo sentimos! No tiene más reintentos posib
  Sistema             | R_111     | "No cumple el minimo o maximo de longitud"
  Sistema             | R_117     | "¡Lo sentimos! no encontramos información de biometria para tus datos."
 
-[Home](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Android/wiki)
+[Home](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki)
 
