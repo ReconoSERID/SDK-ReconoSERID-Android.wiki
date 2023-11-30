@@ -31,7 +31,6 @@ Biometrías   | 606       | “Por favor ubicate en un lugar con mayor iluminaci
  Biometrías   | 807       | ¡Lo sentimos! No se detectó un rostro en la foto
 Biometrías   | 5001       | Lo sentimos! No se encontro un rostro
 Biometrías   | default       | ¡Lo sentimos! No pudimos procesar tu solicitud, inténtalo nuevamente
-
  Sistema      | S_101     | Exception.Message (Error producido por error no controlado) para el log de trazabilidad
  Sistema      | C_101     | "Usted no tiene permisos sobre este método ({0}), por el convenio que actualmente maneja"
 Sistema      | 100       | Registro {0} actualizado en BD
