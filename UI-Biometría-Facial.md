@@ -32,7 +32,7 @@ Intent intent = new Intent(this, LivePreviewActivity.class);
         intent.putExtra(IntentExtras.CHANGE_CAMERA, false);  //Cambia de la cámara delantera a la trasera, por default esta la cámara delantera activada
         intent.putExtra(IntentExtras.ADVISER, "Asesor Android"); //Obligatorio para convenio 0 y 3 
         intent.putExtra(IntentExtras.CAMPUS, "Sede Android");    //Obligatorio para convenio 0 y 3  
-        intent.putExtra(IntentExtras.TIME, 5);    //Enviar el valor que se necesite, por defecto, esta 5 seg  
+        intent.putExtra(IntentExtras.TIME, 5);    //Tiempo ejecución entre retos. Enviar el valor que se necesite, por defecto, esta 5 seg  
         startActivityForResult(intent, FACE); 
 ```
 
@@ -51,7 +51,7 @@ Intent intent = new Intent(this, LivePreviewActivity.class);
         intent.putExtra(IntentExtras.CHANGE_CAMERA, false)  //Cambia de la cámara delantera a la trasera, por default esta la cámara delantera activada
         intent.putExtra(IntentExtras.ADVISER, "Asesor Android") //Obligatorio para convenio 0 y 3 
         intent.putExtra(IntentExtras.CAMPUS, "Sede Android")    //Obligatorio para convenio 0 y 3 
-        intent.putExtra(IntentExtras.TIME, 5);    //Enviar el valor que se necesite, por defecto, esta 5 seg  
+        intent.putExtra(IntentExtras.TIME, 5);    //Tiempo ejecución entre retos. Enviar el valor que se necesite, por defecto, esta 5 seg  
         startActivityForResult(intent, FACE)
 ```
 
