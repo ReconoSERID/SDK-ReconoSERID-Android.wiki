@@ -57,4 +57,9 @@ Consideraciones a tener en cuenta:
 - No se cambia tipo de fuente
 - No se cambia VISTA DE CAMARA, SE MANTIENE FONDO BLANCO tanto en documento como en facial
 
-* Implementación y ejemplo
+Implementación y ejemplo:
+```
+#!Kotlin
+
+
+```
