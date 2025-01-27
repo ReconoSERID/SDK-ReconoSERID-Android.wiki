@@ -145,7 +145,10 @@ Permite modificar las características de los botones (tamaño de texto, color d
 
 ## Clase UiCustomization y sus subclases:
 
-### UiCustomization:
+## `UiCustomization`
+
+La clase `UiCustomization` permite la personalización de diferentes vistas que forman parte de la interfaz de usuario, como el logo, el escáner de documentos, y las vistas de tutoriales y biometría.
+
 ```kotlin
 data class UiCustomization(
     @DrawableRes val customLogo: Int? = null,
@@ -155,6 +158,27 @@ data class UiCustomization(
     val aTDPView: ATDPView? = null,
     var biometricTutorialView: BiometricTutorialView? = null,
     var biometricPreviewView: BiometricPreviewView? = null,
-    var biometricReaderView: BiometricReaderView? = null
+    var biometricReaderView: BiometricReaderView? = null,
 ) : Serializable
+```
+
+## `ButtonUiCustomization`
+
+Clase utilizada para personalizar los botones en la interfaz de usuario.
+
+```kotlin
+data class ButtonUiCustomization(
+    var textSize: Float? = null,
+    @ColorRes var buttonTextColor: Int? = null,
+    @ColorRes var buttonBackgroundColor: Int? = null,
+) : Serializable
+```
+
+# TextUiCustomization
+
+Clase utilizada para personalizar el texto en la interfaz de usuario.
+
+```kotlin
+data class TextUiCustomization(@ColorRes var textColor: Int? = null, var textSize: Float? = null) :
+    Serializable
 ```
