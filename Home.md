@@ -182,59 +182,18 @@ Clase utilizada para personalizar el texto en la interfaz de usuario.
 data class TextUiCustomization(@ColorRes var textColor: Int? = null, var textSize: Float? = null) :
     Serializable
 ```
-## `ATDPView`
-
-La clase ATDPView permite personalizar aspectos del contenido del diálogo encargado de mostrar al usuario el consentimiento para el tratamiento de datos personales.
-
-```kotlin
-data class ATDPView(
-    var titleCustomization: TextUiCustomization? = null,
-    var subtitleCustomization: TextUiCustomization? = null,
-    var contentText: TextUiCustomization? = null,
-    var secondaryButtonCustomization: ButtonUiCustomization?,
-    override var screenBackgroundColor: Int? = null,
-    override var primaryButtonCustomization: ButtonUiCustomization?,
-) : CommonUiCustomization()
-```
-
 ## Propiedades
 
-- **titleCustomization**: Personalización del título.
-- **subtitleCustomization**: Personalización del subtítulo.
-- **contentText**: Personalización del texto de contenido.
-- **secondaryButtonCustomization**: Personalización del botón secundario.
-- **screenBackgroundColor**: Color de fondo de la pantalla.
-- **primaryButtonCustomization**: Personalización del botón principal.
+- **customLogo** (`Int?`): Recurso del logo personalizado (en formato drawable).
+- **documentScannerView** (`DocumentScannerView?`): Personalización de la vista del escáner de documentos.
+- **documentTutorialView** (`DocumentTutorialView?`): Personalización de la vista del tutorial de documentos.
+- **documentPreviewView** (`DocumentPreviewView?`): Personalización de la vista previa del documento.
+- **aTDPView** (`ATDPView?`): Personalización de la vista ATDP.
+- **biometricTutorialView** (`BiometricTutorialView?`): Personalización de la vista tutorial de biometría.
+- **biometricPreviewView** (`BiometricPreviewView?`): Personalización de la vista previa biométrica.
+- **biometricReaderView** (`BiometricReaderView?`): Personalización de la vista del lector biométrico.
 
-## `BiometricReaderView`
-
-Vista utilizada para personalizar el mensaje del lector biométrico.
-
-```kotlin
-data class BiometricReaderView(
-    var messageCustomization: TextUiCustomization? = null,
-) : Serializable
-```
-## Propiedades
-
-- **messageCustomization**: Personalización del mensaje mostrado en el lector biométrico.
-
-## `DocumentScannerView`
-Clase que permite personalizar la vista del escáner de documentos.
-
-```kotlin
-data class DocumentScannerView(
-    var titleCustomization: TextUiCustomization? = null,
-    var contentTextColor: TextUiCustomization? = null,
-    override var screenBackgroundColor: Int? = null,
-    override var primaryButtonCustomization: ButtonUiCustomization? = null,
-) : CommonUiCustomization()
-```
-# Propiedades
-
-- **titleCustomization**: Personalización del título.
-- **secondaryButtonCustomization**: Personalización del botón secundario.
-- **screenBackgroundColor**: Color de fondo de la pantalla.
-- **primaryButtonCustomization**: Personalización del botón primario.
-
+> **Advertencia**: 
+>
+> Los valores proporcionados en los parámetros pueden ser `null`. En caso de que alguno de estos valores se pase como `null`, se utilizará el valor por defecto establecido en el SDK. Además, las pantallas **DocumentScannerView** y **BiometricReaderView** mantendrán el fondo por defecto del SDK.
 
