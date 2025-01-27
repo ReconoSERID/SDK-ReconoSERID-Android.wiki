@@ -107,7 +107,7 @@ val intent = Intent(context, BlackBoxActivity::class.java)
 intent.putExtra(UI_CUSTOMIZATION, customizationUi)
 startActivity(intent)
 
-### Ejemplo en Java:
+#### Ejemplo en Java:
 ```java
 
 // Crear una instancia de UiCustomization
