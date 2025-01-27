@@ -105,7 +105,7 @@ val customizationUi = UiCustomization(
 // Enviar la personalización a la actividad correspondiente
 val intent = Intent(context, BlackBoxActivity::class.java)
 intent.putExtra(UI_CUSTOMIZATION, customizationUi)
-startActivity(intent)
+startActivity(intent) ```
 
 #### Ejemplo en Java:
 ```java
