@@ -174,7 +174,7 @@ data class ButtonUiCustomization(
 ) : Serializable
 ```
 
-# TextUiCustomization
+## `TextUiCustomization`
 
 Clase utilizada para personalizar el texto en la interfaz de usuario.
 
@@ -182,3 +182,28 @@ Clase utilizada para personalizar el texto en la interfaz de usuario.
 data class TextUiCustomization(@ColorRes var textColor: Int? = null, var textSize: Float? = null) :
     Serializable
 ```
+## `ATDPView`
+
+La clase ATDPView permite personalizar aspectos del contenido del diálogo encargado de mostrar al usuario el consentimiento para el tratamiento de datos personales.
+
+```kotlin
+data class ATDPView(
+    var titleCustomization: TextUiCustomization? = null,
+    var subtitleCustomization: TextUiCustomization? = null,
+    var contentText: TextUiCustomization? = null,
+    var secondaryButtonCustomization: ButtonUiCustomization?,
+    override var screenBackgroundColor: Int? = null,
+    override var primaryButtonCustomization: ButtonUiCustomization?,
+) : CommonUiCustomization()
+```
+
+## Propiedades
+
+- **titleCustomization**: Personalización del título.
+- **subtitleCustomization**: Personalización del subtítulo.
+- **contentText**: Personalización del texto de contenido.
+- **secondaryButtonCustomization**: Personalización del botón secundario.
+- **screenBackgroundColor**: Color de fondo de la pantalla.
+- **primaryButtonCustomization**: Personalización del botón principal.
+
+
