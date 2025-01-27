@@ -76,8 +76,7 @@ La personalización de la interfaz de usuario se realiza mediante un objeto `UiC
 2. **Enviar la personalización al Intent:**  
    Una vez configurada la personalización, se pasa al `Intent` correspondiente de cada actividad.
 
-### Ejemplo en Kotlin:
-
+#### Ejemplo en Kotlin:
 ```kotlin
 // Crear una instancia de UiCustomization
 val customizationUi = UiCustomization(
@@ -129,3 +128,33 @@ UiCustomization customizationUi = new UiCustomization(
 Intent intent = new Intent(context, BlackBoxActivity.class);
 intent.putExtra(UI_CUSTOMIZATION, customizationUi);
 startActivity(intent);
+```
+## Descripción de las clases y objetos utilizados en la implementación
+
+### UiCustomization:
+Es el objeto principal que contiene todas las personalizaciones visuales del SDK. Puede incluir personalizaciones para las vistas de escaneo de documentos, tutoriales, vista de biometría, entre otros.
+
+### DocumentScannerView, DocumentTutorialView, etc.:
+Estas son clases específicas para cada vista que se quiere customizar. En cada una de ellas, puedes modificar la apariencia del título, subtítulo, color del texto, y los botones.
+
+### TextUiCustomization:
+Permite personalizar los textos (color y tamaño) en cada vista.
+
+### ButtonUiCustomization:
+Permite modificar las características de los botones (tamaño de texto, color de fondo, color de texto).
+
+## Clase UiCustomization y sus subclases:
+
+### UiCustomization:
+```kotlin
+data class UiCustomization(
+    @DrawableRes val customLogo: Int? = null,
+    val documentScannerView: DocumentScannerView? = null,
+    var documentTutorialView: DocumentTutorialView? = null,
+    val documentPreviewView: DocumentPreviewView? = null,
+    val aTDPView: ATDPView? = null,
+    var biometricTutorialView: BiometricTutorialView? = null,
+    var biometricPreviewView: BiometricPreviewView? = null,
+    var biometricReaderView: BiometricReaderView? = null
+) : Serializable
+```
