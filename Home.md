@@ -206,4 +206,35 @@ data class ATDPView(
 - **screenBackgroundColor**: Color de fondo de la pantalla.
 - **primaryButtonCustomization**: Personalización del botón principal.
 
+## `BiometricReaderView`
+
+Vista utilizada para personalizar el mensaje del lector biométrico.
+
+```kotlin
+data class BiometricReaderView(
+    var messageCustomization: TextUiCustomization? = null,
+) : Serializable
+```
+## Propiedades
+
+- **messageCustomization**: Personalización del mensaje mostrado en el lector biométrico.
+
+## `DocumentScannerView`
+Clase que permite personalizar la vista del escáner de documentos.
+
+```kotlin
+data class DocumentScannerView(
+    var titleCustomization: TextUiCustomization? = null,
+    var contentTextColor: TextUiCustomization? = null,
+    override var screenBackgroundColor: Int? = null,
+    override var primaryButtonCustomization: ButtonUiCustomization? = null,
+) : CommonUiCustomization()
+```
+# Propiedades
+
+- **titleCustomization**: Personalización del título.
+- **secondaryButtonCustomization**: Personalización del botón secundario.
+- **screenBackgroundColor**: Color de fondo de la pantalla.
+- **primaryButtonCustomization**: Personalización del botón primario.
+
 
