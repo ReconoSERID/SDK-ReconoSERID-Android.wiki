@@ -106,3 +106,26 @@ val customizationUi = UiCustomization(
 val intent = Intent(context, BlackBoxActivity::class.java)
 intent.putExtra(UI_CUSTOMIZATION, customizationUi)
 startActivity(intent)
+
+### Ejemplo en Java:
+```java
+
+// Crear una instancia de UiCustomization
+UiCustomization customizationUi = new UiCustomization(
+    R.drawable.custom_logo,
+    new DocumentScannerView(
+        new TextUiCustomization(R.color.colorPrimary, 16f),
+        new TextUiCustomization(R.color.colorAccent),
+        new ButtonUiCustomization(14f, R.color.white, R.color.buttonPrimary)
+    ),
+    new DocumentTutorialView(
+        new TextUiCustomization(R.color.colorPrimary, 18f),
+        new ButtonUiCustomization(16f, R.color.white, R.color.buttonPrimary)
+    )
+    // Agregar personalización para las demás vistas...
+);
+
+// Enviar la personalización a la actividad correspondiente
+Intent intent = new Intent(context, BlackBoxActivity.class);
+intent.putExtra(UI_CUSTOMIZATION, customizationUi);
+startActivity(intent);
