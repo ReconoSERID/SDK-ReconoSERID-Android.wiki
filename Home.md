@@ -42,7 +42,7 @@ LibraryReconoSer.init(this, applicationContext, "Identificador único de conveni
 ## **Errores** ##
 * [Tabla de Errores](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
-# Marca Blanca
+# Próximamente - Marca Blanca
 
 Este apartado describe cómo customizar el SDK para ajustarse a la colorimetría y estilo visual de tu desarrollo. A través de las configuraciones disponibles, puedes adaptar las vistas y elementos visuales del SDK a los requerimientos específicos de tu aplicación.
 
