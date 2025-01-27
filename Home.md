@@ -8,7 +8,7 @@ Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios
 * minSdkVersion 22
 * Soporte java versión 8
 
-![](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/2113925585-java8.PNG?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586798035&Signature=D1SKYUGTowbM1LC94heWkx9GB8U%3D)
+![](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/2113925585-java8.PNG?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586798035&Signature=D1SK``````YUGTowbM1LC94heWkx9GB8U%3D)
 
 * Permiso Internet
 * Permiso Camera
@@ -42,23 +42,67 @@ LibraryReconoSer.init(this, applicationContext, "Identificador único de conveni
 ## **Errores** ##
 * [Tabla de Errores](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
-## **Marca Blanca** ##
+# Marca Blanca
 
-En este apartado se podrá customizar el SDK de acuerdo a la colorimetría del desarrollo, los puntos que se pueden customizar son:
+Este apartado describe cómo customizar el SDK para ajustarse a la colorimetría y estilo visual de tu desarrollo. A través de las configuraciones disponibles, puedes adaptar las vistas y elementos visuales del SDK a los requerimientos específicos de tu aplicación.
 
-- Cambio de color boton primario y secundario por vista
-- Cambio de color de los botones primarios y secundario por vista
-- Cambio de logo por vista
-- Cambio color de texto mensajes por vista
-- Cambio tamaño de letra de los textos por vista
+## Puntos que se pueden customizar por vista:
 
-Consideraciones a tener en cuenta:
-- No se permite cambio tipo de fuente
-- No se permite cambio fondo de la VISTA DE CAMARA, se mantiene fondo blanco tanto en documento como en facial
+### 1. Cambio de color de botones primarios y secundarios por vista:
+Permite personalizar los colores de los botones, tanto primarios como secundarios, de acuerdo con la vista actual.
 
-Implementación y ejemplo:
-```
-#!Kotlin
+### 2. Cambio de logo por vista:
+Permite sustituir el logo por una imagen personalizada en cada vista.
 
+### 3. Cambio de color de texto en mensajes por vista:
+Puedes personalizar el color del texto en los mensajes de las vistas.
 
-```
+### 4. Cambio de tamaño de letra de los textos por vista:
+Se puede ajustar el tamaño de la tipografía de los textos en cada vista del SDK.
+
+## Consideraciones a tener en cuenta:
+- **No se permite el cambio del tipo de fuente**: El SDK usa fuentes predeterminadas y no permite modificarlas.
+- **No se permite cambiar el fondo de la Vista de Cámara**: El fondo de la Vista de Cámara (tanto en documento como en facial) permanecerá blanco en todo momento.
+
+## Implementación y ejemplo
+
+La personalización de la interfaz de usuario se realiza mediante un objeto `UiCustomization`, el cual se pasa a través de un `Intent` cuando se inicia cualquiera de las actividades relevantes.
+
+### Pasos para la implementación:
+
+1. **Crear una instancia de `UiCustomization`:**  
+   Define los cambios de personalización para cada vista del SDK utilizando las clases `UiCustomization`, `TextUiCustomization`, `ButtonUiCustomization`, etc.
+   
+2. **Enviar la personalización al Intent:**  
+   Una vez configurada la personalización, se pasa al `Intent` correspondiente de cada actividad.
+
+### Ejemplo en Kotlin:
+
+```kotlin
+// Crear una instancia de UiCustomization
+val customizationUi = UiCustomization(
+    customLogo = R.drawable.custom_logo,
+    documentScannerView = DocumentScannerView(
+        titleCustomization = TextUiCustomization(textColor = R.color.colorPrimary, textSize = 16f),
+        contentTextColor = TextUiCustomization(textColor = R.color.colorAccent),
+        primaryButtonCustomization = ButtonUiCustomization(
+            textSize = 14f,
+            buttonTextColor = R.color.white,
+            buttonBackgroundColor = R.color.buttonPrimary
+        )
+    ),
+    documentTutorialView = DocumentTutorialView(
+        titleCustomization = TextUiCustomization(textColor = R.color.colorPrimary, textSize = 18f),
+        primaryButtonCustomization = ButtonUiCustomization(
+            textSize = 16f,
+            buttonTextColor = R.color.white,
+            buttonBackgroundColor = R.color.buttonPrimary
+        )
+    ),
+    // Agregar personalización para las demás vistas...
+)
+
+// Enviar la personalización a la actividad correspondiente
+val intent = Intent(context, BlackBoxActivity::class.java)
+intent.putExtra(UI_CUSTOMIZATION, customizationUi)
+startActivity(intent)
