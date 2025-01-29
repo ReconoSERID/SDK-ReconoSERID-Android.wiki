@@ -19,7 +19,6 @@ fun validarBiometria(validarBiometriaIn : ValidarBiometriaIn, listener: Callback
  
 Se recibe como parametros
  
- 
 #### Parámetros ####
  
 Parámetro               | Tipo              |  Requerido        |  Descripción
