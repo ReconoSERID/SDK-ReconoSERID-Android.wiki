@@ -34,6 +34,7 @@ CallbackValidateBiometry| Callback | SI                | Retorna un ValidarBiome
 #### Parámetros ValidarBiometriaIn ####
  
 Parámetro               | Tipo              |  Requerido        |  Descripción
+```diff
 ------------------- | ------------- | ------------- | -------------
 guidCiudadano          | String            | SI                | Identificador único del ciudadano
 guidProcesoConvenio | String           | SI                | Identificador único del proceso de convenio
@@ -41,9 +42,9 @@ idServicio.        | Integer           | SI                | Id asociado al tipo
 subTipo                | String            | SI                | Subtipo asociado al tipo de biometria a validar
 biometria              | String            | SI                | String en BASE64 que contiene la imagen a enviar Datos biométricos Base64 (Puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
 formato                | String            | SI                | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
-gestureBiometric         | String            | SI                | String en BASE64 que contiene la imagen a enviar Datos biométricos Base64 (Puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFaceTwo) para pasar la imagen a B64 ), pathFaceTwo es la segunda imagen que se captura
-gestureFormat         | String            | SI                | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
- 
+- gestureBiometric         | String            | SI                | String en BASE64 que contiene la imagen a enviar Datos biométricos Base64 (Puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFaceTwo) para pasar la imagen a B64 ), pathFaceTwo es la segunda imagen que se captura
+- gestureFormat         | String            | SI                | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
+ ```
  
 ```
 #!java
