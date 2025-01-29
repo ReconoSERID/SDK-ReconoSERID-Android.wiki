@@ -16,6 +16,14 @@ fun validarBiometria(validarBiometriaIn : ValidarBiometriaIn, listener: Callback
 ```
 
 ### **Próximamente new Validar Biometria** ###
+```
+#!java
+
+```
+#!Kotlin
+                        
+```
+
 Se recibe como parametros 
 
 
