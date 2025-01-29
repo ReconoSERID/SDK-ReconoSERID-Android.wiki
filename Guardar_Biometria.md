@@ -13,6 +13,7 @@ public void guardarBiometria(@NotNull GuardarBiometriaIn guardarBiometriaIn, @No
 
 fun guardarBiometria(guardarBiometriaIn : GuardarBiometriaIn, listener: CallbackSaveBiometry)
 ```
+### **Próximamente new Guardar Biometria** ###
 
 Recibe como paramteros
 
