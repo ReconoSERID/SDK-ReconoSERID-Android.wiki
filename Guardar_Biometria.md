@@ -38,6 +38,8 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  SubTipo            | String        | SI            | Diferencia el servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
  valor              | String        | SI            | Datos biométricos Base64 (formato de la imagen "JPG_B64", puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
  formato            | String        | SI            | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64) 
+gestureBiometric   | String            | SI                | Datos biométricos Base64 (formato de la imagen "JPG_B64", puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
+gestureFormat          | String            | SI                | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64) 
  datosAdi           | String        | Opcional      | Datos adicionales, al ser opcional puede ir vacío ("")
  usuario            | String        | SI            | Usuario que guarda información
  GuidConvenio       | String        | SI            | Identificación único del convenio
@@ -52,6 +54,8 @@ public GuardarBiometriaIn(String guidCiu,    //Identificación único del ciudad
                           String subTipo,    //Diferencia el servicio
                           String valor,      //Datos biométricos Base64
                           String formato,    //Tipo de formato de imagen (formato de la imagen "JPG_B64")
+                          String gestureBiometric,        //Datos biométricos Base64
+                          String gestureFormat,        //Tipo de formato de imagen (formato de la imagen "JPG_B64")
                           String datosAdi,   //Datos adicionales
                           String usuario,    //Usuario que guarda información
                           String guidConvenio,   //Identificación único del convenio
@@ -67,6 +71,8 @@ fun GuardarBiometriaIn(guidCiu : String,    //Identificación único del ciudada
                        subTipo : String,    //Diferencia el servicio
                        valor : String,      //Datos biométricos Base64
                        formato : String,    //Tipo de formato de imagen (formato de la imagen "JPG_B64")
+                       gestureBiometric : String,          //Datos biométricos Base64
+                       gestureFormat : String,        //Tipo de formato de imagen (formato de la imagen "JPG_B64")
                        datosAdi : String,   //Datos adicionales
                        usuario : String,    //Usuario que guarda información
                        guidConvenio : String,   //Identificación único del convenio
@@ -115,9 +121,11 @@ GuardarBiometriaIn guardarBiometriaIn = new GuardarBiometriaIn();
         guardarBiometriaIn.setIdServicio("5");
         guardarBiometriaIn.setSubTipo(subtipo);
         guardarBiometriaIn.setFormato("JPG_B64");
+        guardarBiometriaIn.setGestureFormat("JPG_B64");
         guardarBiometriaIn.setDatosAdi("");
         guardarBiometriaIn.setUsuario("test");
         guardarBiometriaIn.setValor(ImageUtils.getEncodedBase64FromFilePath(pathFace));
+        guardarBiometriaIn.setGestureBiometric(ImageUtils.getEncodedBase64FromFilePath(pathFaceTwo));//pathFaceTwo es la segunda captura que se realiza
         guardarBiometriaIn.setGuidConvenio(GuidConvenio);
         guardarBiometriaIn.setActualizar(false);
 
@@ -144,8 +152,10 @@ val guardarBiometriaIn = GuardarBiometriaIn();
         guardarBiometriaIn.subTipo = "Frontal"
         guardarBiometriaIn.formato = JPG_B64"
         guardarBiometriaIn.datosAdi = ""
+        guardarBiometriaIn.gestureFormat = JPG_B64"
         guardarBiometriaIn.usuario = "test"
         guardarBiometriaIn.valor = ImageUtils.getEncodedBase64FromFilePath(stringExtra)
+        guardarBiometriaIn.gestureBiometric = ImageUtils.getEncodedBase64FromFilePath(stringExtra)// se envía la segunda imagen capturada
         guardarBiometriaIn.guidConvenio = GuidConvenio
         guardarBiometriaIn.actualizar = false
       
