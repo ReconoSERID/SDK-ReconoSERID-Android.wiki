@@ -9,6 +9,8 @@ stored in the database.
 public void validateBiometry(@NotNull ValidateBiometryIn validateBiometryIn, @NotNull CallbackValidateBiometry listener)
 ```
 
+### **Next New Validate Biometrics** ###
+
 Received as parameters 
 
 
