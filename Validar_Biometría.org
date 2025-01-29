@@ -16,7 +16,7 @@ fun validarBiometria(validarBiometriaIn : ValidarBiometriaIn, listener: Callback
 ```
 
 ```diff
-+ Próximamente new Validar Biometria in red
+- Próximamente new Validar Biometria
 ```
 
 ```
