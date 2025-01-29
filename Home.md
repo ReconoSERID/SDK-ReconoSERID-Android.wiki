@@ -1,5 +1,7 @@
-# **ReconoSERID SDK** # ```diff
+# **ReconoSERID SDK** # 
+```diff
 - Nuevas Mejoras...
+- **ReconoSERID SDK**  
 ```
 
 Es una librería de ReconoSERID desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verificar OTP y otros que se explicaran mas adelante.
