@@ -47,6 +47,7 @@ LibraryReconoSer.init(this, applicationContext, "Identificador único de conveni
 * [Tabla de Errores](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Codigos_Error)
 
 ```diff
+****
 - Próximamente - Marca Blanca
 ```
 
