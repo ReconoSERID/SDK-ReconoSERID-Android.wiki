@@ -8,6 +8,13 @@ Method to save a citizen's biometric information.
 public void saveBiometry(@NotNull SaveBiometryIn saveBiometryIn, @NotNull CallbackSaveBiometry listener)
 ```
 
+### **Next New Save Biometrics** ###
+
+```
+#!java
+
+
+```
 Receives as parameters
 
 Parameters ## Parameters ##
