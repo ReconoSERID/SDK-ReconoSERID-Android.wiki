@@ -15,6 +15,7 @@ public void validarBiometria(@NotNull ValidarBiometriaIn validarBiometriaIn, @No
 fun validarBiometria(validarBiometriaIn : ValidarBiometriaIn, listener: CallbackValidateBiometry)                        
 ```
 
+### **Próximamente new Validar Biometria** ###
 Se recibe como parametros 
 
 
