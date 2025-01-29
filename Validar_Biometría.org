@@ -21,8 +21,8 @@ Se recibe como parametros
  
 #### Parámetros ####
  
-Parámetro               | Tipo              |  Requerido        |  Descripción
--------------------     | -------------     | -------------     | -------------
+Parametro | Tipo | Requerido | Descripción
+------------------- | ------------- | ------------- | -------------
 ValidarBiometriaIn      | Object            | SI                | Datos a enviar
 CallbackValidateBiometry| Callback          | SI                | Retorna un ValidarBiometria y RespuestaTransaccion
  
@@ -40,10 +40,8 @@ formato                 | String            | SI                | Tipo de format
 gestureBiometric        | String            | SI                | String en BASE64 que contiene la imagen a enviar Datos biométricos Base64 (Puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFaceTwo) para pasar la imagen a B64 ), pathFaceTwo es la segunda imagen que se captura
 gestureFormat           | String            | SI                | Tipo de formato de la imagen a enviar (JPG_B64 ó PNG_B64)
  
- 
-```
-#!java
- 
+ ```
+#!Java
 public ValidarBiometriaIn(String guiCiudadano, //Es el identificador único del ciudadano
                               String guidProcesoConvenio, //Identificador único del proceso de convenio
                               int idServicio,  //Identificador del servicio para la biometría requerida
