@@ -1,4 +1,4 @@
-### **Validate Biometrics** ###
+### **Validar Biometria** ###
 
 Método que valida la autenticidad de una biometría vs la que esta
 guardada en la base de datos.
