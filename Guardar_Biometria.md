@@ -29,7 +29,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 
 ## Parámetros GuardarBiometriaIn ##
-
+```diff
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
  GuidCiu            | String        | SI            | Identificación único del ciudadano
@@ -37,14 +37,14 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  IdServicio         | Integer       | SI            | Id del servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
  SubTipo            | String        | SI            | Diferencia el servicio (-5: Biometria Facial -> Subtipo: Frontal. -4: Documentos -> Subtipos: Anverso o Reverso)
  valor              | String        | SI            | Datos biométricos Base64 (formato de la imagen "JPG_B64", puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
- formato            | String        | SI            | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64) 
-gestureBiometric   | String            | SI                | Datos biométricos Base64 (formato de la imagen "JPG_B64", puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
-gestureFormat          | String            | SI                | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64) 
+ formato            | String        | SI            | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64)
+- gestureBiometric   | String            | SI                | Datos biométricos Base64 (formato de la imagen "JPG_B64", puede apoyarse en la clase  ImageUtils.getEncodedBase64FromFilePath(pathFace) para pasar la imagen a B64 )
+- gestureFormat          | String            | SI                | Tipo de formato de imagen (JPG_B64 preferiblemente o PNG_B64) 
  datosAdi           | String        | Opcional      | Datos adicionales, al ser opcional puede ir vacío ("")
  usuario            | String        | SI            | Usuario que guarda información
  GuidConvenio       | String        | SI            | Identificación único del convenio
  actualizar         | Boolean       | SI            | (default)false no se actualiza la biometria. *true: se actualiza la biometria (re enrolamiento)
-
+```
 ```
 #!java
 
