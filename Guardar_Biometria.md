@@ -15,7 +15,7 @@ fun guardarBiometria(guardarBiometriaIn : GuardarBiometriaIn, listener: Callback
 ```
 
 ```diff
-- Próximamente new Guardar Biometria
+- Próximamente new Guardar Biometria  j
 ```
 
 Recibe como paramteros
