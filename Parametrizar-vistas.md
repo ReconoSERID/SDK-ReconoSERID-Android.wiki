@@ -72,7 +72,7 @@ Intent intent = new Intent(this, RequestDocumentActivity.class);
         intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
         intent.putExtra(IntentExtras.RESULT, false);
         intent.putExtra(IntentExtras.FINISH, false);
-        startActivityForResult(intent, FACE); 
+        startActivityForResult(intent, DOCUMENT_FRONT); 
                                    
 ```
 
@@ -90,7 +90,7 @@ Intent intent = new Intent(this, RequestDocumentActivity.class)
         intent.putExtra(IntentExtras.BLACK_BOX_ACTIVE, false);
         intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
         intent.putExtra(IntentExtras.RESULT, false);
-        startActivityForResult(intent, FACE); 
+        startActivityForResult(intent, DOCUMENT_FRONT); 
                               
 ```
 
