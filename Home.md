@@ -4,6 +4,9 @@
 - **ReconoSERID SDK**  
 ```
 
+- [Marca Blanca](Marca%20Blanca)
+- [Parametrizar Vistas](Parametrizar%20Vistas)
+
 Es una librería de ReconoSERID desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verificar OTP y otros que se explicaran mas adelante.
 Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios.
 
