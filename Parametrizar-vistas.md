@@ -29,7 +29,6 @@ Intent intent = new Intent(this, BiometricReaderActivity.class);
         intent.putExtra(IntentExtras.BLACK_BOX_ACTIVE, false);
         intent.putExtra(IntentExtras.PERMISSIONS_TUTORIAL, false);
         intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
-        intent.putExtra(IntentExtras.RESULT, false);
         intent.putExtra(IntentExtras.FORM, false);
         intent.putExtra(IntentExtras.FINISH, false);
         startActivityForResult(intent, FACE); 
@@ -50,9 +49,47 @@ Intent intent = new Intent(this, BiometricReaderActivity.class)
         intent.putExtra(IntentExtras.BLACK_BOX_ACTIVE, false);
         intent.putExtra(IntentExtras.PERMISSIONS_TUTORIAL, false);
         intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
-        intent.putExtra(IntentExtras.RESULT, false);
         intent.putExtra(IntentExtras.FORM, false);
         intent.putExtra(IntentExtras.FINISH, false);
+        startActivityForResult(intent, FACE); 
+                              
+```
+
+Para documento: 
+
+```
+#!java
+
+Intent intent = new Intent(this, RequestDocumentActivity.class);
+
+        //Implementación Intent para documento
+
+
+        // Se agregan los Intent para las vistas de la siguiente forma:
+        //teniendo en cuenta en ajustar los valores entre true y false de acuerdo a las pantallas que se quieran ver, se debe tener en cuenta 
+        que si  BLACK_BOX_ACTIVE= true, tomara como si todas las vistas estuvieran en true
+        intent.putExtra(IntentExtras.BLACK_BOX_ACTIVE, false);
+        intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
+        intent.putExtra(IntentExtras.RESULT, false);
+        intent.putExtra(IntentExtras.FINISH, false);
+        startActivityForResult(intent, FACE); 
+                                   
+```
+
+```
+#!Kotlin
+
+Intent intent = new Intent(this, RequestDocumentActivity.class)
+       
+        //Implementación Intent para documento
+
+
+        // Se agregan los Intent para las vistas de la siguiente forma:
+        //teniendo en cuenta en ajustar los valores entre true y false de acuerdo a las pantallas que se quieran ver, se debe tener en cuenta 
+        que si  BLACK_BOX_ACTIVE= true, tomara como si todas las vistas estuvieran en true
+        intent.putExtra(IntentExtras.BLACK_BOX_ACTIVE, false);
+        intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
+        intent.putExtra(IntentExtras.RESULT, false);
         startActivityForResult(intent, FACE); 
                               
 ```
