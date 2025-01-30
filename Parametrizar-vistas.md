@@ -1,6 +1,6 @@
 ### ** Parametrizar Vistas ** ###
 
-Configuración en la cual mediante el uso de INTENTS, se obtiene la visualización de las vistas para el flujo del SDK.
+Configuración en la cual se obtiene la visualización de las diferentes pantallas para el flujo del SDK.
 
 De acuerdo a la configuración se visualizarán las diferentes pantallas las cuales son:
 
