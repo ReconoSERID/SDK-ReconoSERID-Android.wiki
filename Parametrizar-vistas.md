@@ -1,7 +1,6 @@
-### ** Consultar Validación ** ###
+### ** Parametrizar Vistas ** ###
 
-Método para consultar una validación
-
+Configuración en la cual mediante el uso de INTENTS, se obtiene la visualización de las vistas para el flujo del SDK.
 ```
 #!java
 
@@ -28,11 +27,12 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- clave              | String        | SI            | Clave del asesor que se entregó con las credenciales del convenio
- codigoCliente      | String        | Opcional      | Se recomienda que vaya vacío
- guidConv           | String        | SI            | Identificador del convenio 
- procesoConvenioGuid| String        | SI            | Identificador del proceso convenio 
- usuario            | String        | SI            | Nombre del asesor que se entregó con las credenciales del convenio
+ BLACK_BOX_ACTIVE   | Boolean       | Opcional            | Indicador para activar el flujo del SDK con todas las vistas activas
+ FORM               | Boolean        | Opcional      | Indicador para visualizar el formulario
+ RECOMMENDATIONS_TUTORIAL| Boolean        | Opcional            | Indicador para visualizar las recomendaciones del tutorial de captura en biometría y/o documento
+ PERMISSIONS_TUTORIAL   | Boolean        | Opcional            | Indicador para visualizar la solicitud de permisos previo a la captura facial
+ RESULT            | Boolean        | Opcional            | Indicador para visualizar la captura realizada del documento tanto en anverso como reverso
+ FINISH            | Boolean        | Opcional            | Indicador para visualizar el resultado del proceso realizado
 
 
 ```
