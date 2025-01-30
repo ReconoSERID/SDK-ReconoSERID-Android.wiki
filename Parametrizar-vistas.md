@@ -23,7 +23,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
  CallbackConsultValidation | Callback           | SI            | Retorna un ConsultValidationOut y RespuestaTransaccion
 
 
-## Parámetros ConsultValidationIn ##
+## Parámetros ##
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
 ------------------- | ------------- | ------------- | -------------
@@ -38,22 +38,42 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 ```
 #!java
 
-public ConsultValidationIn( String clave,    
-                            String codigoCliente,
-                            String guidConv,
-                            String procesoConvenioGuid,                             
-                            String usuario) 
+Intent intent = new Intent(this, BiometricReaderActivity.class);
+
+        //Implementación Intent para biometría
+
+
+        // Se agregan los Intent para las vistas de la siguiente forma:
+        //teniendo en cuenta en ajustar los valores entre true y false de acuerdo a las pantallas que se quieran ver, se debe tener en cuenta 
+        que si  BLACK_BOX_ACTIVE= true, tomara como si todas las vistas estuvieran en true
+        intent.putExtra(IntentExtras.BLACK_BOX_ACTIVE, false);
+        intent.putExtra(IntentExtras.PERMISSIONS_TUTORIAL, false);
+        intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
+        intent.putExtra(IntentExtras.RESULT, false);
+        intent.putExtra(IntentExtras.FORM, false);
+        intent.putExtra(IntentExtras.FINISH, false);
+        startActivityForResult(intent, FACE); 
                                    
 ```
 
 ```
 #!Kotlin
 
-fun ConsultValidationIn( clave : String,         
-                         codigoCliente : String,
-                         guidConv : String,
-                         procesoConvenioGuid : String,                   
-                         usuario : String)
+Intent intent = new Intent(this, BiometricReaderActivity.class)
+       
+        //Implementación Intent para biometría
+
+
+        // Se agregan los Intent para las vistas de la siguiente forma:
+        //teniendo en cuenta en ajustar los valores entre true y false de acuerdo a las pantallas que se quieran ver, se debe tener en cuenta 
+        que si  BLACK_BOX_ACTIVE= true, tomara como si todas las vistas estuvieran en true
+        intent.putExtra(IntentExtras.BLACK_BOX_ACTIVE, false);
+        intent.putExtra(IntentExtras.PERMISSIONS_TUTORIAL, false);
+        intent.putExtra(IntentExtras.RECOMMENDATIONS_TUTORIAL, false);
+        intent.putExtra(IntentExtras.RESULT, false);
+        intent.putExtra(IntentExtras.FORM, false);
+        intent.putExtra(IntentExtras.FINISH, false);
+        startActivityForResult(intent, FACE); 
                               
 ```
 
