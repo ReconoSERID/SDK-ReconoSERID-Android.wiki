@@ -1,19 +1,7 @@
 ### ** Parametrizar Vistas ** ###
 
 Configuración en la cual mediante el uso de INTENTS, se obtiene la visualización de las vistas para el flujo del SDK.
-```
-#!java
 
-public void onGetConsultValidation(@NotNull ConsultValidationIn consultValidationIn, @NotNull CallbackConsultValidation listener)
-```
-
-```
-#!Kotlin
-
-fun onGetConsultValidation(consultValidationIn : ConsultValidationIn, listener: CallbackConsultValidation)
-```
-
-Parametros de entrada 
 
 #### Parámetros ####
 
