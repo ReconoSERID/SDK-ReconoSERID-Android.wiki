@@ -3,10 +3,15 @@
 Configuración en la cual mediante el uso de INTENTS, se obtiene la visualización de las vistas para el flujo del SDK.
 
 De acuerdo a la configuración se visualizarán las diferentes pantallas como son:
+
 -Formulario
+
 -Tutorial de recomendaciones previo a la captura facial y de documento
+
 -Solicitud de permisos de cámara previo a la captura facial
+
 -Visualización de la captura del documento en anverso y reverso, el cual tiene opción de capturar nuevamente el documento
+
 -Visualización del resultado del proceso
 
 
