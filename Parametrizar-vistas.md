@@ -2,7 +2,7 @@
 
 Configuración en la cual mediante el uso de INTENTS, se obtiene la visualización de las vistas para el flujo del SDK.
 
-De acuerdo a la configuración se visualizarán las diferentes pantallas como son:
+De acuerdo a la configuración se visualizarán las diferentes pantallas las cuales son:
 
 -Formulario
 
