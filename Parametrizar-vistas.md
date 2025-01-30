@@ -3,14 +3,6 @@
 Configuración en la cual mediante el uso de INTENTS, se obtiene la visualización de las vistas para el flujo del SDK.
 
 
-#### Parámetros ####
-
-Parámetro           | Tipo          |  Requerido    |  Descripción
-------------------- | ------------- | ------------- | -------------
- consultValidationIn       | ConsultValidationIn| SI            | Es una objeto que contiene los datos de la consulta de la validación
- CallbackConsultValidation | Callback           | SI            | Retorna un ConsultValidationOut y RespuestaTransaccion
-
-
 ## Parámetros ##
 
 Parámetro           | Tipo          |  Requerido    |  Descripción
