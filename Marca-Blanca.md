@@ -27,6 +27,11 @@ Se puede ajustar el tamaño de la tipografía de los textos en cada vista del SD
 
 La personalización de la interfaz de usuario se realiza mediante un objeto `UiCustomization`, el cual se pasa a través de un `Intent` cuando se inicia cualquiera de las actividades relevantes.
 
+### Requisitos:
+
+- El archivo que va en el parametro customLogo debe ser un **SVG** un **drawable** de Android (preferentemente en formato XML para asegurar escalabilidad).
+- El **tamaño del logo** esta restringido a un **ancho de 188 dp** y una **altura de 41 dp** para evitar que la UI se desajuste. Estos valores aseguran que el logo se vea correctamente en diversas pantallas y que no cause problemas de diseño en la interfaz.
+
 ### Pasos para la implementación:
 
 1. **Crear una instancia de `UiCustomization`:**  
