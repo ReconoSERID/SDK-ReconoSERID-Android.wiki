@@ -151,6 +151,7 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
 La nueva forma de integrar el SDK se debe hacer como se venía realizando, pero se deben hacer algunos ajustes:
 
 -se debe remover : { transitive = true }
+
 -se debe remover luego del número de versión el ambiente al que va enfocado la integración, en este ejemplo : :staging@aar
 
 ``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.6.0:staging@aar") { transitive = true }```
