@@ -145,4 +145,15 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
 ![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=KgJpk%2F%2F%2Bg%2BlHcUU%2FrzcEr4YDR%2F0%3D)
 
 
+
+### 1.6.0 en adelante
+
+Para esta nueva versión se cambio la forma de integración del SDK, se debe realizar la siguiente implementación:
+
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.6.0:staging@aar") { transitive = true }```
+
+Para ambiente de desarrollo colocar **develop**
+
+Ejemplo
+
 [volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
