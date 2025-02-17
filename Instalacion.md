@@ -146,14 +146,21 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
 
 
 
-### 1.6.0 en adelante
+### Actualización en la integración del SDK
 
-Para esta nueva versión se cambio la forma de integración del SDK, se debe realizar la siguiente implementación:
+La nueva forma de integrar el SDK se debe hacer como se venía realizando, pero se deben hacer algunos ajustes:
+
+-se debe remover : { transitive = true }
+-se debe remover luego del número de versión el ambiente al que va enfocado la integración, en este ejemplo : :staging@aar
 
 ``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk:1.6.0:staging@aar") { transitive = true }```
 
-Para ambiente de desarrollo colocar **develop**
+Por otra parte se debe adicionar el ambiente previo al número  de versión, es decir para este ejemplo se vería de la siguiente forma: 
 
-Ejemplo
+``` implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk-staging:1.6.0")```
+
+Haciendo el cambio de staging por el ambiente que se requiera en ese momento, es decir se puede sustituir staging por develop o production
+
+
 
 [volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
