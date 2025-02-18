@@ -146,7 +146,7 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
 
 
 
-### Actualización en la integración del SDK
+### Actualización en la integración del SDK 3.0.0
 
 La nueva forma de integrar el SDK se debe hacer como se venía realizando, pero se deben hacer algunos ajustes:
 
