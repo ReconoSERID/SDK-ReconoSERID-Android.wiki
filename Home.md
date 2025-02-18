@@ -11,10 +11,10 @@ Es una librería de ReconoSERID desde donde vas a poder llamar servicios como co
 Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios.
 
 ## **Requerimientos** ##
-
-* minSdkVersion 22
-* Soporte java versión 8
-
+```diff
++ minSdkVersion 22
++ Soporte java versión 8
+```
 ![](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/2113925585-java8.PNG?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586798035&Signature=D1SK``````YUGTowbM1LC94heWkx9GB8U%3D)
 
 * Permiso Internet
@@ -22,6 +22,12 @@ Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios
 * Permiso Teléfono
 * Inicializar el SDK en Application
 
+```diff
+- minSdkVersion 22
+- Soporte java versión 8
+- Nueva version SDK Android 
+- Nueva Version 3.0.0
+```
    
 ```
 #!Java
