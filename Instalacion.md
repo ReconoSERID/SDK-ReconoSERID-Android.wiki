@@ -145,9 +145,9 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
 ![gradle3.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/450046433-gradle3.jpg?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1587500112&Signature=KgJpk%2F%2F%2Bg%2BlHcUU%2FrzcEr4YDR%2F0%3D)
 
 
-
-### Actualización en la integración del SDK 3.0.0
-
+```diff
+- Actualización en la integración del SDK 3.0.0
+```
 La nueva forma de integrar el SDK se debe hacer como se venía realizando, pero se deben hacer algunos ajustes:
 
 -se debe remover : { transitive = true }
