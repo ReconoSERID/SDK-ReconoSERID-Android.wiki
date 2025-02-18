@@ -14,6 +14,7 @@ Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios
 ```diff
 + minSdkVersion 22
 + Soporte java versión 8
++ version Actual 2.3.0.2
 ```
 ![](https://bitbucket-assetroot.s3.amazonaws.com/repository/xXjoGMq/2113925585-java8.PNG?AWSAccessKeyId=AKIA6KOSE3BNJRRFUUX6&Expires=1586798035&Signature=D1SK``````YUGTowbM1LC94heWkx9GB8U%3D)
 
