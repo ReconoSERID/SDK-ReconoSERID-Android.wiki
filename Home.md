@@ -24,7 +24,7 @@ Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios
 * Inicializar el SDK en Application
 
 ```diff
-- minSdkVersion 22
+- minSdkVersion 26
 - Soporte java versión 8
 - Nueva version SDK Android 
 - Nueva Version 3.0.0
