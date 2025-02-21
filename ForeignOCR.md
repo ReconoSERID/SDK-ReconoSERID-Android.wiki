@@ -2,7 +2,7 @@
 
 Clase adicional que permite la captura de la información del documento colombiano de cédula de extranjería (CE) en el anverso (para el reverso siga el siguiente enlace  [Instalacion](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Instalacion) ).
 
-Para poder implementar esta clase se debe tener instalado a una version  2.0.1-beta1 o superior (para saber cual versión actualmente esta implementado, siga el siguiente enlace: [Instalacion](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Instalacion) 
+Para poder implementar esta clase se debe tener instalado a una version  2.0.1-beta1 o superior (para saber cual versión actualmente esta implementado, siga el siguiente enlace: [ForeignBarcode](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ForeignBarcode) 
 
 Toma la información de los caracteres encontrados, organizándolos para entregar una clase llamada "ForeignOCR".
 
