@@ -146,8 +146,8 @@ public ForeignOCR( Integer number,
 
          val cedula : String? = foreignOCR.cedula           
          val documentType  String? = foreignOCR.documentType                  
-         val names String? = foreignOCR.names                                          
-         val lastNames String? = foreignOCR.lastNames     
+         val nombres String? = foreignOCR.nombres                                          
+         val apellidos String? = foreignOCR.apellidos     
          val fechaNacimiento:  String? = foreignOCR.fechaNacimiento   
          val fechaExpedicion:  String? = foreignOCR.fechaExpedicion                  
          val fechaVencimiento:  String? = foreignOCR.fechaVencimiento                 
