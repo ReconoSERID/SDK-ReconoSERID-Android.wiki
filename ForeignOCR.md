@@ -28,7 +28,7 @@ private var foreignOCR: ForeignOCR = ForeignOCR.getInstance()!!
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- numero             | String        | SI            | Número de identificación del ciudadano
+ number             | String        | SI            | Número de identificación del ciudadano
  fechaNacimiento    | String        | SI            | Fecha de nacimiento del ciudadano (Formato YYYY-MM-DD)
  fechaExpedicion    | String        | SI            | Fecha de expedición del documento (Formato YYYY-MM-DD)
  fechaVencimiento   | String        | OPCIONAL      | Fecha de expedición del documento (Formato YYYY-MM-DD)
@@ -42,74 +42,76 @@ Parámetro           | Tipo          | Requerido     | Descripción
  nacionalidad       | String        | SI            | Nacionalidad del ciudadano
  
 
-## Escritura ColombianOCR ##
+## Escritura ForeignOCR ##
 
 ```
 #!java
 //Escritura del objeto dentro de la clase que desea implementar
-public ColombianOCR( String cedula,               
+public ForeignOCR( Integer number,                                              
+                          String tipo,                                                                                                      
+                          Integer documentType,   
+                          String apellidos,              
+                          String nombres,                                           
                           String fechaNacimiento       
                           String fechaExpedicion                  
-                          String fechaElaboracion,                 
-                          String sexo                  
-                          String genderString,                  
-                          String genderNumber                  
-                          Integer ocrState,                  
-                          Integer documentType,                 
-                          String names,                                           
-                          String lastNames)     
+                          String fechaVencimiento, 
+                          String sexo,  
+                          String rh, 
+                          String nacionalidad,
+                          Integer ocrState)   
 
 //También se puede escribir o sobrescribir un valor de la siguiente forma (ya sea total o individual)
 
-        colombianOCR = ColombianOCR.Companion.getInstance();
+        foreignOCR = ForeignOCR.Companion.getInstance();
 
-        colombianOCR.setCedula("cedula");                          
-        colombianOCR.setFechaNacimiento("fechaNacimiento");  
-        colombianOCR.setFechaExpedicion("fechaExpedicion");  
-        colombianOCR.setFechaElaboracion("fechaElaboracion");  
-        colombianOCR.setSexo("sexo");                        
-        colombianOCR.setGenderString("genderString");                
-        colombianOCR.setGenderNumber("genderNumber");
-        colombianOCR.setOcrState(3)";
-        colombianOCR.setDocumentType(2);
-        colombianOCR.setNames("names");
-        colombianOCR.setLastNames("lastNames"); 
-
-                                           
+        foreignOCR.setNumber(0);     
+        foreignOCR.setDocumentType("MIGRANTE");     
+        foreignOCR.setApellidos("apellidos");              
+        foreignOCR.setNombres("nombres");                       
+        foreignOCR.setFechaNacimiento("fechaNacimiento");  
+        foreignOCR.setFechaExpedicion("fechaExpedicion");  
+        foreignOCR.setFechaElaboracion("fechaElaboracion");  
+        foreignOCR.setSexo("sexo"); 
+        foreignOCR.setRh("rH");                                     
+        foreignOCR.setNacionalidad("Nacionalidad");
+        foreignOCR.setOcrState(3)";
+                                                      
 ```
 
 ```
 #!Kotlin
 
 //Escritura del objeto dentro de la clase que desea implementar
-      fun ColombianOCR(  cedula : String?,               
+      fun ForeignOCR(  number : Int?, 
+                         documentType  String? ,
+                         nombres String?,                                           
+                         apellidos String?
                          fechaNacimiento:  String?,        
                          fechaExpedicion:  String?,                   
-                         fechaElaboracion:  String? ,                 
+                         fechaVencimiento:  String? ,                 
                          sexo: String?,                   
-                         genderString String? ,                  
-                         genderNumber  String?,                   
+                         rh String? ,                  
+                         nacionalidad  String?,                   
                          ocrState  Int?,                  
-                         documentType  Int? ,                 
-                         names String?,                                           
-                         lastNames String? )   
+                                          
+ )   
 
 //También se puede escribir o sobrescribir un valor de la siguiente forma (ya sea total o individual)
 
-        colombianOCR = ColombianOCR.getInstance()!!
+        foreignOCR = ForeignOCR.getInstance()!!
 
-        colombianOCR.cedula("cedula")                         
-        colombianOCR.fechaNacimiento("fechaNacimiento")  
-        colombianOCR.fechaExpedicion("fechaExpedicion")  
-        colombianOCR.fechaElaboracion("fechaElaboracion")  
-        colombianOCR.sexo("sexo")                        
-        colombianOCR.genderString("genderString")                
-        colombianOCR.genderNumber("genderNumber")
-        colombianOCR.ocrState(3)
-        colombianOCR.documentType(2)
-        colombianOCR.names("names")
-        colombianOCR.lastNames("lastNames")
-                           
+        foreignOCR.number(0)  
+        foreignOCR.documentType("VISITANTE") 
+        foreignOCR.nombres("nombres")
+        foreignOCR.apellidos("apellidos")                      
+        foreignOCR.fechaNacimiento("fechaNacimiento")  
+        foreignOCR.fechaExpedicion("fechaExpedicion")  
+        foreignOCR.fechaVencimiento("fechaVencimiento")  
+        foreignOCR.sexo("sexo")                        
+        foreignOCR.rh("rh")                
+        foreignOCR.nacionalidad("nacionalidad")
+        foreignOCR.ocrState(3)
+                       
 ```
 ## Lectura ColombianOCR ##
 
@@ -118,21 +120,21 @@ public ColombianOCR( String cedula,
 
 //Lectura del objeto dentro de la clase que desea implementar (ya sea total o individual)
 
-        colombianOCR = ColombianOCR.Companion.getInstance();
+        foreignOCR = ForeignOCR.Companion.getInstance();
 
-        String cedula = colombianOCR.getCedula();                          
-        String fechaNacimiento = colombianOCR.getFechaNacimiento();  
-        String fechaExpedicion = colombianOCR.getFechaExpedicion();  
-        String fechaElaboracion = colombianOCR.getFechaElaboracion();  
-        String sexo= colombianOCR.getSexo();                        
-        String genderString = colombianOCR.getGenderString();                
-        String genderNumber = colombianOCR.getGenderNumber();
-        int ocrState = colombianOCR.getOcrState();
-        documentType = colombianOCR.getDocumentType();
-        String names= colombianOCR.getNames();
-        String lastNames = colombianOCR.getLastNames(); 
-
-                                           
+        String number = foreignOCR.getNumber();      
+        String documentType = foreignOCR.getDocumentType();    
+        String nombres= foreignOCR.getNombres();
+        String apellidos = foreignOCR.getApellidos();                
+        String fechaNacimiento = foreignOCR.getFechaNacimiento();  
+        String fechaExpedicion = foreignOCR.getFechaExpedicion();  
+        String fechaVencimiento = foreignOCR.getFechaVencimiento();  
+        String sexo= foreignOCR.getSexo();                        
+        String rh = foreignOCR.getRh();                
+        String nacionalidad = foreignOCR.getNacionalidad();
+        int ocrState = foreignOCR.getOcrState();
+                 
+                                          
 ```
 
 ```
@@ -140,19 +142,20 @@ public ColombianOCR( String cedula,
 
 //Lectura del objeto dentro de la clase que desea implementar (ya sea total o individual)
 
-         colombianOCR : ColombianOCR = ColombianOCR.getInstance()!!
+         foreignOCR : ForeignOCR = ForeignOCR.getInstance()!!
 
-         val cedula : String? = colombianOCR.cedula                
-         val fechaNacimiento:  String? = colombianOCR.fechaNacimiento   
-         val fechaExpedicion:  String? = colombianOCR.fechaExpedicion                  
-         val fechaElaboracion:  String? = colombianOCR.fechaElaboracion                 
-         val sexo: String?  = colombianOCR.sexo                  
-         val genderString String? = colombianOCR.genderString                 
-         val genderNumber  String? = colombianOCR.genderNumber                  
-         val ocrState  Int? = colombianOCR.ocrState                
-         val documentType  Int? = colombianOCR.documentType                  
-         val names String? = colombianOCR.names                                          
-         val lastNames String? = colombianOCR.lastNames
+         val cedula : String? = foreignOCR.cedula           
+         val documentType  String? = foreignOCR.documentType                  
+         val names String? = foreignOCR.names                                          
+         val lastNames String? = foreignOCR.lastNames     
+         val fechaNacimiento:  String? = foreignOCR.fechaNacimiento   
+         val fechaExpedicion:  String? = foreignOCR.fechaExpedicion                  
+         val fechaVencimiento:  String? = foreignOCR.fechaVencimiento                 
+         val sexo: String?  = foreignOCR.sexo                  
+         val rh String? = foreignOCR.rh                 
+         val nacionalidad  String? = foreignOCR.nacionalidad                  
+         val ocrState  Int? = foreignOCR.ocrState                
+
                            
 ```
 [volver a documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
