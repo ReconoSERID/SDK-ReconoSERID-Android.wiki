@@ -39,7 +39,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
  ocrState           | Integer       | SI            | Estado de lectura del documento (1= anverso, 2=Reverso, 3=Finalizado)
  
 
-## Escritura ForeignOCR ##
+## Escritura PPTOCR ##
 
 ```
 #!java
@@ -100,7 +100,7 @@ public PPTOCR( Integer number,
         pptOCR.ocrState(3)
                        
 ```
-## Lectura ColombianOCR ##
+## Lectura PPTOCR ##
 
 ```
 #!java
