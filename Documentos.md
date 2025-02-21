@@ -31,6 +31,9 @@ private val exampleDocument : ExampleDocument = ExampleDocument.getInstance()!!
 
 * [**ForeignBarcode**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/ForeignBarcode)
 
+* [**PPTOCR**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/PPTOCR) 
+
+* [**PPTMRZ**](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/PPTMRZ)
 
 
 ## **Tipo de documento** ##
