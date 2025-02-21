@@ -4,41 +4,42 @@ Clase adicional que permite la captura de la información del documento colombia
 
 Para poder implementar esta clase se debe tener instalado a una version  2.0.1-beta1 o superior (para saber cual versión actualmente esta implementado, siga el siguiente enlace: [Instalacion](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Instalacion) 
 
-Toma la información de los caracteres encontrados, organizándolos para entregar una clase llamada "ColombianOCR".
+Toma la información de los caracteres encontrados, organizándolos para entregar una clase llamada "ForeignOCR".
 
-Dicha clase contiene la información asociada al documento escaneado ya sea del anverso, reverso o incluso ambas. Para el llamado de dicha clase, y poder leer, escribir o sobrescribir la información que contiene, se deber realizar de la siguiente manera:
+Dicha clase contiene la información asociada al documento escaneado del anverso únicamente. Para el llamado de dicha clase, y poder leer, escribir o sobrescribir la información que contiene, se deber realizar de la siguiente manera:
 
 
 
 ```
 #!java
 //Se instancia el objeto dentro de la clase que desea implementar
-private ColombianOCR colombianOCR = ColombianOCR.Companion.getInstance();
+private ForeignOCR foreignOCR = ForeignOCR.Companion.getInstance();
 ```
 
 ```
 #!Kotlin
 //Se instancia el objeto dentro de la clase que desea implementar
-private val colombianOCR : ColombianOCR = ColombianOCR.getInstance()!!
+private var foreignOCR: ForeignOCR = ForeignOCR.getInstance()!!
 ```
 
 #### Parámetros ####
 
-## Parámetros ColombianOCR ##
+## Parámetros ForeignOCR ##
 
 Parámetro           | Tipo          | Requerido     | Descripción
 ------------------- | ------------- | ------------- | -------------  
- cedula             | String        | SI            | Número de identificación del ciudadano
+ numero             | String        | SI            | Número de identificación del ciudadano
  fechaNacimiento    | String        | SI            | Fecha de nacimiento del ciudadano (Formato YYYY-MM-DD)
  fechaExpedicion    | String        | SI            | Fecha de expedición del documento (Formato YYYY-MM-DD)
- fechaElaboracion   | String        | OPCIONAL      | Fecha de expiración del documento (solo aplica para TI)
+ fechaVencimiento   | String        | OPCIONAL      | Fecha de expedición del documento (Formato YYYY-MM-DD)
  sexo               | String        | SI            | Genero del ciudadano
- genderString       | String        | OPCIONAL      | Genero del ciudadano encontrado al reverso del documento
- genderNumber       | String        | OPCIONAL      | Genero del ciudadano asociado al número de documento (solo aplica para números de identificación menores a 1.000'000.000)
+ tipo               | String        | OPCIONAL      | Tipo de documento de CE (VISITANTE, MIGRANTE o RESIDENTE)
+ rh                 | String        | OPCIONAL      | rH del ciudadano 
  ocrState           | Integer       | SI            | Estado de lectura del documento (1= anverso, 2=Reverso, 3=Finalizado)
  documentType       | Integer       | OPCIONAL      | Tipo de documento que fue detectado([Tipos de documentos](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki/Servicios)) 
- names              | String        | SI            | Nombres del ciudadano
- lastNames          | String        | SI            | Apellidos del ciudadano
+ nombres            | String        | SI            | Nombres del ciudadano
+ apellidos          | String        | SI            | Apellidos del ciudadano
+ nacionalidad       | String        | SI            | Nacionalidad del ciudadano
  
 
 ## Escritura ColombianOCR ##
