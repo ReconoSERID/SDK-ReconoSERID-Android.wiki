@@ -72,7 +72,7 @@ public ColombianCitizenBarcode( String primerApellido,
 #!Kotlin
 
 //Escritura del objeto dentro de la clase que desea implementar
-      fun ColombianOCR(  primerApellido String?,                                           
+      fun ColombianCitizenBarcode(  primerApellido String?,                                           
                          segundoApellido String?,
                          primerNombre String?,                                           
                          segundoNombre String?
@@ -94,7 +94,7 @@ public ColombianCitizenBarcode( String primerApellido,
         colombianCitizenBarcode.sexo("sexo")  
                            
 ```
-## Lectura ColombianOCR ##
+## Lectura ColombianCitizenBarcode ##
 
 ```
 #!java
