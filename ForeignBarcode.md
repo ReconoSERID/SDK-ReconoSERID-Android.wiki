@@ -22,24 +22,6 @@ private ForeignBarcode foreignBarcode = ForeignBarcode.Companion.getInstance();
 private val foreignBarcode : ForeignBarcode = ColombianCitizenBarcode.getInstance()!!
 ```
 
-return "ForeignBarcode { " +
-                "\n" + "numero='" + number + '\''.toString() +
-                "\n" + "tipo='" + tipo + '\''.toString() +
-                "\n" + "nombres='" + nombres + '\''.toString() +
-                "\n" + "fechaExpedicion='" + fechaExpedicion + '\''.toString() +
-                "\n" + "fechaNacimiento='" + fechaNacimiento + '\''.toString() +
-                "\n" + "fechaVencimiento='" + fechaVencimiento + '\''.toString() +
-                "\n" + "sexo='" + sexo + '\''.toString() +
-                "\n" + "rh='" + rh + '\''.toString() +
-                "\n" + "nacionalidad='" + nacionalidad + '\''.toString() +
-                "\n" + "typeDocument='" + typeDocument + '\''.toString() +
-                "\n" + "primerNombre='" + primerNombre + '\''.toString() +
-                "\n" + "segundoNombre='" + segundoNombre + '\''.toString() +
-                "\n" + "primerApellido='" + primerApellido + '\''.toString() +
-                "\n" + "segundoApellido='" + segundoApellido + '\''.toString() +
-                '}'.toString()
-    }
-
 #### Parámetros ####
 
 ## Parámetros ForeignBarcode ##
@@ -93,65 +75,83 @@ public ForeignBarcode(String numero,
         foreignBarcode.setTipo("tipo"); 
         foreignBarcode.setNombres("nombres"); 
         foreignBarcode.setFechaNacimiento("fechaNacimiento");
-        foreignBarcode.setFechaNacimiento("fechaExpedicion");
+        foreignBarcode.setFechaExpedicion("fechaExpedicion");
         foreignBarcode.setFechaVencimiento("fechaVencimiento");
+        foreignBarcode.setSexo("sexo"); 
+        foreignBarcode.setRh("rh");  
+        foreignBarcode.setNacionalidad("nacionalidad");
+        foreignBarcode.setTypeDocument("typeDocument");
         foreignBarcode.setPrimerApellido("primerApellido)";
         foreignBarcode.setSegundoApellido("segundoApellido)";
         foreignBarcode.setPrimerNombre("primerNombre)";
         foreignBarcode.setSegundoNombre("segundoNombre)";
-        
-        foreignBarcode.setRh("rh");  
-        foreignBarcode.setFechaNacimiento("fechaNacimiento");
-        foreignBarcode.setSexo("sexo");  
-
-                                           
+                                                         
 ```
 
 ```
 #!Kotlin
 
 //Escritura del objeto dentro de la clase que desea implementar
-      fun ColombianOCR(  primerApellido String?,                                           
-                         segundoApellido String?,
+      fun ForeignBarcode(  numero String?, 
+                         tipo String?, 
+                         nombres String?, 
+                         fechaNacimiento String?, 
+                         fechaExpedicion String?, 
+                         fechaVencimiento String?, 
+                         sexo String?,                                           
+                         rh String?,
+                         nacionalidad : String?,               
+                         typeDocument:  String?,  
                          primerNombre String?,                                           
-                         segundoNombre String?
-                         cedula : String?,               
-                         rh:  String?,                         
-                         sexo: String?)                      
+                         segundoNombre String?,
+                         primerApellido String?,                                           
+                         segundoApellido String?)                      
 
 //También se puede escribir o sobrescribir un valor de la siguiente forma (ya sea total o individual)
 
-        colombianCitizenBarcode = ColombianCitizenBarcode.getInstance()!! 
+        foreignBarcode = ForeignBarcode.getInstance()!! 
 
-        colombianCitizenBarcode.primerApellido("primerApellido")
-        colombianCitizenBarcode.segundoApellido("segundoApellido")
-        colombianCitizenBarcode.primerNombre("primerNombre")
-        colombianCitizenBarcode.segundoNombre("segundoNombre")
-        colombianCitizenBarcode.cedula("cedula")  
-        colombianCitizenBarcode.rh("rh")                          
-        colombianCitizenBarcode.fechaNacimiento("fechaNacimiento") 
-        colombianCitizenBarcode.sexo("sexo")  
-                           
+        foreignBarcode.numero("numero")  
+        foreignBarcode.tipo("tipo")  
+        foreignBarcode.nombres("nombres")  
+        foreignBarcode.fechaNacimiento("fechaNacimiento") 
+        foreignBarcode.fechaExpedicion("fechaExpedicion") 
+        foreignBarcode.fechaVencimiento("fechaVencimiento")
+        foreignBarcode.sexo("sexo")   
+        foreignBarcode.rh("rh") 
+        foreignBarcode.nacionalidad("nacionalidad") 
+        foreignBarcode.typeDocument("typeDocument") 
+        foreignBarcode.primerApellido("primerApellido")
+        foreignBarcode.segundoApellido("segundoApellido")
+        foreignBarcode.primerNombre("primerNombre")
+        foreignBarcode.segundoNombre("segundoNombre")
+                                                       
 ```
-## Lectura ColombianOCR ##
+## Lectura ForeignBarcode ##
 
 ```
 #!java
 
 //Lectura del objeto dentro de la clase que desea implementar (ya sea total o individual)
 
-        colombianCitizenBarcode = ColombianCitizenBarcode.Companion.getInstance();
+        foreignBarcode = ForeignBarcode.Companion.getInstance();
 
-        String primerApellido= colombianCitizenBarcode.getPrimerApellido();
-        String segundoApellido = colombianCitizenBarcode.getSegundoApellido();
-        String primerNombre= colombianCitizenBarcode.getPrimerNombre();
-        String segundoNombre = colombianCitizenBarcode.getSegundoNombre();
-        String cedula = colombianCitizenBarcode.getCedula();      
-        String rh = colombianCitizenBarcode.getRh();                     
-        String fechaNacimiento = colombianCitizenBarcode.getFechaNacimiento();   
-        String sexo= colombianCitizenBarcode.getSexo();
-
-                                           
+        String numero = foreignBarcode.getNumero); 
+        String tipo = foreignBarcode.getTipo(); 
+        String nombres = foreignBarcode.getNombres(); 
+        String fechaNacimiento = foreignBarcode.getFechaNacimiento(); 
+        String fechaExpedicion = foreignBarcode.getFechaExpedicion(); 
+        String fechaVencimiento = foreignBarcode.getFechaVencimiento(); 
+        String sexo= foreignBarcode.getSexo();    
+        String rh = foreignBarcode.getRh();    
+        String nacionalidad= foreignBarcode.getNacionalidad();
+        String typeDocument= foreignBarcode.getTypeDocument(
+        String primerApellido= foreignBarcode.getPrimerApellido();
+        String segundoApellido = foreignBarcode.getSegundoApellido();
+        String primerNombre= foreignBarcode.getPrimerNombre();
+        String segundoNombre = foreignBarcode.getSegundoNombre(); 
+        );                 
+                                          
 ```
 
 ```
@@ -159,19 +159,21 @@ public ForeignBarcode(String numero,
 
 //Lectura del objeto dentro de la clase que desea implementar (ya sea total o individual)
 
-        colombianCitizenBarcode = ColombianCitizenBarcode.Companion.getInstance();
+        foreignBarcode = ForeignBarcode.Companion.getInstance();
 
-         val cedula : String? = colombianOCR.cedula                
-         val fechaNacimiento:  String? = colombianOCR.fechaNacimiento   
-         val fechaExpedicion:  String? = colombianOCR.fechaExpedicion                  
-         val fechaElaboracion:  String? = colombianOCR.sexo                 
-         val sexo: String?  = colombianOCR.sexo                  
-         val genderString String? = colombianOCR.genderNumber                 
-         val genderNumber  String? = colombianOCR.ocrState                  
-         val ocrState  Integer? = colombianOCR.ocrState                
-         val documentType  Integer? = colombianOCR.documentType                  
-         val names String? = colombianOCR.names                                          
-         val lastNames String? = colombianOCR.lastNames
+         val numero : String? = foreignBarcode.numero     
+         val tipo : String? = foreignBarcode.tipo    
+         val nombres : String? = foreignBarcode.nombres               
+         val fechaNacimiento:  String? = foreignBarcode.fechaNacimiento   
+         val fechaExpedicion:  String? = foreignBarcode.fechaExpedicion                  
+         val fechaVencimiento:  String? = foreignBarcode.fechaVencimiento                 
+         val sexo: String?  = foreignBarcode.sexo                  
+         val rh String? = foreignBarcode.rh                 
+         val nacionalidad  String? = foreignBarcode.nacionalidad                  
+         val primerApellido  Integer? = foreignBarcode.primerApellido                
+         val segundoApellido  Integer? = foreignBarcode.segundoApellido                  
+         val primerNombre String? = foreignBarcode.primerNombre                                          
+         val segundoNombre String? = foreignBarcode.segundoNombre
                            
 ```
 
