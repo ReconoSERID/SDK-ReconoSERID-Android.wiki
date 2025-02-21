@@ -113,7 +113,7 @@ public ForeignOCR( Integer number,
         foreignOCR.ocrState(3)
                        
 ```
-## Lectura ColombianOCR ##
+## Lectura ForeignOCR ##
 
 ```
 #!java
