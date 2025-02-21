@@ -1,6 +1,6 @@
 ### ** PPTOCR ** ###
 
-Clase adicional que permite la captura de la información del documento colombiano de Permiso por protección Temporal (PPT) en el anverso (para el reverso siga el siguiente enlace [ForeignBarcode](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/PPTMRZ) ).
+Clase adicional que permite la captura de la información del documento colombiano de Permiso por protección Temporal (PPT) en el anverso (para el reverso siga el siguiente enlace [PPTMRZ](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/PPTMRZ) ).
 
 Para poder implementar esta clase se debe tener instalado a una version  2.3.2.0 o superior (para saber cual versión actualmente esta implementado, siga el siguiente enlace [Instalacion](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Instalacion)
 
