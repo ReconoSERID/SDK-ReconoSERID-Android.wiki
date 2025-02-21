@@ -2,7 +2,7 @@
 
 Clase adicional que permite la captura de la información del documento colombiano de Permiso por protección Temporal (PPT) en el reverso (para el anverso siga el siguiente enlace [PPTOCR](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/PPTOCR) ).
 
-Para poder implementar esta clase se debe tener instalado a una version  2.3.2.0 o superior (para saber cual versión actualmente esta implementado, siga el siguiente enlace [Instalacion](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Instalacion)
+Para poder implementar esta clase se debe tener instalado a una version  2.3.2.0 o superior (para saber cual versión actualmente esta implementado, siga el siguiente enlace [Instalación](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Instalacion)
 
 Toma la información de los caracteres encontrados, organizándolos para entregar una clase llamada "PPTMRZ".
 
@@ -37,7 +37,7 @@ Parámetro           | Tipo          | Requerido     | Descripción
  nacionalidad       | String        | SI            | Nacionalidad del ciudadano
  typeDocument       | String        | OPCIONAL      | Tipo de documento que fue detectado([Tipos de documentos])
  lastNamesReverse   | String        | SI            | Apellidos del ciudadano
- namesReverse       | String        | SI            | Nacionalidad del ciudadano
+ namesReverse       | String        | SI            | Nombres del ciudadano
  
 
 ## Escritura PPTMRZ ##
@@ -105,7 +105,7 @@ public PPTMRZ( String number,
         pptMRZ.namesReverse("namesReverse")  
                        
 ```
-## Lectura ColombianOCR ##
+## Lectura PPTMRZ ##
 
 ```
 #!java
