@@ -6,6 +6,8 @@ Interfaz gráfica para los servicios de Barcode.
 
 Lee el barcode de las cédulas colombianas, tarjetas de identidad y cédulas de extranjería, para devolver un string.
 
+### Primer método ###
+
 ```
 #!java
 
@@ -62,6 +64,65 @@ protected void onActivityResult(int requestCode, int resultCode, @Nullable Inten
         } 
     }
 ```
+
+### Segundo método ###
+
+```
+#!java
+
+ private ActivityResultLauncher<Intent> barcodeLauncher;
+
+ Intent intent = new Intent(this, BarCodeActivity.class);
+ barcodeLauncher.launch(intent)
+
+```
+
+```
+#!Kotlin
+
+ val intent = Intent(this, BarCodeActivity::class.java)
+ barcodeLauncher.launch(intent)
+
+```
+
+El resultado se devuelve en el launcher
+
+```
+#!java
+
+    barcodeLauncher = registerForActivityResult(
+                new ActivityResultContracts.StartActivityForResult(),
+                result -> {
+                    if (result.getResultCode() == RESULT_CANCELED) {
+                        //Resultado cancelado
+                    }else if (result.getResultCode() == RESULT_OK) {
+                        String barcodeType = data.getStringExtra(IntentExtras.TYPE_BARCODE); //Tipo del barcode 
+                        String barcode = data.getStringExtra(IntentExtras.DATA_BARCODE);     //string del barcode               
+                    }else if (result.getResultCode() == IntentExtras.ERROR_INTENT) {
+                        data.getStringExtra(IntentExtras.ERROR_MSG);            //mensaje de error
+                        data.getExtras().getParcelable(IntentExtras.ERROR_SDK); //errores generados en el SDK
+                    }
+                }
+        );
+```
+
+```
+#!Kotlin
+
+ private val barcodeLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        val data = result.data
+        if (result.resultCode == RESULT_CANCELED) {
+            //Resultado cancelado
+        }else if (result.resultCode == RESULT_OK && data != null) {
+            val barcodeType: String? = data.getStringExtra(IntentExtras.TYPE_BARCODE); //Tipo del barcode 
+            val barcode: String? = data.getStringExtra(IntentExtras.DATA_BARCODE);     //string del barcode                
+        } else if (result.resultCode == IntentExtras.ERROR_INTENT && data != null) {
+            data.extras!!.getStringExtra(IntentExtras.ERROR_MSG)!!      //mensaje de error
+            data.extras!!.getParcelable(IntentExtras.ERROR_SDK)!!       //errores generados en el SDK
+        }
+    }
+```
+
 
 ### Tipos de barcode ###
 
