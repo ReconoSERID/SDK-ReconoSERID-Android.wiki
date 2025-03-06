@@ -194,7 +194,7 @@ El resultado se devuelve en el launcher
                          // para versiones 2_3_0_2 e inferiores usar           
                          String pathFront = data.getStringExtra(IntentExtras.PATH_FILE_PHOTO_R);    //path foto tomada
                          // para versiones 3.0.0 y superiores usar
-                         String[] pathFace1 = (data != null ? data.getStringArrayExtra(IntentExtras.PATH_FILE_PHOTO_R) : new String[0] );            
+                         String[] pathFace1 = getImagesFromIntent(data, IntentExtras.PATH_FILE_PHOTO_R);       //paths de la imágenes tomadas         
                          boolean isValidateFace = data.getStringExtra(IntentExtras.VALIDATE_FACE); //si enviaste true en el intent IntentExtras.VALIDATE_FACE
                     }else if (result.getResultCode() == IntentExtras.ERROR_INTENT) {
                         data.getStringExtra(IntentExtras.ERROR_MSG);             //mensaje de error
@@ -202,6 +202,21 @@ El resultado se devuelve en el launcher
                     }
                 }
         );
+
+
+public List<String> getImagesFromIntent(Intent data, String key) {
+        if (data == null) {
+            return new ArrayList<>();
+        }
+
+        ArrayList<String> images;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            images = data.getSerializableExtra(key, ArrayList.class);
+        } else {
+            images = data.getStringArrayListExtra(key);
+        }
+        return images != null ? images : new ArrayList<>();
+    }
  
 ```
 
