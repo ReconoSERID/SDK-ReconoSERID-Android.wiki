@@ -29,7 +29,7 @@ La personalización de la interfaz de usuario se realiza mediante un objeto `UiC
 
 ### Requisitos:
 
-- El archivo que va en el parametro customLogo debe ser un **SVG** un **drawable** de Android (preferentemente en formato XML para asegurar escalabilidad).
+- Los archivos que van en el parametro customLogo debe ser un **SVG** un **drawable** de Android (preferentemente en formato XML para asegurar escalabilidad).
 - El **tamaño del logo** esta restringido a un **ancho de 188 dp** y una **altura de 41 dp** para evitar que la UI se desajuste. Estos valores aseguran que el logo se vea correctamente en diversas pantallas y que no cause problemas de diseño en la interfaz.
 
 ### Pasos para la implementación:
@@ -44,7 +44,10 @@ La personalización de la interfaz de usuario se realiza mediante un objeto `UiC
 ```kotlin
 // Crear una instancia de UiCustomization
 val customizationUi = UiCustomization(
-    customLogo = R.drawable.custom_logo,
+    customLogo = LogoTheme(
+        mainLogo = R.drawable.logo_light,
+        darkLogo = R.drawable.logo_dark
+    ),
     documentScannerView = DocumentScannerView(
         titleCustomization = TextUiCustomization(textColor = R.color.colorPrimary, textSize = 16f),
         contentTextColor = TextUiCustomization(textColor = R.color.colorAccent),
@@ -75,7 +78,7 @@ startActivity(intent)
 
 // Crear una instancia de UiCustomization
 UiCustomization customizationUi = new UiCustomization(
-    R.drawable.custom_logo,
+    new LogoTheme(R.drawable.logo_light, R.drawable.logo_dark),
     new DocumentScannerView(
         new TextUiCustomization(R.color.colorPrimary, 16f),
         new TextUiCustomization(R.color.colorAccent),
@@ -115,7 +118,7 @@ La clase `UiCustomization` permite la personalización de diferentes vistas que 
 
 ```kotlin
 data class UiCustomization(
-    @DrawableRes val customLogo: Int? = null,
+    var customLogo: LogoTheme? = null,
     val documentScannerView: DocumentScannerView? = null,
     var documentTutorialView: DocumentTutorialView? = null,
     val documentPreviewView: DocumentPreviewView? = null,
@@ -125,16 +128,35 @@ data class UiCustomization(
     var biometricReaderView: BiometricReaderView? = null,
 ) : Serializable
 ```
+## `LogoTheme`
+Esta clase se usa para la configuración del logo del cliente se envían 2 logos uno para cuando el dispositivo esta bajo el tema light y otro cuando esta en dark ambos valores pueden ir en null y se tomara el logo de Olimpia
 
+```kotlin
+data class LogoTheme(  
+    @DrawableRes var mainLogo: Int? = null,  
+    @DrawableRes var darkLogo: Int? = null,  
+) : Serializable
+```
+
+## `ColorTheme`
+Esta clase se usa para la configuración del color de las vistas se envían 2 logos uno para cuando el dispositivo esta bajo el tema light y otro cuando esta en dark ambos valores pueden ir en null.
+
+```kotlin
+data class ColorTheme(  
+    @ColorRes var mainColor: Int? = null,  
+    @ColorRes var darkColor: Int? = null,  
+) : Serializable
+```
 ## `ButtonUiCustomization`
 
 Clase utilizada para personalizar los botones en la interfaz de usuario.
 
 ```kotlin
-data class ButtonUiCustomization(
-    var textSize: Float? = null,
-    @ColorRes var buttonTextColor: Int? = null,
-    @ColorRes var buttonBackgroundColor: Int? = null,
+data class ButtonUiCustomization(  
+    var textSize: Float? = null,  
+    var buttonTextColor: ColorTheme? = null,  
+    var buttonBackgroundColor: ColorTheme? = null,  
+    var buttonText: String? = null,  
 ) : Serializable
 ```
 
@@ -143,12 +165,15 @@ data class ButtonUiCustomization(
 Clase utilizada para personalizar el texto en la interfaz de usuario.
 
 ```kotlin
-data class TextUiCustomization(@ColorRes var textColor: Int? = null, var textSize: Float? = null) :
-    Serializable
+data class TextUiCustomization(  
+    var textColor: ColorTheme? = null,  
+    var textSize: Float? = null,  
+    var text: String? = null,  
+) : Serializable
 ```
 ## Propiedades
 
-- **customLogo** (`Int?`): Recurso del logo personalizado (en formato drawable).
+- **customLogo** (`LogoTheme?`): Recurso del logo personalizado (ambos se envian en formato drawable).
 - **documentScannerView** (`DocumentScannerView?`): Personalización de la vista del escáner de documentos.
 - **documentTutorialView** (`DocumentTutorialView?`): Personalización de la vista del tutorial de documentos.
 - **documentPreviewView** (`DocumentPreviewView?`): Personalización de la vista previa del documento.
