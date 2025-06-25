@@ -251,6 +251,39 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 [home](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
 
 
+### **Documentación para getSaveDocumentSides** ###
+
+
+**Descripción**
+
+
+Método para guardar y procesar ambos lados (anverso y reverso) de un documento de identidad, con capacidad para manejar datos adicionales, trazabilidad y configuraciones especiales.
+
+
+**Estructura de Entrada (SaveDocumentSidesIn)**
+
+### Propiedades Principales
+
+| Parámetro JSON                          | Nombre Kotlin         | Tipo      | Requerido | Descripción                          |
+|----------------------------------------|------------------------|-----------|-----------|--------------------------------------|
+| anverso/Anverso                         | `anverso`              | Anverso   | Sí        | Datos del frente del documento       |
+| reverso/Reverso                         | `reverso`              | Reverso   | Sí        | Datos del dorso del documento        |
+| guidProcesoConvenio/GuidProcesoConvenio| `guidProcesoConvenio`  | String    | Sí        | ID del proceso de convenio           |
+| guidCiu/GuidCiu                         | `guidCiu`              | String    | Sí        | ID único del ciudadano               |
+| usuario/Usuario                         | `usuario`              | String    | Sí        | Usuario que realiza la operación     |
+
+
+### Propiedades Adicionales
+
+| Parámetro JSON                                   | Nombre Kotlin             | Tipo             | Descripción                                    |
+|--------------------------------------------------|----------------------------|------------------|------------------------------------------------|
+| datosAdi/DatosAdi                                | `datosAdi`                 | String           | Datos adicionales en formato JSON              |
+| trazabilidad/Trazabilidad                        | `trazabilidad`             | Trazabilidad     | Metadata del proceso                           |
+| logsOcrbarcode/LogsOcrbarcode                    | `logsOcrbarcode`           | LogsOcrbarcode   | Resultados de OCR y códigos de barras          |
+| configuracionEspecial/ConfiguracionEspecial      | `configuracionEspecial`    | List<String>     | Configuraciones especiales del proceso         |
+
+
+
 
 
 ```diff
