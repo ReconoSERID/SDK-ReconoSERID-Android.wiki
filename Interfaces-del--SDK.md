@@ -16,11 +16,11 @@ Para mayor información puede consultar los siguientes enlaces:
 
 ### **Métodos** ###
 
-[Biometría Facial](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-Biometría-Facial)
+* [Biometría Facial](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-Biometría-Facial)
 
-[Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
+* [Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
 
-[Barcode](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-Documentos-Barcode)
+* [Barcode](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-Documentos-Barcode)
 
 
 [volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
