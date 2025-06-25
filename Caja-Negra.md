@@ -18,3 +18,11 @@ Parámetro           | Tipo          |  Default    |  Descripción
 ------------------- | ------------- | ------------- | -------------
  IntentExtras.PREVIEW           | Boolean | Varialbe        | Habilita vista previa biométrica
 IntentExtras.RECOMMENDATIONS_TUTORIAL| Boolean | Varialbe           | Muestra tutorial de recomendaciones
+IntentExtras.RESULT           | Boolean | Varialbe        | Habilita vista previa biométrica
+IntentExtras.TIME_OUT_BIOMETRIC| Long | Varialbe           | Muestra tutorial de recomendaciones
+IntentExtras.RETRY_BIOMETRIC_NUMBER           | Int | Varialbe        | Habilita vista previa biométrica
+IntentExtras.ATDP| Boolean | False           | Muestra tutorial de recomendaciones
+IntentExtras. RETOS           | Boolean | False        | Habilita vista previa biométrica
+IntentExtras. BLACK_BOX | Boolean | True           | Muestra tutorial de recomendaciones
+IntentExtras. SOUND           | Boolean | True        | Habilita vista previa biométrica
+IntentExtras. UI_CUSTOMIZATION | Parcelable | Varialbe           | Muestra tutorial de recomendaciones
