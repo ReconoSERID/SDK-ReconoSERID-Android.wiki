@@ -8,7 +8,10 @@
 - [Parametrizar Vistas](Parametrizar%20Vistas)
 
 Es una librería de ReconoSERID desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verificar OTP y otros que se explicaran mas adelante.
-Se ha desarrollado una app desde puedes ver el funcionamiento de estos servicios.
+Se ha desarrollado una app desde donde puedes ver el funcionamiento de estos servicios.
+
+![image](https://github.com/user-attachments/assets/c0937d91-6fe8-4b71-b39e-dfd18d0cdfc7)
+
 
 ## **Requerimientos** ##
 ```diff
