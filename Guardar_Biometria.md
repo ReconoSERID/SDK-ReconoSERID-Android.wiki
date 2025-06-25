@@ -1,3 +1,30 @@
+```diff
++ Nuevo Guardar Biometría - SDK 3.1.0
+```
+
+### **Guardar Biometría** ###
+
+Método para guardar la información biométrica de un ciudadano.
+
+### **Método** ###
+
+```
+
+fun guardarBiometria(
+    guardarBiometriaIn: GuardarBiometriaIn,
+    listener: CallbackSaveBiometry
+)
+```
+
+
+
+
+
+
+```diff
+- Anterior - Guardar Biometría - SDK <3.0.3
+```
+
 ### **Guardar Biometría** ###
 
 Método para guardar la información biométrica de un ciudadano.
