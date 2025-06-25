@@ -4,10 +4,10 @@ BlackBoxActivity es una actividad que funciona como un flujo cerrado con todas l
 
 ### Características Clave ###
 
-**Entorno controlado**: Todas las vistas están precargadas
+**Entorno controlado:** Todas las vistas están precargadas
 
-####Flujo autónomo: No depende de otras actividades
+**Flujo autónomo:** No depende de otras actividades
 
-####Alto rendimiento: Optimizado para procesos biométricos
+**Alto rendimiento:** Optimizado para procesos biométricos
 
-####Modo seguro: Previene interferencias externas
+**Modo seguro:** Previene interferencias externas
