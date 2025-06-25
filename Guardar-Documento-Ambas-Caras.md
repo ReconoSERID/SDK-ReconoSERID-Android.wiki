@@ -223,6 +223,32 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 
 
 
+**Ejemplo de implemetanción**
+
+```
+
+#!swift
+        let anverso = Anverso(valor: "valor", formato: "formato")
+        let reverso = Reverso(valor: "valor", formato: "formato")
+        
+	if let logsOcrBarcode = documentReaderViewController?.getLogOcrBarcode(biometricsGuid: guidBio) {
+            let request = DocumentRequest(guidProcesoConvenio: "guidProcesoConvenio",
+                                          guidCiu: "guidCiu",
+                                          anverso: anverso,
+                                          reverso: reverso,
+                                          datosAdi: "datosAdi",
+                                          usuario: "usuario",
+                                          trazabilidad: nil,
+                                          logsOcrbarcode: logsOcrBarcode)
+          
+            ServiciosOlimpia.sharedInstance.saveDocumentBothSides(request: request) { response, error in
+                  //Implementación
+            }
+        }
+
+```
+
+[home](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
 
 
 
