@@ -87,6 +87,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | estadoOcr           | Int    | SI        | Estado del OCR del documento              |
 | estadoBarcode       | Int    | SI        | Estado del barcode del documento          |
 
+
 ### Parámetros LogBarcodeReader
 
 | Parámetro          | Tipo   | Requerido | Descripción                                                        |
@@ -108,6 +109,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | createdAt          | String | SI        | Fecha de creación del servicio (Formato YYYY-MM-DD)                |
 | updateAt           | String | SI        | Fecha de actualización del servicio (Formato YYYY-MM-DD)           |
 
+
 ### Parámetros DocumentBothSidesResponse
 
 | Parámetro   | Tipo   | Descripción                                                       |
@@ -120,6 +122,8 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | anvMensaje  | String | Mensaje de la validación del Anverso                              |
 | revMensaje  | String | Mensaje de la validación del Reverso                              |
 | esExitosa   | Bool   | Campo para confirmar si fue exitosa o no                          |
+
+
 
 ### Parámetros Datos
 
@@ -162,7 +166,6 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | fechaExpedicionDoc  | String  | Fecha de expedición del documento                          |
 | fechaExpiracionDoc  | String  | Fecha de expiración del documento (si aplica)              |
 
----
 
 ### Parámetros OcrList
 
@@ -172,7 +175,6 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | documentType | String | Descripción del tipo de documento               |
 | valor        | String | Valor del OCR                                   |
 
----
 
 ### Parámetros BarcodeList
 
@@ -182,7 +184,6 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | documentType | String | Descripción del tipo de documento               |
 | valor        | String | Valor del BarcodeList                           |
 
----
 
 ### Parámetros MrzList
 
@@ -192,7 +193,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | documentType | String | Descripción del tipo de documento               |
 | valor        | String | Valor del MrzList                               |
 
----
+
 
 ### Parámetros ErrorEntransaccion
 
@@ -202,7 +203,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | descripcion | String | SI        | Descripción del error       |
 | data        | Object | SI        | Datos en detalle del error  |
 
----
+
 
 ### Parámetros ErrorResponse (data)
 
@@ -212,7 +213,7 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | Code     | String | SI        | Código del error          |
 | CodeName | Object | SI        | Nombre del código de error|
 
----
+
 
 ### Parámetros DataError (Data)
 
