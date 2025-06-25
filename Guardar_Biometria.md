@@ -37,6 +37,29 @@ fun guardarBiometria(
 | FormatoOriginal                      | `originalFormat`       | String?    | No        | Formato original                        | `""`              |
 
 
+**Callback (CallbackSaveBiometry)**
+
+```
+
+interface CallbackSaveBiometry {
+    fun onSuccess(guardarBiometria: GuardarBiometria)
+    fun onError(respuestaTransaccion: RespuestaTransaccion)
+}
+
+```
+
+
+**Respuesta Exitosa (GuardarBiometria)**
+
+* guidBio: String - ID único de la biometría
+* respuestaTransaccion: RespuestaTransaccion - Estado de la operación
+
+**Respuesta de Error (RespuestaTransaccion)**
+
+* esExitosa: Boolean - false en caso de error
+* errorEntransaccion: List<ErrorEntransaccion> - Detalles del error
+
+
 
 
 
