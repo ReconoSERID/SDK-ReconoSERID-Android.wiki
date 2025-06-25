@@ -13,3 +13,8 @@ BlackBoxActivity es una actividad que funciona como un **flujo cerrado** con tod
 **Modo seguro:** Previene interferencias externas
 
 ### Parámetros de Configuración ###
+
+Parámetro           | Tipo          |  Requerido    |  Descripción
+------------------- | ------------- | ------------- | -------------
+ searchId           | SearchForDocument | SI        | Objeto donde estan los datos a enviar
+ CallbackSearchForDocument| Callback | SI           | Retorna un RespondSearchDocument y RespuestaTransaccion
