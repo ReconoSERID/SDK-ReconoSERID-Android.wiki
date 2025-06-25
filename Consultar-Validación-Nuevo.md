@@ -35,7 +35,7 @@ interface CallbackConsultValidation {
 }
 ```
 
-** Respuesta Exitosa (ConsultValidationOut) **
+**Respuesta Exitosa (ConsultValidationOut)**
 
 (Asumiendo estructura estándar)
 
