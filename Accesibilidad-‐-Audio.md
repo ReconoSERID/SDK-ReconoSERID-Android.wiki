@@ -1,4 +1,4 @@
-### ** Configuración del Sonido ** ###
+###  Configuración del Sonido  ###
 
 El sistema permite controlar los sonidos de accesibilidad mediante un parámetro en los Intents:
 
@@ -10,7 +10,7 @@ intent.putExtra(IntentExtras.SOUND, true)
 intent.putExtra(IntentExtras.SOUND, false)
 ```
 
-### ** Actividades Compatibles ** ###
+###  Actividades Compatibles  ###
 
 Este parámetro puede enviarse a las siguientes actividades:
 
