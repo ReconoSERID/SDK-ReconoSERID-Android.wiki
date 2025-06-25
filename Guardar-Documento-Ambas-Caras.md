@@ -131,6 +131,95 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | MrzList    | [Object] | Información listada del MRZ del documento (si lo tiene)             |
 
 
+### Parámetros Data
+
+| Parámetro           | Tipo    | Descripción                                                  |
+|---------------------|---------|--------------------------------------------------------------|
+| documentTypeDesc    | String  | Descripción del tipo de documento                           |
+| documentType        | String  | Tipo de documento almacenado ( CC, CE, TI, etc)             |
+| class               | String  | Clase de documento almacenado ( CC, CE, TI, etc)            |
+| subTipo             | String  | Subtipo de documento almacenado                             |
+| numeroDocumento     | String  | Número de documento almacenado del ciudadano               |
+| primerNombre        | String  | Primer nombre del solicitante                              |
+| segundoNombre       | String  | Segundo nombre del solicitante                             |
+| primerApellido      | String  | Primer apellido del solicitante                            |
+| segundoApellido     | String  | Segundo apellido del solicitante                           |
+| nombreCompleto      | String  | Nombre completo del solicitante                            |
+| sexo                | String  | Genero del solicitante                                     |
+| rh                  | String  | RH del solicitante                                          |
+| lugarNacimiento     | String  | Lugar de nacimiento del solicitante                        |
+| isoCode             | String  | Código ISO del documento (si aplica)                       |
+| mrzCode             | String  | Código MRZ del documento (si aplica)                       |
+| edad                | Integer | Edad del solicitante                                       |
+| país                | String  | País de referencia del número de teléfono del solicitante  |
+| numeroPersonal      | String  | Número personal del solicitante                            |
+| claveElector        | String  | Clave elector del solicitante (si aplica)                  |
+| ocrNumber           | String  | Número del OCR del documento del solicitante (si aplica)   |
+| codigoCic           | String  | Código del cliente asociado del ciudadano creado           |
+| numeroEmision       | String  | Número de emisión de la solicitud                          |
+| fechaDeRegistro     | String  | Fecha de registro de la emisión                            |
+| fechaNacimiento     | String  | Fecha de nacimiento del solicitante                        |
+| fechaExpedicionDoc  | String  | Fecha de expedición del documento                          |
+| fechaExpiracionDoc  | String  | Fecha de expiración del documento (si aplica)              |
+
+---
+
+### Parámetros OcrList
+
+| Parámetro    | Tipo   | Descripción                                      |
+|--------------|--------|--------------------------------------------------|
+| idType       | String | Tipo de documento almacenado ( CC, CE, TI, etc) |
+| documentType | String | Descripción del tipo de documento               |
+| valor        | String | Valor del OCR                                   |
+
+---
+
+### Parámetros BarcodeList
+
+| Parámetro    | Tipo   | Descripción                                      |
+|--------------|--------|--------------------------------------------------|
+| idType       | String | Tipo de documento almacenado ( CC, CE, TI, etc) |
+| documentType | String | Descripción del tipo de documento               |
+| valor        | String | Valor del BarcodeList                           |
+
+---
+
+### Parámetros MrzList
+
+| Parámetro    | Tipo   | Descripción                                      |
+|--------------|--------|--------------------------------------------------|
+| idType       | String | Tipo de documento almacenado ( CC, CE, TI, etc) |
+| documentType | String | Descripción del tipo de documento               |
+| valor        | String | Valor del MrzList                               |
+
+---
+
+### Parámetros ErrorEntransaccion
+
+| Parámetro   | Tipo   | Requerido | Descripción                 |
+|-------------|--------|-----------|-----------------------------|
+| codigo      | String | SI        | Código del error            |
+| descripcion | String | SI        | Descripción del error       |
+| data        | Object | SI        | Datos en detalle del error  |
+
+---
+
+### Parámetros ErrorResponse (data)
+
+| Parámetro | Tipo   | Requerido | Descripción               |
+|----------|--------|-----------|---------------------------|
+| Data     | String | SI        | Datos del error           |
+| Code     | String | SI        | Código del error          |
+| CodeName | Object | SI        | Nombre del código de error|
+
+---
+
+### Parámetros DataError (Data)
+
+| Parámetro | Tipo   | Requerido | Descripción       |
+|-----------|--------|-----------|-------------------|
+| Mesage    | String | SI        | Mensaje del error |
+
 
 
 
