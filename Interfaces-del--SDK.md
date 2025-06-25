@@ -16,9 +16,9 @@ Para mayor información puede consultar los siguientes enlaces:
 
 ### **Métodos** ###
 
-[volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
+[volver](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
 
-[Biometría Facial] (https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
+[Biometría Facial] (https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
 
 
 [Documentos] (https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Documentos)
