@@ -14,6 +14,8 @@ intent.putExtra(IntentExtras.SOUND, false)
 
 Este parámetro puede enviarse a las siguientes actividades:
 
+#### 1. BiometricReaderActivity ####
+
 ```
  Intent(context, BiometricReaderActivity::class.java).apply {
      putExtra(IntentExtras.SOUND, true)
