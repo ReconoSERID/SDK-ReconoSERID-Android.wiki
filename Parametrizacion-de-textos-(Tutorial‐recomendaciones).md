@@ -1,4 +1,4 @@
-```
+``` diff
 + Nueva Parametrizacion de textos (Tutorial-recomendaciones) - SDK 3.1.0
 
 ```
