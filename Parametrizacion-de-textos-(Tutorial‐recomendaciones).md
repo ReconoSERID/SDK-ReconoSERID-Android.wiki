@@ -1,3 +1,8 @@
+```
++ Nueva Parametrizacion de textos (Tutorial-recomendaciones) - SDK 3.1.0
+
+```
+
 ### TextUiCustomization ###
 
 En la clase TextUiCustomization, el parámetro text permite modificar el texto de la vista a la que pertenece.
