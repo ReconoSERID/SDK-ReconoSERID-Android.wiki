@@ -1,4 +1,108 @@
-### ** Solicitud Validacion ** ###
+```diff
++ Nuevo Solicitud Validación - SDK 3.1.0
+```
+### ** Solicitud Validación Estado** ###
+
+
+**Método**
+
+```
+
+fun getRequestValidation(
+    requestValidationIn: RequestValidationIn,
+    listener: CallbackRequestValidation
+)
+
+```
+
+**Estructura de Entrada (RequestValidationIn)**
+
+| Parámetro JSON                            | Nombre Kotlin        | Tipo         | Requerido | Descripción                      | Valor por Defecto     |
+|------------------------------------------|----------------------|--------------|-----------|----------------------------------|------------------------|
+| infCandidato/InfCandidato                | `infCandidato`       | String?      | No        | Información del candidato        | `""`                  |
+| asesor/Asesor                            | `asesor`             | String?      | No        | ID/Nombre del asesor             | `""`                  |
+| celular/Celular                          | `celular`            | String?      | No        | Número de celular                | `""`                  |
+| ciudadanoData/CiudadanoData              | `ciudadanoData`      | CiudadanoData? | No       | Datos completos del ciudadano    | `CiudadanoData()`     |
+| clave/Clave                              | `clave`              | String?      | Sí        | Clave de validación              | `""`                  |
+| consultaFuentes/ConsultaFuentes         | `consultaFuentes`    | Boolean?     | No        | Si consulta fuentes externas     | `false`               |
+| email/Email                              | `email`              | String?      | No        | Correo electrónico               | `""`                  |
+| guidConv/GuidConv                        | `guidConv`           | String?      | No        | GUID del convenio                | `""`                  |
+| numDoc/NumDoc                            | `numDoc`             | String?      | Sí        | Número de documento              | `""`                  |
+| prefCelular/PrefCelular                  | `prefCelular`        | String?      | No        | Prefijo telefónico               | `""`                  |
+| procesoWhatsapp/ProcesoWhatsapp          | `procesoWhatsapp`    | Boolean?     | No        | Si usa WhatsApp                  | `false`               |
+| sede/Sede                                | `sede`               | String?      | No        | Sede/Ubicación                   | `""`                  |
+| tipoDoc/TipoDoc                          | `tipoDoc`            | String?      | Sí        | Tipo documento (CC, CE, etc)     | `""`                  |
+| tipoValidacion/TipoValidacion            | `tipoValidacion`     | Int?         | Sí        | Tipo de validación requerida     | `0`                   |
+| usuario/Usuario                          | `usuario`            | String?      | Sí        | Usuario solicitante              | `""`                  |
+| tipoProceso/TipoProceso                  | `processType`        | Int?         | No        | Tipo de proceso                  | `0`                   |
+
+
+**Callback (CallbackRequestValidation)**
+
+```
+
+interface CallbackRequestValidation {
+    fun onSuccess(response: **RequestValidationOut**)
+    fun onError(error: **RespuestaTransaccion**)
+}
+
+```
+
+**Respuesta Exitosa (RequestValidationOut)**
+* validationId: String - ID de la validación generada
+* status: Int - Estado de la solicitud
+* respuestaTransaccion: RespuestaTransaccion - Metadatos de la operación
+
+
+**Respuesta de Error (RespuestaTransaccion)**
+* esExitosa: Boolean - false cuando falla
+* errorEntransaccion: List<ErrorEntransaccion> - Lista de errores
+
+
+### **Ejemplo de Uso** ###
+
+```
+
+val request = RequestValidationIn(
+    tipoDoc = "CC",
+    numDoc = "123456789",
+    clave = "VAL2023",
+    tipoValidacion = 1,
+    usuario = "agent_01",
+    ciudadanoData = CiudadanoData(
+        nombres = "Juan",
+        apellidos = "Pérez"
+    ),
+    celular = "3001234567",
+    consultaFuentes = true
+)
+
+ServicesOlimpia.getInstance().getRequestValidation(request, object : CallbackRequestValidation {
+    override fun onSuccess(response: RequestValidationOut) {
+        // Manejar respuesta exitosa
+        val validationId = response.validationId
+    }
+    
+    override fun onError(error: RespuestaTransaccion) {
+        error.errorEntransaccion.firstOrNull()?.let {
+            Log.e("ValidationError", "${it.codigo}: ${it.descripcion}")
+        }
+    }
+})
+
+```
+
+**Notas Técnicas**
+1.**Campos Obligatorios:**
+* Mínimo requerido: clave, numDoc, tipoDoc, tipoValidacion, usuario
+
+
+
+```diff
+- Anterior - Solicitud Validación- SDK <3.0.3
+```
+
+### ** Solicitud Validación ** ###
 
 Método para generar o actualizar una solicitud de validación
 
