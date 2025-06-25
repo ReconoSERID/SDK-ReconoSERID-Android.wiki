@@ -16,7 +16,7 @@ fun guardarBiometria(
 )
 ```
 
-### **Estructura de Entrada (GuardarBiometriaIn)** ###
+ **Estructura de Entrada (GuardarBiometriaIn)** 
 
 
 | Parámetro JSON                        | Nombre Kotlin          | Tipo       | Requerido | Descripción                             | Valor por Defecto |
