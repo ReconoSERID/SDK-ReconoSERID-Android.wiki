@@ -16,13 +16,13 @@ BlackBoxActivity es una actividad que funciona como un **flujo cerrado** con tod
 
 Parámetro           | Tipo          |  Default    |  Descripción
 ------------------- | ------------- | ------------- | -------------
- IntentExtras.PREVIEW           | Boolean | Varialbe        | Habilita vista previa biométrica
-IntentExtras.RECOMMENDATIONS_TUTORIAL| Boolean | Varialbe           | Muestra tutorial de recomendaciones
-IntentExtras.RESULT           | Boolean | Varialbe        | Habilita vista previa biométrica
-IntentExtras.TIME_OUT_BIOMETRIC| Long | Varialbe           | Muestra tutorial de recomendaciones
-IntentExtras.RETRY_BIOMETRIC_NUMBER           | Int | Varialbe        | Habilita vista previa biométrica
-IntentExtras.ATDP| Boolean | False           | Muestra tutorial de recomendaciones
-IntentExtras. RETOS           | Boolean | False        | Habilita vista previa biométrica
-IntentExtras. BLACK_BOX | Boolean | True           | Muestra tutorial de recomendaciones
-IntentExtras. SOUND           | Boolean | True        | Habilita vista previa biométrica
-IntentExtras. UI_CUSTOMIZATION | Parcelable | Varialbe           | Muestra tutorial de recomendaciones
+ IntentExtras.PREVIEW           | Boolean | Variable        | Habilita vista previa biométrica
+IntentExtras.RECOMMENDATIONS_TUTORIAL| Boolean | Variable           | Muestra tutorial de recomendaciones
+IntentExtras.RESULT           | Boolean | Variable        | Muestra resultados del proceso
+IntentExtras.TIME_OUT_BIOMETRIC| Long | Variable           | Tiempo máximo en milisegundos (ms)
+IntentExtras.RETRY_BIOMETRIC_NUMBER           | Int | Variable        | Número máximo de reintentos
+IntentExtras.ATDP| Boolean | False           | Habilita modo ATDP
+IntentExtras. RETOS           | Boolean | False        | Habilita modo de retos
+IntentExtras. BLACK_BOX | Boolean | True           | **Activa el modo BlackBox** (flujo cerrado)
+IntentExtras. SOUND           | Boolean | True        | Habilita sonidos del sistema
+IntentExtras. UI_CUSTOMIZATION | Parcelable | Variable           | Personalización de interfaz
