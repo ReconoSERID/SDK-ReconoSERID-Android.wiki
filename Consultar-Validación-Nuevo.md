@@ -43,3 +43,39 @@ interface CallbackConsultValidation {
 
 * respuestaTransaccion: RespuestaTransaccion - Estado de la operación
 
+
+**Respuesta de Error (RespuestaTransaccion)**
+
+* esExitosa: Boolean - false en caso de error
+
+* errorEntransaccion: List<ErrorEntransaccion> - Detalles del error
+
+**Ejemplo de Uso**
+
+```
+
+val consulta = ConsultValidationIn(
+    clave = "CONSULTA_123",
+    codigoCliente = "CLIENTE_X",
+    usuario = "USER_001",
+    guidConv = "conv-guid-456"
+)
+
+ServicesOlimpia.getInstance().getConsultValidation(consulta, object : CallbackConsultValidation {
+    override fun onSuccess(response: ConsultValidationOut) {
+        // Procesar resultado de validación
+    }
+    
+    override fun onError(error: RespuestaTransaccion) {
+        error.errorEntransaccion.firstOrNull()?.let {
+            // Manejar error específico: it.codigo, it.descripcion
+        } ?: run {
+            // Manejar error genérico
+        }
+    }
+})
+```
+
+### Notas Técnicas ###
+**Campos Obligatorios:**
+Mínimo requerido: clave, codigoCliente y usuario
