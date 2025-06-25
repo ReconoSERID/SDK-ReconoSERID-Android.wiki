@@ -60,6 +60,38 @@ interface CallbackSaveBiometry {
 * errorEntransaccion: List<ErrorEntransaccion> - Detalles del error
 
 
+**Ejemplos de uso**
+
+```
+val datosBiometria = GuardarBiometriaIn(
+    guidCiu = "ciudadano-123",
+    guidProcesoConvenio = "proceso-456",
+    idServicio = 1,
+    subTipo = "IRIS",
+    valor = "base64...",
+    usuario = "operador-01"
+)
+
+ServicesOlimpia.getInstance().guardarBiometria(datosBiometria, object : CallbackSaveBiometry {
+    override fun onSuccess(respuesta: GuardarBiometria) {
+        // Biometría guardada: respuesta.guidBio
+    }
+    
+    override fun onError(error: RespuestaTransaccion) {
+        if (error.errorEntransaccion.isEmpty()) {
+            // Error genérico
+        } else {
+            // Error específico: error.errorEntransaccion[0].codigo
+        }
+    }
+})
+```
+
+**Notas**
+
+* La clase es Parcelable para pasar entre componentes Android
+* Los campos marcados con ? son nullable
+* Para imágenes se recomienda formato JPG en Base64 (JPG_B64)
 
 
 
