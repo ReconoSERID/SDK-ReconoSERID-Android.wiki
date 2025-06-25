@@ -11,3 +11,5 @@ BlackBoxActivity es una actividad que funciona como un **flujo cerrado** con tod
 **Alto rendimiento:** Optimizado para procesos biométricos
 
 **Modo seguro:** Previene interferencias externas
+
+### Parámetros de Configuración ###
