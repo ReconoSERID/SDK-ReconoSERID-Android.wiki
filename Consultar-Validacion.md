@@ -81,6 +81,10 @@ ServicesOlimpia.getInstance().getConsultValidation(consulta, object : CallbackCo
 
 
 
+
+
+
+
 ```diff
 - Anterior - Consultar Validación - SDK <3.0.3
 ```
