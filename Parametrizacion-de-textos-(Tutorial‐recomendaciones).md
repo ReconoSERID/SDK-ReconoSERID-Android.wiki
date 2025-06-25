@@ -38,7 +38,7 @@ data class BiometricTutorialView(
 ) : CommonUiCustomization()
 
 ```
-
+---
 
 ```
 
