@@ -11,7 +11,7 @@ fun validarBiometria(
 )
 ```
 
-**Estructura de Entrada (ValidarBiometriaIn)**
+### **Estructura de Entrada (ValidarBiometriaIn)** ###
 
 
 | Parámetro JSON                               | Nombre Kotlin         | Tipo            | Requerido | Descripción                                 | Valor por Defecto |
@@ -28,6 +28,84 @@ fun validarBiometria(
 | BiometriaOriginal                           | `originalBiometric`   | String?          | No        | Biometría original                          | `""`              |
 | FormatoOriginal                             | `originalFormat`      | String?          | No        | Formato original                            | `""`              |
 | Trazabilidad                                | `trazabilidad`        | Trazabilidad?    | No        | Datos de trazabilidad                       | `Trazabilidad()`  |
+
+
+**Constructores Alternativos**
+
+```
+// Constructor simplificado
+ValidarBiometriaIn(
+    guidCiudadano: String?,
+    idServicio: Int,
+    subTipo: String?,
+    codeParameter: String?,
+    trazabilidad: Trazabilidad?
+)
+
+```
+
+**Callback (CallbackValidateBiometry)**
+
+```
+
+interface CallbackValidateBiometry {
+    fun onSuccess(resultado: ValidarBiometriaOut)
+    fun onError(error: RespuestaTransaccion)
+}
+
+```
+
+**Respuesta Exitosa (ValidarBiometriaOut)**
+(Asumiendo estructura similar a otros endpoints)
+
+* score: Float - Puntaje de coincidencia
+* respuestaTransaccion: RespuestaTransaccion - Estado de la operación
+
+
+**Respuesta de Error (RespuestaTransaccion)**
+* esExitosa: Boolean - false en caso de error
+* errorEntransaccion: List<ErrorEntransaccion> - Detalles del error
+
+
+### **Ejemplo de Uso** ###
+
+```
+
+val datosValidacion = ValidarBiometriaIn(
+    guidCiudadano = "ciudadano-123",
+    idServicio = 1,
+    subTipo = "IRIS",
+    biometria = "base64...",
+    codeParameter = "param-001",
+    trazabilidad = Trazabilidad(dispositivo = "Xiaomi Redmi Note 9")
+)
+
+ServicesOlimpia.getInstance().validarBiometria(datosValidacion, object : CallbackValidateBiometry {
+    override fun onSuccess(respuesta: ValidarBiometriaOut) {
+        // Procesar resultado: respuesta.score
+    }
+    
+    override fun onError(error: RespuestaTransaccion) {
+        error.errorEntransaccion.firstOrNull()?.let { 
+            // Manejar error específico
+        } ?: run {
+            // Manejar error genérico
+        }
+    }
+})
+
+
+```
+
+
+#### **Notas Técnicas** ####
+
+1. **Campos Obligatorios:**
+* Requiere mínimo: guidCiudadano, idServicio, subTipo y biometria
+2 **Formatos de Imagen:**
+* Campos formato aceptan valores como "JPG_B64" o "WSQ"
+
+
 
 
 ```diff
