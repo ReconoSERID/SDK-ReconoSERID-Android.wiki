@@ -1,3 +1,48 @@
+```diff
++ Nuevo Guardar Documento Ambas Caras - SDK 3.1.0
+```
+
+### ** Guardar Documento Ambas Caras ** ###
+
+Método para guardar la información del documento, donde se almacenan ambas caras del documento
+
+```
+
+#!swift
+
+public func saveDocumentBothSides(request: DocumentRequest, completionHandler: @escaping (DocumentBothSidesResponse?, ErrorEntransaccion?) -> ())
+```
+
+#### Parámetros ####
+
+Parámetro           | Tipo          |  Requerido    |  Descripción
+------------------- | ------------- | ------------- | -------------
+ DocumentRequest       | Object | SI            | Objeto que contiene los datos del almacenamiento del documento
+ CallbackDocumentoAmbasCaras | Object           | SI            | Retorna un DocumentBothSidesResponse y ErrorEntransaccion
+
+
+### Parámetros `DocumentRequest`
+
+| **Parámetro**       | **Tipo** | **Requerido** | **Descripción**                                                                 |
+|---------------------|----------|---------------|----------------------------------------------------------------------------------|
+| `guidProcesoConvenio` | String   | **Sí**        | Identificador del proceso                                                       |
+| `guidCiu`            | String   | **Sí**        | Identificador del ciudadano creado                                              |
+| `anverso`            | Object   | **Sí**        | Información asociada al anverso del documento                                   |
+| `reverso`            | Object   | **Sí**        | Información asociada al reverso del documento                                   |
+| `datosAdi`           | String   | **Sí**        | Tipo de documento a almacenar (CC, CE, TI, etc.)                                |
+| `usuario`            | String   | **Sí**        | Nombre del asesor que se entregó con las credenciales del convenio              |
+| `trazabilidad`       | Object   | Opcional      | Trazabilidad del dispositivo que envía la información (opcional)                |
+| `logsOcrbarcode`     | Object   | **Sí**        | Logs asociados al anverso, reverso y barcode del documento                      |
+
+
+
+
+
+
+```diff
+- Anterior - Guardar Documento Ambas Caras - SDK <3.0.3
+```
+
 ### ** Guardar Documento Ambas Caras ** ###
 
 Método para guardar la información del documento, donde se almacenan ambas caras del documento
