@@ -6,7 +6,7 @@
 
 Método para guardar la información biométrica de un ciudadano.
 
-### **Método** ###
+ **Método** 
 
 ```
 
