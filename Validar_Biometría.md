@@ -1,3 +1,39 @@
+```diff
++ Nuevo Validar Biometria - SDK 3.1.0
+```
+
+**Método**
+
+```
+fun validarBiometria(
+    validarBiometriaIn: ValidarBiometriaIn,
+    listener: CallbackValidateBiometry
+)
+```
+
+**Estructura de Entrada (ValidarBiometriaIn)**
+
+
+| Parámetro JSON                               | Nombre Kotlin         | Tipo            | Requerido | Descripción                                 | Valor por Defecto |
+|---------------------------------------------|-----------------------|------------------|-----------|---------------------------------------------|-------------------|
+| GuidCiudadano/guidCiudadano                 | `guidCiudadano`       | String?          | Sí        | ID único del ciudadano                      | `""`              |
+| GuidProcesoConvenio/guidProcesoConvenio     | `guidProcesoConvenio` | String?          | No        | ID del proceso de convenio                  | `""`              |
+| IdServicio/idServicio                       | `idServicio`          | Int?             | Sí        | ID del servicio                             | `0`               |
+| subTipo                                     | `subTipo`             | String?          | Sí        | Tipo de validación (ej: "FACE")             | `""`              |
+| Biometria/biometria                         | `biometria`           | String?          | Sí        | Imagen biométrica a validar (Base64)        | `""`              |
+| Formato/formato                             | `formato`             | String?          | No        | Formato de la imagen                        | `""`              |
+| codeParameter                               | `codeParameter`       | String?          | No        | Parámetro adicional                         | `""`              |
+| BiometriaGesto/biometriaGesto               | `gestureBiometric`    | String?          | No        | Imagen de gesto (Base64)                    | `""`              |
+| FormatoGesto/formatoGesto                   | `gestureFormat`       | String?          | No        | Formato del gesto                           | `""`              |
+| BiometriaOriginal                           | `originalBiometric`   | String?          | No        | Biometría original                          | `""`              |
+| FormatoOriginal                             | `originalFormat`      | String?          | No        | Formato original                            | `""`              |
+| Trazabilidad                                | `trazabilidad`        | Trazabilidad?    | No        | Datos de trazabilidad                       | `Trazabilidad()`  |
+
+
+```diff
+- Anterior - Validar Biometria - SDK <3.0.3
+```
+
 ### **Validar Biometria** ###
 
 Método que valida la autenticidad de una biometría vs la que esta
