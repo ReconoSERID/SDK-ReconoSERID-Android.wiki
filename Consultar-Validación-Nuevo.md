@@ -79,4 +79,4 @@ ServicesOlimpia.getInstance().getConsultValidation(consulta, object : CallbackCo
 ### Notas Técnicas ###
 1.**Campos Obligatorios:**
 
-*Mínimo requerido: clave, codigoCliente y usuario
+* Mínimo requerido: clave, codigoCliente y usuario
