@@ -35,6 +35,104 @@ Parámetro           | Tipo          |  Requerido    |  Descripción
 | `logsOcrbarcode`     | Object   | **Sí**        | Logs asociados al anverso, reverso y barcode del documento                      |
 
 
+### Parámetros Anverso
+
+| Parámetro | Tipo   | Requerido | Descripción                          |
+|-----------|--------|-----------|--------------------------------------|
+| formato   | String | SI        | Tipo de formato de imagen (JPG o PNG)|
+| valor     | String | SI        | Datos biométricos Base64             |
+
+### Parámetros Reverso
+
+| Parámetro | Tipo   | Requerido | Descripción                          |
+|-----------|--------|-----------|--------------------------------------|
+| formato   | String | SI        | Tipo de formato de imagen (JPG o PNG)|
+| valor     | String | SI        | Datos biométricos Base64             |
+
+### Parámetros Trazabilidad
+
+| Parámetro        | Tipo   | Requerido | Descripción                                        |
+|------------------|--------|-----------|----------------------------------------------------|
+| tiempo           | Int    | NO        | No aplica, enviar en '0'                          |
+| ip               | String | NO        | Dirección IP pública, de la cual proviene la petición |
+| resolución       | String | NO        | Resolución de la pantalla del dispositivo móvil   |
+| navegador        | String | NO        | No aplica, enviar ""                              |
+| versionNavegador | String | NO        | No aplica, enviar ""                              |
+| device           | String | NO        | Enviar la palabra "iOS"                           |
+| userAgent        | String | NO        | No aplica, enviar ""                              |
+
+### Parámetros LogsOcrBarcode
+
+| Parámetro         | Tipo   | Requerido | Descripción                                      |
+|-------------------|--------|-----------|--------------------------------------------------|
+| logOcrAnverso     | Object | SI        | Los asociados al OCR anverso del documento       |
+| logOcrReverso     | Object | SI        | Los asociados al OCR reverso del documento       |
+| logBarcodeReader  | Object | SI        | Los asociados al OCR barcode del documento       |
+
+### Parámetros LogOcrItem (Anverso/Reverso)
+
+| Parámetro           | Tipo   | Requerido | Descripción                               |
+|---------------------|--------|-----------|-------------------------------------------|
+| ciudadanoGuid       | String | SI        | Identificador del ciudadano               |
+| numeroDocumento     | String | SI        | Tipo de documento a almacenar (CC, CE, TI, etc) |
+| primerNombre        | String | SI        | Primer nombre del solicitante             |
+| segundoNombre       | String | SI        | Segundo nombre del solicitante            |
+| primerApellido      | String | SI        | Primer apellido del solicitante           |
+| segundoApellido     | String | SI        | Segundo apellido del solicitante          |
+| sexo                | String | SI        | Género del solicitante                    |
+| rh                  | String | SI        | RH del solicitante                        |
+| fechaNacimiento     | String | SI        | Fecha de nacimiento del solicitante       |
+| fechaExpedicionDoc  | String | SI        | Fecha de expedición del documento         |
+| idAnversoReverso    | Int    | SI        | ID del anverso-reverso del documento      |
+| estadoOcr           | Int    | SI        | Estado del OCR del documento              |
+| estadoBarcode       | Int    | SI        | Estado del barcode del documento          |
+
+### Parámetros LogBarcodeReader
+
+| Parámetro          | Tipo   | Requerido | Descripción                                                        |
+|--------------------|--------|-----------|--------------------------------------------------------------------|
+| id                 | Int    | SI        | Identificador del proceso                                          |
+| ciudadanoId        | Int    | SI        | Identificador del proceso                                          |
+| numeroDocumento    | String | SI        | Es el número de documento del solicitante                          |
+| primerNombre       | String | SI        | Primer nombre del solicitante                                      |
+| segundoNombre      | String | SI        | Segundo nombre del solicitante                                     |
+| primerApellido     | String | SI        | Primer apellido del solicitante                                    |
+| segundoApellido    | String | SI        | Segundo apellido del solicitante                                   |
+| sexo               | String | SI        | Género del solicitante                                             |
+| rh                 | String | SI        | RH del solicitante                                                 |
+| fechaNacimiento    | String | SI        | Fecha de nacimiento del solicitante                                |
+| fechaExpedicionDoc | String | SI        | Fecha de expedición del documento                                  |
+| biometriaGuid      | String | SI        | Identificador único de biometría (se puede obtener del response)   |
+| procesoConvenioId  | Int    | SI        | No aplica, enviar en '0'                                           |
+| provider           | Int    | SI        | No aplica, enviar en '0'                                           |
+| createdAt          | String | SI        | Fecha de creación del servicio (Formato YYYY-MM-DD)                |
+| updateAt           | String | SI        | Fecha de actualización del servicio (Formato YYYY-MM-DD)           |
+
+### Parámetros DocumentBothSidesResponse
+
+| Parámetro   | Tipo   | Descripción                                                       |
+|-------------|--------|-------------------------------------------------------------------|
+| datos       | Object | Objeto con la información resumida del almacenamiento de documentos |
+| guidBioAnv  | String | Identificador del documento Anverso                               |
+| guidBioRev  | String | Identificador del documento Reverso                               |
+| anvExitoso  | Bool   | Validación exitosa del Anverso                                    |
+| revExitoso  | Bool   | Validación exitosa del Reverso                                    |
+| anvMensaje  | String | Mensaje de la validación del Anverso                              |
+| revMensaje  | String | Mensaje de la validación del Reverso                              |
+| esExitosa   | Bool   | Campo para confirmar si fue exitosa o no                          |
+
+### Parámetros Datos
+
+| Parámetro  | Tipo     | Descripción                                                         |
+|------------|----------|---------------------------------------------------------------------|
+| Data       | Object   | Objeto que contiene la solicitud del ciudadano                      |
+| OcrList    | [Object] | Información listada del OCR del documento                           |
+| BarcodeList| [Object] | Información listada del Barcode del documento (si lo tiene)         |
+| MrzList    | [Object] | Información listada del MRZ del documento (si lo tiene)             |
+
+
+
+
 
 
 
