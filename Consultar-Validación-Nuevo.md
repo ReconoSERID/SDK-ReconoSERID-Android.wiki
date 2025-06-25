@@ -77,5 +77,6 @@ ServicesOlimpia.getInstance().getConsultValidation(consulta, object : CallbackCo
 ```
 
 ### Notas Técnicas ###
-**Campos Obligatorios:**
-Mínimo requerido: clave, codigoCliente y usuario
+1.**Campos Obligatorios:**
+
+*Mínimo requerido: clave, codigoCliente y usuario
