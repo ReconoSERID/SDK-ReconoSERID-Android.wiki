@@ -284,6 +284,155 @@ Método para guardar y procesar ambos lados (anverso y reverso) de un documento 
 
 
 
+**Callback (CallbackSaveDocumentSides)**
+
+```
+
+interface CallbackSaveDocumentSides {
+    fun onSuccess(saveDocumentSidesOut: **SaveDocumentSidesOut**)
+    fun onError(transactionResponse: **RespuestaTransaccion**)
+}
+
+```
+
+
+**Respuesta Exitosa (SaveDocumentSidesOut)**
+
+Contiene:
+
+* Resultado del procesamiento del documento
+
+* Estado de la transacción
+
+* Datos validados
+
+
+**Respuesta de Error (RespuestaTransaccion)**
+
+* esExitosa: Boolean (false)
+
+* errorEntransaccion: Lista de errores con:
+
+   * codigo: Código del error
+
+   * descripcion: Descripción detallada
+
+
+**Ejemplo de Implementación**
+
+```
+
+val documentData = SaveDocumentSidesIn(
+    anverso = Anverso(
+        imagen = "base64...",
+        tipoDoc = "CC",
+        numeroDoc = "123456789"
+    ),
+    reverso = Reverso(
+        imagen = "base64...",
+        fechaExpedicion = "2020-01-15"
+    ),
+    guidProcesoConvenio = "proc-123",
+    guidCiu = "user-456",
+    usuario = "operador-01",
+    trazabilidad = Trazabilidad(
+        dispositivo = "Xiaomi Redmi Note 9",
+        ip = "192.168.1.1"
+    )
+)
+
+ServicesOlimpia.getInstance().getSaveDocumentSides(documentData,
+    object : CallbackSaveDocumentSides {
+        override fun onSuccess(response: SaveDocumentSidesOut) {
+            // Continuar con flujo BlackBox si está activo
+            if(blackBoxActivate) onConsultValidation()
+        }
+        
+        override fun onError(error: RespuestaTransaccion) {
+            showError("Error: ${error.errorEntransaccion.firstOrNull()?.descripcion}")
+            blackBoxActivate = false
+        }
+    }
+)
+
+```
+
+**Flujo Recomendado**
+
+```
+
+1.  Capturar imágenes del documento
+    
+2.  Crear objeto `SaveDocumentSidesIn`
+    
+3.  Validar con servicio
+    
+4.  Manejar respuesta:
+    *   Éxito: Continuar flujo
+        
+    *   Error: Mostrar mensaje y reintentar
+
+```
+
+
+**Estructuras Relacionadas**
+
+
+**Anverso**
+
+```
+
+*   Contiene datos del frente del documento:
+    *   Imagen (Base64)
+        
+    *   Tipo documento
+        
+    *   Número documento
+        
+    *   Datos OCR
+
+```
+
+**Reverso**
+
+```
+
+*   Contiene datos del dorso:
+    *   Imagen (Base64)
+        
+    *   Fecha expedición
+        
+    *   Datos adicionales
+
+```
+
+**Trazabilidad**
+
+```
+
+*   Metadata del proceso:
+    *   Dispositivo
+        
+    *   Geolocalización
+        
+    *   Fecha/hora
+        
+    *   IP
+
+```
+
+**Notas Técnicas**
+
+```
+
+1.  **Formato de Imágenes**:
+    *   Preferiblemente JPEG en Base64
+        
+    *   Resolución mínima recomendada: 800x600px
+
+```
+
+
 
 
 ```diff
