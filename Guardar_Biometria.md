@@ -16,6 +16,27 @@ fun guardarBiometria(
 )
 ```
 
+### **Estructura de Entrada (GuardarBiometriaIn)** ###
+
+
+| Parámetro JSON                        | Nombre Kotlin          | Tipo       | Requerido | Descripción                             | Valor por Defecto |
+|--------------------------------------|------------------------|------------|-----------|-----------------------------------------|-------------------|
+| GuidCiu/guidCiu                      | `guidCiu`              | String?    | Sí        | ID único del ciudadano                  | `""`              |
+| GuidProcesoConvenio/guidProcesoConvenio | `guidProcesoConvenio` | String?    | Sí        | ID del proceso de convenio              | `""`              |
+| IdServicio/idServicio                | `idServicio`           | Int        | Sí        | ID del servicio                         | `0`               |
+| SubTipo/subTipo                      | `subTipo`              | String?    | Sí        | Tipo de biometría (ej: "FACE")         | `""`              |
+| Valor/valor                          | `valor`                | String?    | Sí        | Imagen biométrica (Base64)              | `""`              |
+| Formato/formato                      | `formato`              | String?    | No        | Formato de la imagen                    | `"JPG_B64"`       |
+| DatosAdi/datosAdi                    | `datosAdi`             | String?    | No        | Datos adicionales                       | `""`              |
+| Usuario/usuario                      | `usuario`              | String?    | Sí        | Usuario ejecutor                        | `""`              |
+| GuidConvenio/guidConvenio            | `guidConvenio`         | String?    | No        | ID del convenio                         | `""`              |
+| Actualizar/actualizar               | `actualizar`           | Boolean?   | No        | Actualizar registro existente           | `false`           |
+| BiometriaGesto/biometriaGesto        | `gestureBiometric`     | String?    | No        | Imagen de gesto (Base64)                | `""`              |
+| FormatoGesto/formatoGesto            | `gestureFormat`        | String?    | No        | Formato del gesto                       | `"JPG_B64"`       |
+| BiometriaOriginal                    | `originalBiometric`    | String?    | No        | Biometría original                      | `""`              |
+| FormatoOriginal                      | `originalFormat`       | String?    | No        | Formato original                        | `""`              |
+
+
 
 
 
