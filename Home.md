@@ -1,7 +1,7 @@
 # **ReconoSERID SDK** # 
 ```diff
-- Nuevas Mejoras...
-- **ReconoSERID SDK**  
++ Nuevas Mejoras...
++ **ReconoSERID SDK**  
 ```
 
 - [Marca Blanca](Marca%20Blanca)
