@@ -14,6 +14,7 @@ Para mayor información puede consultar los siguientes enlaces:
 * [Biometría Facial](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-Biometría-Facial)
 * [Documentos](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-Documentos-Anverso-y-Reverso)
 * [Barcode](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/UI-Documentos-Barcode)
-
+* [Marca Blanca](Marca%20Blanca)
+* [Parametrizar Vistas](Parametrizar%20Vistas)
 
 [volver](https://github.com/ReconoSERID/SDK-ReconoSerId-Android/wiki)
