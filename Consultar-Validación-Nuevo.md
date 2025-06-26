@@ -1,8 +1,9 @@
-```
+```diff
 
 + Nueva Consultar Validacion - SDK 3.1.0
 
 ```
+
 ###  Documentación para getConsultValidation (Android) ###
 
 **Método**
