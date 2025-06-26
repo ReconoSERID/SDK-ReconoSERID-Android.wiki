@@ -8,9 +8,7 @@ Método para guardar la información del documento, donde se almacenan ambas car
 
 ```
 
-#!swift
-
-public func saveDocumentBothSides(request: DocumentRequest, completionHandler: @escaping (DocumentBothSidesResponse?, ErrorEntransaccion?) -> ())
+fun getSaveDocumentSides ( saveDocumentSidesIn: SaveDocumentSidesIn, listener: CallbackSaveDocumentSides )
 ```
 
 #### Parámetros ####
