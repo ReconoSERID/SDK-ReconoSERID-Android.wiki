@@ -146,7 +146,7 @@ Adicionalmente, en el build.gradle app solo con la siguiente linea de código se
 
 
 ```diff
-+ Actualización en la integración del SDK 3.0.0
++ Actualización en la integración del SDK 3.0.0+
 ```
 La nueva forma de integrar el SDK se debe hacer como se venía realizando, pero se deben hacer algunos ajustes:
 
@@ -159,7 +159,7 @@ La nueva forma de integrar el SDK se debe hacer como se venía realizando, pero 
 Por otra parte se debe adicionar el ambiente previo al número  de versión, es decir para este ejemplo se vería de la siguiente forma: 
 
 ```diff
-+ implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk-staging:1.6.0")
++ implementation("org.bitbucket.reconoser_id.sdk_android:reconosersdk-develop:3.1.0")
 ```
 
 Haciendo el cambio de staging por el ambiente que se requiera en ese momento, es decir se puede sustituir staging por develop o production
