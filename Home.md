@@ -6,6 +6,7 @@
 
 - [Marca Blanca](Marca%20Blanca)
 - [Parametrizar Vistas](Parametrizar%20Vistas)
+- [Accesibilidad Audio](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Accesibilidad-%E2%80%90-Audio)
 
 Es una librería de ReconoSERID desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verificar OTP y otros que se explicaran mas adelante.
 
