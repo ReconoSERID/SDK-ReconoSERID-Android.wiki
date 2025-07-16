@@ -12,7 +12,8 @@ Es una librería de ReconoSERID desde donde vas a poder llamar servicios como co
 
 Se ha desarrollado una app desde donde puedes ver el funcionamiento de estos servicios.
 
-<img width="1677" height="2384" alt="image" src="https://github.com/user-attachments/assets/fc389c64-59ac-427f-bcaf-cd1429780016" />
+![](https://private-user-images.githubusercontent.com/59934546/467185114-fc389c64-59ac-427f-bcaf-cd1429780016.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTI3MDIzODQsIm5iZiI6MTc1MjcwMjA4NCwicGF0aCI6Ii81OTkzNDU0Ni80NjcxODUxMTQtZmMzODljNjQtNTlhYy00MjdmLWJjYWYtY2QxNDI5NzgwMDE2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA3MTYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNzE2VDIxNDEyNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU5MWQ5N2VhOTI1MThhYjc2YTkyNzYzN2E4YTkyMmE3ZjM2YjA1Yzc1ZTE3Yjk1ZDU3NDkzYzllNThjNmRkMDcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.sbe1ZY3xe1M2lauBMLhxglKP8bPrmAnCdgv9jkOtCfo)
+
 
 
 
