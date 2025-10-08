@@ -13,7 +13,6 @@ val nearImage = faces[NEAR_IMAGE_KEY]
 
 ```
 
-```
 
 ```diff
 + Nuevo Guardar Biometría - SDK 3.1.0
