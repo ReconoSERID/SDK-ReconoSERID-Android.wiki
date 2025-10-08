@@ -9,8 +9,14 @@ Para la obtención de las imágenes  se debe hacer de la siguiente forma:
 val documentImages = Base64Images.getDocumentBase64Images()
 val documentBack = documentImages[DOCUMENT_BACK_IMAGE_KEY]
 val documentFront = documentImages[DOCUMENT_FRONT_IMAGE_KEY]
-)
+```
 
+Y se asignan de la siguiente forma: 
+
+```
+
+saveDocumentSidesIn.anverso!!.valor = documentFront
+saveDocumentSidesIn.reverso!!.valor = documentBack
 ```
 
 
