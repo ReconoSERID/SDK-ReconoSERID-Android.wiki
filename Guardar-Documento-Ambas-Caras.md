@@ -1,3 +1,19 @@
+```diff
++ Nuevo Guardar Documento Ambas Caras - SDK 3.2.0
+```
+Para la obtención de las imágenes  se debe hacer de la siguiente forma:
+
+#!Kotlin
+
+```
+val documentImages = Base64Images.getDocumentBase64Images()
+val documentBack = documentImages[DOCUMENT_BACK_IMAGE_KEY]
+val documentFront = documentImages[DOCUMENT_FRONT_IMAGE_KEY]
+)
+
+```
+
+
 ### ** Guardar Documento Ambas Caras ** ###
 
 Método para guardar la información del documento, donde se almacenan ambas caras del documento
