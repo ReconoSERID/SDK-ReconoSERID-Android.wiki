@@ -1,4 +1,16 @@
 ```diff
++ Nuevo Guardar Biometría - SDK 3.2.0
+```
+Para la obtención de las imágenes  se debe hacer de la siguiente forma:
+
+#!Kotlin
+
+val faces = Base64Images.getBiometryBase64Images()
+val farImage = faces[FAR_IMAGE_KEY]
+val nearImage = faces[NEAR_IMAGE_KEY]
+```
+
+```diff
 + Nuevo Guardar Biometría - SDK 3.1.0
 ```
 
