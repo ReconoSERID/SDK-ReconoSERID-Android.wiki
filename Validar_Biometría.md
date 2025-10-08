@@ -1,5 +1,5 @@
 ```diff
-+ Nuevo Validar Biometría - SDK 3.2.0
++ Nuevo Validar Biometría - SDK 3.2.1
 ```
 Para la obtención de las imágenes  se debe hacer de la siguiente forma:
 
