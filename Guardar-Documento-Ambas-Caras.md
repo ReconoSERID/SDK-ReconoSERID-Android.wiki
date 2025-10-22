@@ -19,6 +19,23 @@ saveDocumentSidesIn.anverso!!.valor = documentFront
 saveDocumentSidesIn.reverso!!.valor = documentBack
 ```
 
+También  se debe tener en cuenta los imports para las variables que se requieren:
+
+```
+
+import com.reconosersdk.reconosersdk.utils.Base64Images
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.Companion.DOCUMENT_BACK_IMAGE_KEY
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.Companion.DOCUMENT_FRONT_IMAGE_KEY
+```
+
+En caso de que no se reconozca el import luego del  .Companion , se debe usar el import de la siguiente forma:
+
+```
+
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.DOCUMENT_BACK_IMAGE_KEY
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.DOCUMENT_FRONT_IMAGE_KEY
+```
+
 
 ### ** Guardar Documento Ambas Caras ** ###
 
