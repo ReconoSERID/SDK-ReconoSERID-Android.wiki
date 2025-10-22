@@ -13,6 +13,22 @@ val nearImage = faces[NEAR_IMAGE_KEY]
 
 ```
 
+También  se debe tener en cuenta los imports para las variables que se requieren:
+
+```
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.Companion.FAR_IMAGE_KEY
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.Companion.NEAR_IMAGE_KEY
+import com.reconosersdk.reconosersdk.utils.Base64Images
+```
+
+En caso de que no se reconozca el import luego del  .Companion , se debe usar el import de la siguiente forma:
+
+
+```
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.FAR_IMAGE_KEY
+import com.reconosersdk.reconosersdk.utils.Base64ImageUtils.NEAR_IMAGE_KEY
+```
+
 
 ```diff
 + Nuevo Guardar Biometría - SDK 3.1.0
