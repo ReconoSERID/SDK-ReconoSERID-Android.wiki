@@ -20,7 +20,7 @@ fun getRequestValidation(
 | Parámetro JSON                            | Nombre Kotlin        | Tipo         | Requerido | Descripción                      | Valor por Defecto     |
 |------------------------------------------|----------------------|--------------|-----------|----------------------------------|------------------------|
 | infCandidato/InfCandidato                | `infCandidato`       | String?      | No        | Información del candidato        | `""`                  |
-| asesor/Asesor                            | `asesor`             | String?      | No        | ID/Nombre del asesor             | `""`                  |
+| asesor/Asesor                            | `asesor`             | String?      | Sí        | ID/Nombre del asesor             | `""`                  |
 | celular/Celular                          | `celular`            | String?      | No        | Número de celular                | `""`                  |
 | ciudadanoData/CiudadanoData              | `ciudadanoData`      | CiudadanoData? | No       | Datos completos del ciudadano    | `CiudadanoData()`     |
 | clave/Clave                              | `clave`              | String?      | Sí        | Clave de validación              | `""`                  |
@@ -30,7 +30,7 @@ fun getRequestValidation(
 | numDoc/NumDoc                            | `numDoc`             | String?      | Sí        | Número de documento              | `""`                  |
 | prefCelular/PrefCelular                  | `prefCelular`        | String?      | No        | Prefijo telefónico               | `""`                  |
 | procesoWhatsapp/ProcesoWhatsapp          | `procesoWhatsapp`    | Boolean?     | No        | Si usa WhatsApp                  | `false`               |
-| sede/Sede                                | `sede`               | String?      | No        | Sede/Ubicación                   | `""`                  |
+| sede/Sede                                | `sede`               | String?      | Sí        | Sede/Ubicación                   | `""`                  |
 | tipoDoc/TipoDoc                          | `tipoDoc`            | String?      | Sí        | Tipo documento (CC, CE, etc)     | `""`                  |
 | tipoValidacion/TipoValidacion            | `tipoValidacion`     | Int?         | Sí        | Tipo de validación requerida     | `0`                   |
 | usuario/Usuario                          | `usuario`            | String?      | Sí        | Usuario solicitante              | `""`                  |
