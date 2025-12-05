@@ -1,6 +1,6 @@
 ```diff
 ****
-+ Próximamente - Marca Blanca - SDK 3.1.0
++ Actual - Marca Blanca - SDK 3.2.5.1
 ```
 
 Este apartado describe cómo customizar el SDK para ajustarse a la colorimetría y estilo visual de tu desarrollo. A través de las configuraciones disponibles, puedes adaptar las vistas y elementos visuales del SDK a los requerimientos específicos de tu aplicación.
@@ -70,7 +70,7 @@ val customizationUi = UiCustomization(
 
 // Enviar la personalización a la actividad correspondiente
 val intent = Intent(context, BlackBoxActivity::class.java)
-intent.putExtra(UI_CUSTOMIZATION, customizationUi)
+intent.putExtra(UI_CUSTOMIZATION, customizationUi as Parcelable)
 startActivity(intent)
 ```
 #### Ejemplo en Java:
@@ -93,7 +93,7 @@ UiCustomization customizationUi = new UiCustomization(
 
 // Enviar la personalización a la actividad correspondiente
 Intent intent = new Intent(context, BlackBoxActivity.class);
-intent.putExtra(UI_CUSTOMIZATION, customizationUi);
+intent.putExtra(UI_CUSTOMIZATION, (Parcelable) customizationUi);
 startActivity(intent);
 ```
 ## Descripción de las clases y objetos utilizados en la implementación
@@ -271,7 +271,7 @@ val customizationUi = UiCustomization(
 
 // Enviar la personalización a la actividad correspondiente
 val intent = Intent(context, BlackBoxActivity::class.java)
-intent.putExtra(UI_CUSTOMIZATION, customizationUi)
+intent.putExtra(UI_CUSTOMIZATION, customizationUi as Parcelable)
 startActivity(intent)
 ```
 #### Ejemplo en Java:
@@ -296,7 +296,7 @@ UiCustomization customizationUi = new UiCustomization(
 
 // Enviar la personalización a la actividad correspondiente
 Intent intent = new Intent(context, BlackBoxActivity.class);
-intent.putExtra(UI_CUSTOMIZATION, customizationUi);
+intent.putExtra(UI_CUSTOMIZATION, (Parcelable) customizationUi);
 startActivity(intent);
 ```
 ## Descripción de las clases y objetos utilizados en la implementación
