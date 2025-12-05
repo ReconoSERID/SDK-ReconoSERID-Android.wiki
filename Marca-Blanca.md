@@ -1,5 +1,4 @@
 ```diff
-****
 + Actual - Marca Blanca - SDK 3.2.5.1
 ```
 
@@ -70,7 +69,20 @@ val customizationUi = UiCustomization(
 
 // Enviar la personalización a la actividad correspondiente
 val intent = Intent(context, BlackBoxActivity::class.java)
-intent.putExtra(UI_CUSTOMIZATION, customizationUi as Parcelable)
+```
+
+```diff
++ SDK 3.2.5.1
++ intent.putExtra(UI_CUSTOMIZATION, customizationUi as Parcelable)
+```
+```diff
+- SDK 3.1.4
+- // Enviar la personalización a la actividad correspondiente
+- val intent = Intent(context, BlackBoxActivity::class.java)
+- intent.putExtra(UI_CUSTOMIZATION, customizationUi)
+```
+
+```kotlin
 startActivity(intent)
 ```
 #### Ejemplo en Java:
@@ -90,12 +102,25 @@ UiCustomization customizationUi = new UiCustomization(
     )
     // Agregar personalización para las demás vistas...
 );
-
-// Enviar la personalización a la actividad correspondiente
-Intent intent = new Intent(context, BlackBoxActivity.class);
-intent.putExtra(UI_CUSTOMIZATION, (Parcelable) customizationUi);
-startActivity(intent);
 ```
+```diff
++ SDK 3.2.5.1
++ // Enviar la personalización a la actividad correspondiente
++ Intent intent = new Intent(context, BlackBoxActivity.class);
++ intent.putExtra(UI_CUSTOMIZATION, (Parcelable) customizationUi);
+```
+
+```diff
+- SDK 3.1.4
+- // Enviar la personalización a la actividad correspondiente
+- Intent intent = new Intent(context, BlackBoxActivity.class);
+- intent.putExtra(UI_CUSTOMIZATION, customizationUi);
+```
+
+```kotlin
+startActivity(intent)
+```
+
 ## Descripción de las clases y objetos utilizados en la implementación
 
 ### UiCustomization:
