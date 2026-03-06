@@ -22,7 +22,12 @@ Se ha desarrollado una app desde donde puedes ver el funcionamiento de estos ser
 + minSdkVersion 26
 + Soporte java versión 8
 + Nueva version SDK Android 
-+ Nueva Version 3.2.6
++ Nueva Version 3.2.6.8
+```
+```diff
+- minSdkVersion 26
+- Soporte java versión 8
+- version anterior 3.2.6
 ```
 ```diff
 - minSdkVersion 26
