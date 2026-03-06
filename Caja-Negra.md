@@ -25,7 +25,7 @@ val documentType ="CC"val documentNumber = "94448976"val blackBoxData = BlackBox
       ciudadanoData = "XXXX ",
       validationType = 4,
       documentType = "CC",
-      documentNumber = "94448976",
+      documentNumber = "12345678",
       email = "",
       cellPhone = "",
       prefCellPhone = "Colombia",
