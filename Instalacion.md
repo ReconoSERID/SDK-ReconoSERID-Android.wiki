@@ -3,6 +3,8 @@
 
 ## **Instalación** ##
 
+### El SDK Olimpia IT permite la integración con tecnologías hibrídas y nativas como por ejemplo: React Native, Flutter, Ionic y nativas Swift y Kotlin.
+
 En gradle.properties debes agregar
 
 ![token.jpg](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/blob/master/gradleProperties.jpg)
