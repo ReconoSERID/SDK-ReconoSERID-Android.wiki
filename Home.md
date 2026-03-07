@@ -8,9 +8,7 @@
 - [Parametrizar Vistas](Parametrizar%20Vistas)
 - [Accesibilidad Audio](https://github.com/ReconoSERID/SDK-ReconoSERID-Android/wiki/Accesibilidad-%E2%80%90-Audio)
 
-Es una librería de ReconoSERID desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verificar OTP y otros que se explicaran mas adelante.
-
-####  EL SDK permite permite el transito de la información de manera segura (cifrada) por medio de activación parametrizacion canal seguro en el convenio.
+Es una librería de ReconoSERID desde donde vas a poder llamar servicios como consultar convenio, enviar OTP, verificar OTP y otros que se explicaran mas adelante, el SDK permite el transito de la información de manera segura (cifrada) por medio de activación parametrizacion canal seguro en el convenio.
 
 Se ha desarrollado una app desde donde puedes ver el funcionamiento de estos servicios.
 
