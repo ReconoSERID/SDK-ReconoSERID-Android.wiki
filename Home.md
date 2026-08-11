@@ -67,15 +67,20 @@ Se ha desarrollado una app desde donde puedes ver el funcionamiento de estos ser
 * Permiso Teléfono
 * Inicializar el SDK en Application
 
+```diff
++ Nueva Version 3.3.7
+#!Java
 
-   
+LibraryReconoSer.init(this, getApplicationContext(), "Identificador único de convenio", "");
 ```
+   
+```diff
 #!Java
 
 LibraryReconoSer.init(this, getApplicationContext(), "Identificador único de convenio", "Datos adicionales");
 ```
 
-```
+```diff
 #!Kotlin
 
 LibraryReconoSer.init(this, applicationContext, "Identificador único de convenio", "Datos adicionales")
