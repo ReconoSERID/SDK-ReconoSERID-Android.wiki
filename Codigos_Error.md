@@ -1,5 +1,7 @@
 ### **Códigos de Error** ###
 
+val validationDataJson = data.getStringExtra("validation_data")
+
 Si estas llamando métodos UI llegaran en el `onActivityResult` y llegaran en:
 * `data.getExtras().get(IntentExtras.ERROR_MSG) //ERROR_MSG`
 * `data.getExtras().get(IntentExtras.ERROR_SDK) //ERROR_SDK`
