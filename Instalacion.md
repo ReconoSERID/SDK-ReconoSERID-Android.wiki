@@ -180,7 +180,7 @@ La nueva forma de integrar el SDK se debe hacer como se venía realizando, pero 
 ``` 
 
 ```diff
-+ Nuevo:
++ Nuevo: 3.2.6+
 + implementation ("org.bitbucket.sdkolimpia.sdk_android:reconosersdk-develop:3.2.6")
 ```
 
