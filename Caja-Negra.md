@@ -132,6 +132,10 @@ val documentType ="CC"val documentNumber = "94448976"val blackBoxData = BlackBox
       putExtra(IntentExtras.SAVE_DOCUMENT, false)
   }
   startActivity(intent)
+
+val validationDataJson = data.getStringExtra(IntentExtras.CONSULT_VALIDATION_DATA_JSON)
+    ?: data.getStringExtra("validation_data")
+
 ```
 
 ### Notas importantes
