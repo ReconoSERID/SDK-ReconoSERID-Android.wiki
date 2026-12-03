@@ -74,7 +74,7 @@ Se ha desarrollado una app desde donde puedes ver el funcionamiento de estos ser
 * Inicializar el SDK en Application
 
 ```diff
-+ Nueva Version 3.3.7
++ Nueva Version 3.3.31
 #!Java
 
 LibraryReconoSer.init(this, getApplicationContext(), "Identificador único de convenio", "");
